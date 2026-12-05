@@ -1059,211 +1059,227 @@ body:has(.chcard) .hdr2{opacity:0}
 .xb .btn.ghost{color:#f2e8d5}
 .tsub,.ttag,.mag p,.mag h2,.vtext,.vopt span,.bl,.lede{text-wrap:pretty}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-/* ---- v27 Velvet Sanctuary Dossier (strictly scoped to .vs) ---- */
-.vs{--g:#e2cfa1;--g2:#b89754;--iv:#f6eedf;--li:#c9b6f7;--vi:#7c3aed;--mu:#bfb3ce;--mu2:#9488a4;--ln:rgba(226,207,161,.2);--ln2:rgba(226,207,161,.44);--rose:#e6a3b5;position:relative;min-height:100vh;background:#06050a;color:#efe5d4;isolation:isolate;overflow-x:clip}
-:where(.vs) :where(p,h1,h2,h3,h4,figure,blockquote,ol,ul){margin:0}
-.vs a{color:var(--g)}
-.vs .smk{opacity:.22}
-.vs .vnbg{bottom:auto;height:min(1120px,135vh)}
-.vs .vnbg>img:first-child{opacity:.42}
-.vs .vnbg::after{background:radial-gradient(60% 48% at 50% 20%,rgba(91,33,182,.28),rgba(6,5,10,.82) 70%),linear-gradient(180deg,rgba(6,5,10,.15),rgba(6,5,10,.94) 64%,#06050a 95%)}
-.vs::before{content:"";position:absolute;inset:0;z-index:-2;background:radial-gradient(58% 22% at 88% 26%,rgba(109,40,217,.17),transparent 68%),radial-gradient(56% 24% at 10% 56%,rgba(109,40,217,.15),transparent 70%),radial-gradient(50% 20% at 80% 84%,rgba(226,207,161,.08),transparent 70%),#06050a}
-.vs-in{position:relative;max-width:1080px;margin:0 auto;padding:0 clamp(18px,4vw,48px)}
+/* ---- v28 UnlockedEgo Visual Dossier (strictly scoped to .ue) ---- */
+.ue{--g:#e2cfa1;--g2:#b89754;--iv:#f6eedf;--li:#c9b6f7;--mu:#bfb3ce;--mu2:#8e829e;--ln:rgba(226,207,161,.18);--ln2:rgba(226,207,161,.42);--rose:#e6a3b5;position:relative;min-height:100vh;background:#06050a;color:#efe5d4;isolation:isolate;overflow-x:clip}
+:where(.ue) :where(p,h1,h2,h3,h4,figure,blockquote,ol,ul){margin:0}
+.ue a{color:var(--g)}
+.ue .smk{opacity:.2}
+.ue .vnbg{bottom:auto;height:min(980px,120vh)}
+.ue .vnbg>img:first-child{opacity:.38}
+.ue .vnbg::after{background:radial-gradient(60% 48% at 50% 18%,rgba(91,33,182,.28),rgba(6,5,10,.84) 70%),linear-gradient(180deg,rgba(6,5,10,.16),rgba(6,5,10,.95) 64%,#06050a 95%)}
+.ue::before{content:"";position:absolute;inset:0;z-index:-2;background:radial-gradient(56% 20% at 86% 26%,rgba(109,40,217,.16),transparent 68%),radial-gradient(54% 22% at 12% 58%,rgba(109,40,217,.14),transparent 70%),radial-gradient(48% 18% at 80% 85%,rgba(226,207,161,.07),transparent 70%),#06050a}
+.ue-in{position:relative;max-width:1020px;margin:0 auto;padding:0 clamp(18px,4vw,44px)}
 
-/* Preview switcher parked cleanly in empty top-right corner */
-.vs-prev{position:absolute;top:16px;right:clamp(14px,4vw,48px);z-index:20;display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border:1px solid rgba(226,207,161,.42);border-radius:999px;background:rgba(12,8,22,.84);backdrop-filter:blur(8px)}
-.vs-prev select{border:0;background:transparent;color:var(--g);font:600 12px Cinzel,serif;letter-spacing:.12em;cursor:pointer;outline:none;padding:4px 2px}
-.vs-prev select option{background:#0e0918;color:#f5ecdc}
-.vs-prev a{font:500 12px Inter,sans-serif;color:var(--mu);text-decoration:none;padding:4px 4px 4px 6px;border-left:1px solid rgba(226,207,161,.2)}
+/* Compact preview switcher parked in empty top-right corner */
+.ue-prev{position:absolute;top:16px;right:clamp(14px,4vw,44px);z-index:20;display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border:1px solid rgba(226,207,161,.4);border-radius:999px;background:rgba(12,8,22,.84);backdrop-filter:blur(8px)}
+.ue-prev select{border:0;background:transparent;color:var(--g);font:600 12px Cinzel,serif;letter-spacing:.12em;cursor:pointer;outline:none;padding:4px 2px}
+.ue-prev select option{background:#0e0918;color:#f5ecdc}
+.ue-prev a{font:500 12px Inter,sans-serif;color:var(--mu);text-decoration:none;padding:4px 4px 4px 6px;border-left:1px solid rgba(226,207,161,.2)}
 
-/* Buttons scoped cleanly under .vs */
-.vs .vs-btn-gold{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 22px;border-radius:3px;border:1px solid #ead9b8!important;background:linear-gradient(180deg,#f6ecd8,#dfca9f)!important;color:#141018!important;font:600 11.5px/1.15 Cinzel,serif;letter-spacing:.17em;text-transform:uppercase;text-decoration:none;cursor:pointer;text-align:center;transition:box-shadow .25s,background .25s,color .25s}
-@media(hover:hover) and (pointer:fine){.vs .vs-btn-gold:hover{background:transparent!important;color:#f6eedf!important;box-shadow:0 0 32px rgba(226,207,161,.24)}}
-.vs .vs-btn-ghost{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 22px;border-radius:3px;border:1px solid rgba(226,207,161,.46)!important;background:rgba(16,11,28,.72)!important;color:#f5ecdc!important;font:600 11.5px/1.15 Cinzel,serif;letter-spacing:.17em;text-transform:uppercase;text-decoration:none;cursor:pointer;text-align:center;transition:border-color .2s,background .2s}
-@media(hover:hover) and (pointer:fine){.vs .vs-btn-ghost:hover{border-color:var(--g)!important;background:rgba(46,16,101,.55)!important}}
+/* Scoped buttons */
+.ue .ue-btn-g{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:4px;border:1px solid #ead9b8!important;background:linear-gradient(180deg,#f6ecd8,#dfca9f)!important;color:#141018!important;font:600 11.5px/1 Cinzel,serif;letter-spacing:.16em;text-transform:uppercase;cursor:pointer;text-decoration:none}
+.ue .ue-btn-o{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:4px;border:1px solid rgba(226,207,161,.44)!important;background:rgba(16,11,28,.72)!important;color:#f5ecdc!important;font:600 11.5px/1 Cinzel,serif;letter-spacing:.16em;text-transform:uppercase;cursor:pointer;text-decoration:none}
+.ue-link{background:none;border:0;padding:8px 0;min-height:42px;color:var(--mu);font:500 13px Inter,sans-serif;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
 
-/* ============ ACT I: COLLECTOR RELIC + ARCHIVIST VERDICT ============ */
-.vs-hero{display:grid;grid-template-columns:minmax(0,350px) minmax(0,1fr);gap:clamp(28px,5vw,68px);align-items:center;padding:96px 0 46px}
-.vs-relic-wrap{position:relative;display:grid;justify-items:center}
-.vs-relic-wrap::before{content:"";position:absolute;inset:-24px;border-radius:50%;background:radial-gradient(circle,rgba(124,58,237,.48),rgba(226,207,161,.12) 45%,transparent 72%);filter:blur(20px);pointer-events:none}
-.vs-card3d{position:relative;z-index:2;width:min(330px,100%);aspect-ratio:3/4.35;border-radius:16px;overflow:hidden;border:1px solid rgba(226,207,161,.68);background:#0c0816;box-shadow:0 0 0 5px #06050a,0 0 0 6px rgba(226,207,161,.22),0 36px 90px -22px rgba(109,40,217,.78);transform-style:preserve-3d;transition:transform .18s ease-out}
-.vs-card3d>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:54% 22%;filter:contrast(1.06) saturate(1.06)}
-.vs-card3d::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(7,6,11,.55) 0%,rgba(7,6,11,.06) 24%,rgba(12,7,24,.3) 50%,rgba(7,6,11,.92) 76%,#06050a 100%)}
-.vs-card3d::after{content:"";position:absolute;inset:0;z-index:3;pointer-events:none;background:linear-gradient(125deg,transparent 24%,rgba(246,238,223,.14) 46%,rgba(201,182,247,.16) 52%,transparent 68%);mix-blend-mode:screen;opacity:.55}
-.vs-c3-top{position:absolute;top:14px;left:16px;right:16px;z-index:4;display:flex;justify-content:space-between;align-items:center}
-.vs-c3-top span{font:600 10px/1 Cinzel,serif;letter-spacing:.22em;text-transform:uppercase;color:var(--g);text-shadow:0 2px 10px rgba(0,0,0,.85)}
-.vs-c3-top em{font:600 9.5px/1 'JetBrains Mono',monospace;font-style:normal;color:rgba(246,238,223,.78);padding:4px 8px;border:1px solid rgba(226,207,161,.4);background:rgba(10,7,18,.65)}
-.vs-c3-bot{position:absolute;left:18px;right:18px;bottom:18px;z-index:4;display:grid;gap:3px}
-.vs-c3-var{font:600 10px/1.2 Cinzel,serif;letter-spacing:.22em;text-transform:uppercase;color:var(--g)}
-.vs .r9code{font:500 clamp(76px,10vw,108px)/.82 'Cormorant Garamond',Georgia,serif;color:var(--iv);letter-spacing:.02em;text-shadow:0 10px 36px rgba(0,0,0,.8),0 0 42px rgba(226,207,161,.22)}
-.vs-c3-nick{font:italic 500 28px/1.06 'Cormorant Garamond',Georgia,serif;color:var(--li)}
-.vs-c3-meta{margin-top:8px;padding-top:9px;border-top:1px solid rgba(226,207,161,.28);display:flex;justify-content:space-between;align-items:center;font:600 10.5px/1 'JetBrains Mono',monospace;color:var(--mu)}
-.vs-c3-meta b{color:var(--g);font-weight:600}
+/* Section Rhythm (Airy, minimal text chrome) */
+.ue-sec{padding:clamp(40px,5.5vw,68px) 0;border-top:1px solid rgba(226,207,161,.11)}
+.ue-k{font:600 11px/1.2 Cinzel,serif;letter-spacing:.26em;text-transform:uppercase;color:var(--g)}
+.ue-h2{font:500 clamp(28px,3.6vw,42px)/1.12 'Cormorant Garamond',Georgia,serif;color:var(--iv);margin:8px 0 22px}
 
-/* Archivist Dialogue Verdict Box (Continuity from VN) */
-.vs-verdict-col{display:grid;gap:18px}
-.vs-k{font:600 11.5px/1.3 Cinzel,serif;letter-spacing:.26em;text-transform:uppercase;color:var(--g)}
-.vs-headline{font:500 clamp(32px,4.2vw,52px)/1.08 'Cormorant Garamond',Georgia,serif;color:var(--iv);text-wrap:balance}
-.vs-headline em{font-style:italic;color:var(--li)}
-.vs-dlg{position:relative;padding:22px 24px 24px;border:1px solid rgba(226,207,161,.44);background:radial-gradient(88% 92% at 10% 0%,rgba(91,33,182,.34),transparent 62%),linear-gradient(165deg,#171026,#0b0813 80%);box-shadow:0 0 0 4px #06050a,0 0 0 5px rgba(226,207,161,.16),0 24px 60px -22px rgba(109,40,217,.5)}
-.vs-dlg .oc{width:28px;height:28px}
-.vs-archv{display:flex;align-items:center;gap:13px;padding-bottom:14px;margin-bottom:14px;border-bottom:1px solid var(--ln)}
-.vs-archv img{width:50px;height:50px;border-radius:50%;object-fit:cover;object-position:50% 24%;border:1.5px solid var(--g);box-shadow:0 0 18px rgba(196,181,253,.38);flex:none}
-.vs-archv b{display:block;font:600 11px Cinzel,serif;letter-spacing:.22em;text-transform:uppercase;color:var(--g)}
-.vs-archv span{font:400 13px/1.35 Inter,sans-serif;color:var(--mu)}
-.vs-dlg p{font:400 15.5px/1.68 Inter,sans-serif;color:#e7dff4;text-wrap:pretty}
-.vs-dlg p+p{margin-top:12px}
-.vs-dlg strong{color:var(--iv);font-weight:600}
-.vs-pips-row{margin-top:16px;padding-top:14px;border-top:1px solid var(--ln);display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px}
-.vs-pips{display:inline-flex;gap:5px}
-.vs-pips i{display:block;width:18px;height:5px;border-radius:1px;background:rgba(201,182,247,.22)}
-.vs-pips i.on{background:linear-gradient(90deg,#c4a35d,#f6eedf);box-shadow:0 0 10px rgba(226,207,161,.5)}
-.vs-pips-txt{font:500 12.5px Inter,sans-serif;color:var(--mu)}
-.vs-pips-txt b{color:var(--g)}
-.vs-hero-act{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:4px}
-.vs-linkbtn{background:none;border:0;padding:8px 0;min-height:44px;color:var(--mu);font:500 13.5px Inter,sans-serif;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+/* ============ 1. HERO: AVATAR + IDENTITY + 4 LETTER SLIDERS ============ */
+.ue-hero{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(24px,4.5vw,56px);align-items:center;padding:88px 0 44px}
+.ue-avwrap{position:relative;display:grid;justify-items:center}
+.ue-avwrap::before{content:"";position:absolute;inset:-20px;border-radius:50%;background:radial-gradient(circle,rgba(124,58,237,.44),rgba(226,207,161,.1) 48%,transparent 72%);filter:blur(20px);pointer-events:none}
+.ue-avcard{position:relative;z-index:2;width:min(285px,100%);aspect-ratio:3/4;border-radius:16px;overflow:hidden;border:1px solid rgba(226,207,161,.62);background:#0c0816;box-shadow:0 0 0 4px #06050a,0 0 0 5px rgba(226,207,161,.18),0 30px 76px -22px rgba(109,40,217,.75)}
+.ue-avcard img{width:100%;height:100%;object-fit:cover;object-position:54% 22%}
+.ue-avcard::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 52%,rgba(6,5,10,.92) 94%)}
+.ue-avtag{position:absolute;left:14px;right:14px;bottom:14px;z-index:3;display:flex;justify-content:space-between;align-items:center}
+.ue-avtag span{font:600 10px/1 Cinzel,serif;letter-spacing:.2em;text-transform:uppercase;color:var(--g)}
+.ue-avtag b{font:600 10px/1 'JetBrains Mono',monospace;color:var(--iv);padding:4px 8px;border-radius:999px;border:1px solid rgba(226,207,161,.45);background:rgba(10,7,18,.72)}
 
-/* Section Rhythm */
-.vs-sec{padding:clamp(46px,6.5vw,80px) 0;border-top:1px solid rgba(226,207,161,.12)}
-.vs-h2{font:500 clamp(32px,4vw,48px)/1.12 'Cormorant Garamond',Georgia,serif;color:var(--iv);margin:10px 0 14px;text-wrap:balance}
-.vs-dek{font:400 15px/1.64 Inter,sans-serif;color:#d2c6e2;max-width:60ch;margin-bottom:26px;text-wrap:pretty}
+.ue-id{display:grid;gap:14px}
+.ue-id-top{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px}
+.ue .r9code{font:500 clamp(72px,10vw,116px)/.82 'Cormorant Garamond',Georgia,serif;color:var(--iv);letter-spacing:.02em;text-shadow:0 0 48px rgba(226,207,161,.2)}
+.ue-nick{font:italic 500 clamp(28px,3.2vw,40px)/1.05 'Cormorant Garamond',Georgia,serif;color:var(--li)}
+.ue-badges{display:flex;flex-wrap:wrap;gap:8px}
+.ue-pill{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:999px;border:1px solid var(--ln);background:rgba(16,11,28,.75);font:500 12px/1 Inter,sans-serif;color:#dfd6ec}
+.ue-pill b{color:var(--g);font-weight:600}
+.ue-pill.is-hi{border-color:rgba(226,207,161,.48);background:rgba(28,17,50,.8)}
+.ue-oneliner{font:500 clamp(21px,2.3vw,28px)/1.3 'Cormorant Garamond',Georgia,serif;color:var(--iv);max-width:34ch;text-wrap:pretty}
 
-/* ============ ACT II: THE MIRROR CHECK ("DID I READ YOU?") ============ */
-.vs-mir-hd{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:10px 18px;margin-bottom:20px}
-.vs-mir-count{padding:6px 14px;border-radius:999px;border:1px solid rgba(226,207,161,.4);background:rgba(20,13,36,.75);font:600 11px/1 Cinzel,serif;letter-spacing:.18em;text-transform:uppercase;color:var(--g)}
-.vs-mirrors{display:grid;gap:12px}
-.vs-mir{display:grid;gap:10px;width:100%;text-align:left;padding:20px 22px;border:1px solid rgba(226,207,161,.2);background:linear-gradient(135deg,rgba(20,13,34,.72),rgba(10,8,16,.9));cursor:pointer;transition:border-color .24s,background .24s,box-shadow .24s}
-.vs-mir[aria-pressed=true]{border-color:rgba(226,207,161,.68);background:radial-gradient(90% 100% at 0% 0%,rgba(124,58,237,.28),transparent 65%),linear-gradient(135deg,#1a112d,#0c0916);box-shadow:0 16px 40px -22px rgba(226,207,161,.35)}
-.vs-mir-top{display:grid;grid-template-columns:28px 1fr;gap:14px;align-items:start}
-.vs-mir-dot{width:24px;height:24px;margin-top:3px;border-radius:50%;border:1.5px solid rgba(226,207,161,.45);display:grid;place-items:center;font:600 12px/1 Inter,sans-serif;color:#141018;transition:background .2s,border-color .2s}
-.vs-mir[aria-pressed=true] .vs-mir-dot{background:var(--g);border-color:var(--g);box-shadow:0 0 14px rgba(226,207,161,.6)}
-.vs-mir-q{font:500 clamp(20px,2.2vw,25px)/1.34 'Cormorant Garamond',Georgia,serif;color:var(--iv);text-wrap:pretty}
-.vs-mir-why{display:none;margin-left:42px;padding:12px 14px;border-left:2px solid var(--g);background:rgba(6,5,10,.52)}
-.vs-mir[aria-pressed=true] .vs-mir-why{display:grid;gap:4px}
-.vs-mir-why b{font:600 10.5px/1.3 Cinzel,serif;letter-spacing:.2em;text-transform:uppercase;color:var(--g)}
-.vs-mir-why span{font:400 14px/1.58 Inter,sans-serif;color:#ded5ec}
-.vs-mir-tag{margin-left:42px;font:500 12px Inter,sans-serif;color:var(--mu2)}
-.vs-mir[aria-pressed=true] .vs-mir-tag{display:none}
+/* 4 Dichotomy Spectrum Bars (from her sketch: E-I, N-S, T-F, P-J) */
+.ue-axes{display:grid;grid-template-columns:1fr 1fr;gap:12px 20px;padding:16px 18px;border:1px solid var(--ln);background:rgba(12,8,22,.66)}
+.ue-ax{display:grid;gap:6px}
+.ue-ax-lbl{display:flex;justify-content:space-between;align-items:baseline;font:600 11px/1 Inter,sans-serif;color:var(--mu2)}
+.ue-ax-lbl span.win{color:var(--iv)}
+.ue-ax-lbl em{font-style:normal;font:600 10.5px 'JetBrains Mono',monospace;color:var(--g)}
+.ue-ax-bar{position:relative;height:5px;border-radius:99px;background:rgba(245,236,220,.1)}
+.ue-ax-bar i{position:absolute;top:0;bottom:0;border-radius:99px;background:linear-gradient(90deg,var(--li),var(--g))}
+.ue-ax-bar u{position:absolute;top:50%;width:9px;height:9px;border-radius:50%;transform:translate(-50%,-50%);background:var(--iv);box-shadow:0 0 10px rgba(226,207,161,.85)}
 
-/* ============ ACT III: INTERACTIVE DUAL OCTAGRAM PSYCHE SIGIL ============ */
-.vs-sig-grid{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:clamp(24px,4vw,48px);align-items:center}
-.vs-sig-box{position:relative;padding:18px;border:1px solid rgba(226,207,161,.28);background:radial-gradient(75% 75% at 50% 50%,rgba(91,33,182,.26),transparent 70%),linear-gradient(180deg,#130d21,#08060d)}
-.vs-sig-svg{display:block;width:100%;height:auto;max-width:390px;margin:0 auto;overflow:visible}
-.vs-sig-node{cursor:pointer}
-.vs-sig-leg{display:flex;justify-content:center;gap:18px;margin-top:12px;font:500 12px Inter,sans-serif;color:var(--mu)}
-.vs-sig-leg span{display:inline-flex;align-items:center;gap:7px}
-.vs-sig-leg i{display:inline-block;width:14px;height:3px;border-radius:2px}
-.vs-sig-leg .ly{background:var(--g);box-shadow:0 0 8px rgba(226,207,161,.7)}
-.vs-sig-leg .lt{border-top:2px dashed var(--li);height:0}
+.ue-hact{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:4px}
 
-.vs-case{padding:24px 24px 26px;border:1px solid rgba(226,207,161,.3);background:linear-gradient(155deg,rgba(22,14,38,.78),rgba(9,7,15,.94));display:grid;gap:14px}
-.vs-case-hd{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 12px;padding-bottom:12px;border-bottom:1px solid var(--ln)}
-.vs-case-hd h3{font:500 30px/1.08 'Cormorant Garamond',Georgia,serif;color:var(--iv)}
-.vs-case-hd code{font:600 12px/1 'JetBrains Mono',monospace;color:var(--g);padding:4px 9px;border:1px solid rgba(226,207,161,.4)}
-.vs-case-role{font:600 11px/1.3 Cinzel,serif;letter-spacing:.2em;text-transform:uppercase;color:var(--li)}
-.vs-case-nums{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.vs-cnum{padding:11px 13px;border:1px solid rgba(226,207,161,.16);background:rgba(7,6,10,.55)}
-.vs-cnum span{display:block;font:600 10px Cinzel,serif;letter-spacing:.18em;text-transform:uppercase;color:var(--mu2)}
-.vs-cnum b{display:block;margin-top:4px;font:500 26px/1 'Cormorant Garamond',Georgia,serif;color:var(--iv)}
-.vs-cnum b em{font-style:normal;font:500 13px Inter,sans-serif;color:var(--mu);margin-left:6px}
-.vs-case-p{font:400 15px/1.64 Inter,sans-serif;color:#e5ddf2;text-wrap:pretty}
-.vs-rcpt{padding:13px 15px;border-left:2px solid var(--g);background:rgba(6,5,10,.58);display:grid;gap:4px}
-.vs-rcpt b{font:600 10px Cinzel,serif;letter-spacing:.22em;text-transform:uppercase;color:var(--g)}
-.vs-rcpt .rq{font:400 12.5px/1.44 Inter,sans-serif;color:var(--mu2)}
-.vs-rcpt .ra{font:italic 500 18.5px/1.36 'Cormorant Garamond',Georgia,serif;color:var(--iv)}
-.vs-node-pills{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
-.vs-npill{min-height:34px;padding:0 11px;border-radius:999px;border:1px solid rgba(226,207,161,.24);background:rgba(14,10,24,.7);color:var(--mu);font:600 11.5px 'JetBrains Mono',monospace;cursor:pointer;transition:border-color .18s,background .18s,color .18s}
-.vs-npill[aria-selected=true]{border-color:var(--g);background:rgba(226,207,161,.14);color:var(--g)}
+/* ============ 2. PERSONAL MIND MAP: OCTAGRAM + RANKED STACK + ANOMALY ============ */
+.ue-mapgrid{display:grid;grid-template-columns:minmax(0,390px) minmax(0,1fr);gap:24px;align-items:start}
+.ue-sigbox{padding:16px;border:1px solid rgba(226,207,161,.26);background:radial-gradient(75% 75% at 50% 50%,rgba(91,33,182,.26),transparent 70%),linear-gradient(180deg,#130d21,#08060d)}
+.ue-sigsvg{display:block;width:100%;height:auto;max-width:350px;margin:0 auto;overflow:visible}
+.ue-signode{cursor:pointer}
+.ue-sigleg{display:flex;justify-content:center;gap:16px;margin-top:8px;font:500 11.5px Inter,sans-serif;color:var(--mu)}
+.ue-sigleg span{display:inline-flex;align-items:center;gap:6px}
+.ue-sigleg i{display:inline-block;width:12px;height:3px;border-radius:2px}
+.ue-sigleg .ly{background:var(--g)}.ue-sigleg .lt{border-top:2px dashed var(--li);height:0}
 
-/* ============ ACT IV: FOUR-CHAPTER PSYCHOLOGICAL ANATOMY ============ */
-.vs-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-bottom:20px}
-.vs-tab{min-height:48px;padding:10px 12px;border:1px solid rgba(226,207,161,.22);background:rgba(14,10,24,.68);color:var(--mu);font:600 11px/1.25 Cinzel,serif;letter-spacing:.16em;text-transform:uppercase;cursor:pointer;transition:border-color .2s,background .2s,color .2s}
-.vs-tab[aria-selected=true]{border-color:#ead9b8;background:linear-gradient(180deg,#f5ead6,#dfca9f);color:#141018}
-.vs-panel{position:relative;padding:clamp(24px,3.6vw,42px);border:1px solid rgba(226,207,161,.36);background:radial-gradient(88% 90% at 12% 0%,rgba(91,33,182,.26),transparent 62%),linear-gradient(165deg,#150f24,#0a0812 80%)}
-.vs-panel-k{font:600 11px Cinzel,serif;letter-spacing:.24em;text-transform:uppercase;color:var(--g);margin-bottom:8px}
-.vs-panel-h{font:500 clamp(26px,3.2vw,38px)/1.14 'Cormorant Garamond',Georgia,serif;color:var(--iv);margin-bottom:16px}
-.vs-panel-prose{display:grid;gap:14px;max-width:64ch}
-.vs-panel-prose p{font:400 15.5px/1.72 Inter,sans-serif;color:#e5ddf2;text-wrap:pretty}
-.vs-levers{display:grid;gap:14px;margin-top:16px}
-.vs-lever{padding:18px 20px;border:1px solid rgba(226,207,161,.22);background:rgba(8,6,14,.62);display:grid;grid-template-columns:34px 1fr;gap:12px}
-.vs-lever span{font:500 22px/1 'Cormorant Garamond',Georgia,serif;color:var(--g);padding-top:2px}
-.vs-lever b{display:block;font:500 22px/1.18 'Cormorant Garamond',Georgia,serif;color:var(--iv);margin-bottom:6px}
-.vs-lever p{font:400 14.5px/1.64 Inter,sans-serif;color:#dcd3ea}
-.vs-anom-list{display:grid;gap:14px;margin-top:16px}
-.vs-anom-card{padding:18px 20px;border:1px solid rgba(226,207,161,.24);background:rgba(8,6,14,.65);display:grid;gap:10px}
-.vs-anom-top{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px}
-.vs-anom-top b{font:500 22px/1.22 'Cormorant Garamond',Georgia,serif;color:var(--iv)}
-.vs-anom-top em{font:700 12px 'JetBrains Mono',monospace;font-style:normal;color:#141018;background:var(--g);padding:4px 9px;border-radius:999px}
-.vs-anom-bar{position:relative;height:14px;max-width:440px}
-.vs-anom-bar::before{content:"";position:absolute;left:0;right:0;top:50%;height:2px;background:rgba(245,236,220,.14)}
-.vs-anom-fill{position:absolute;top:50%;height:3px;transform:translateY(-50%);background:linear-gradient(90deg,var(--li),var(--g));border-radius:2px}
-.vs-anom-t{position:absolute;top:50%;width:9px;height:9px;transform:translate(-50%,-50%) rotate(45deg);border:1.5px solid var(--li);background:#08060e}
-.vs-anom-m{position:absolute;top:50%;width:12px;height:12px;border-radius:50%;transform:translate(-50%,-50%);background:var(--g);box-shadow:0 0 14px rgba(226,207,161,.85)}
+.ue-stackbox{display:grid;gap:16px}
+.ue-chain{padding:14px 16px;border:1px solid var(--ln);background:rgba(12,8,22,.68);display:grid;gap:8px}
+.ue-chain-k{font:600 10px Cinzel,serif;letter-spacing:.2em;text-transform:uppercase;color:var(--mu2)}
+.ue-chain-seq{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font:700 13px 'JetBrains Mono',monospace}
+.ue-chain-seq b{padding:4px 8px;border-radius:4px;border:1px solid rgba(226,207,161,.24);background:rgba(20,13,34,.8);color:var(--iv)}
+.ue-chain-seq b.top{border-color:var(--g);color:var(--g);background:rgba(226,207,161,.12)}
+.ue-chain-seq b.low{border-color:rgba(230,163,181,.36);color:var(--rose)}
+.ue-chain-seq span{color:var(--mu2);font-weight:400;font-size:11px}
 
-/* ============ ACT V: COLLECTOR CARD STUDIO ============ */
-.vs-studio{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(24px,4.5vw,56px);align-items:center}
-.vs-cprev img{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:10px;border:1px solid rgba(226,207,161,.44);box-shadow:0 36px 90px -24px rgba(124,58,237,.68);background:#0b0814}
-.vs-st-ctrl{display:grid;gap:18px}
-.vs-ctog{display:inline-flex;gap:6px;padding:4px;border:1px solid rgba(226,207,161,.3);background:rgba(12,8,20,.82);width:fit-content}
-.vs-cmode{min-height:42px;padding:0 16px;border:0;background:transparent;color:var(--mu);font:600 11px Cinzel,serif;letter-spacing:.16em;text-transform:uppercase;cursor:pointer}
-.vs-cmode[aria-pressed=true]{background:linear-gradient(180deg,#f5ead6,#dfca9f);color:#141018}
-.vs-st-acts{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:440px}
-.vs-st-note{font:400 14px/1.6 Inter,sans-serif;color:var(--mu);max-width:44ch}
+/* Compact 2-column 8-function percentage bars */
+.ue-fn8{display:grid;grid-template-columns:1fr 1fr;gap:10px 18px;padding:16px;border:1px solid var(--ln);background:rgba(12,8,22,.56)}
+.ue-fnb{display:grid;gap:4px;cursor:pointer;padding:4px 6px;border-radius:4px;border:1px solid transparent;background:transparent;text-align:left}
+.ue-fnb[aria-selected=true]{border-color:rgba(226,207,161,.48);background:rgba(226,207,161,.08)}
+.ue-fnb-t{display:flex;justify-content:space-between;align-items:baseline;font:600 12px 'JetBrains Mono',monospace;color:var(--iv)}
+.ue-fnb-t small{font:400 11px Inter,sans-serif;color:var(--mu2);margin-left:5px}
+.ue-fnb-t em{font-style:normal;color:var(--g)}
+.ue-fnb-bar{height:4px;border-radius:99px;background:rgba(245,236,220,.1);overflow:hidden}
+.ue-fnb-bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#7c3aed,#e2cfa1)}
 
-/* ============ ACT VI: LOOKALIKES + MODEL A TECHNICAL ARCHIVE ============ */
-.vs-alts{display:grid;gap:12px}
-.vs-alt{display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;padding:16px 18px;border:1px solid rgba(226,207,161,.18);background:rgba(14,10,24,.58)}
-.vs-alt img{width:64px;height:70px;object-fit:cover;object-position:56% 28%;border-radius:999px 999px 4px 4px;border:1px solid rgba(226,207,161,.45)}
-.vs-ah{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px}
-.vs-ah b{font:500 25px/1 'Cormorant Garamond',Georgia,serif;color:var(--iv)}
-.vs-ah span{font:italic 500 19px 'Cormorant Garamond',Georgia,serif;color:var(--li)}
-.vs-ah em{margin-left:auto;font:600 12.5px Inter,sans-serif;font-style:normal;color:var(--g)}
-.vs-ad{margin-top:6px;font:400 14.5px/1.58 Inter,sans-serif;color:#dcd3ea}
-.vs-ad b{color:var(--iv)}
+/* Compact selected node readout */
+.ue-nread{padding:14px 16px;border:1px solid rgba(226,207,161,.3);background:linear-gradient(145deg,rgba(24,15,42,.74),rgba(10,8,16,.9));display:grid;gap:6px}
+.ue-nread-h{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.ue-nread-h b{font:500 22px/1.1 'Cormorant Garamond',Georgia,serif;color:var(--iv)}
+.ue-nread-h span{font:600 10px Cinzel,serif;letter-spacing:.18em;text-transform:uppercase;color:var(--li)}
+.ue-nread p{font:400 13.5px/1.54 Inter,sans-serif;color:#dfd6ec}
 
-.vs-vault{margin-top:30px;border-top:1px solid var(--ln);border-bottom:1px solid var(--ln)}
-.vs-vault>summary,.vs-subdet>summary{display:flex;align-items:center;gap:12px;min-height:54px;padding:12px 0;cursor:pointer;list-style:none;font:600 11.5px/1.4 Cinzel,serif;letter-spacing:.18em;text-transform:uppercase;color:var(--g)}
-.vs-vault>summary::-webkit-details-marker,.vs-subdet>summary::-webkit-details-marker{display:none}
-.vs-vault>summary::before,.vs-subdet>summary::before{content:"+";flex:none;width:24px;height:24px;display:grid;place-items:center;border:1px solid rgba(226,207,161,.5);border-radius:50%;font:400 16px/1 Inter,sans-serif}
-.vs-vault[open]>summary::before,.vs-subdet[open]>summary::before{content:"−"}
-.vs-vin{padding:6px 0 26px;color:#ddd4e8;font-size:14.5px}
-.vs-vin h4{margin:22px 0 6px;font:600 11px Cinzel,serif;letter-spacing:.2em;text-transform:uppercase;color:var(--mu)}
-.vs-vin .small{font-size:13.5px;line-height:1.6;color:var(--mu);margin-top:8px}
-.vs-vin .nw{white-space:nowrap}
-.vs-tw{overflow-x:auto;margin-top:8px}
-.vs-vin table{width:100%;border-collapse:collapse;font-size:13.5px}
-.vs-vin th{text-align:start;font-weight:600;color:var(--mu);padding:7px 8px;border-bottom:1px solid var(--ln);white-space:nowrap}
-.vs-vin td{padding:8px 8px;border-bottom:1px solid rgba(226,207,161,.08);white-space:nowrap}
-.vs-vin td .nb{display:inline-block;vertical-align:middle;width:72px;margin-right:8px}
-.vs-vin tr.off td{background:rgba(226,207,161,.08)}
-.vs-all span{display:inline-block;margin:6px 6px 0 0;padding:3px 10px;border:1px solid var(--ln);font:500 13px Inter,sans-serif;color:var(--mu)}
-.vs-all span.me{border-color:var(--g);color:var(--g)}
-.vs-subdet{border-top:1px solid var(--ln);margin-top:12px}
-.vs-ans{list-style:none;padding:0 0 14px;counter-reset:a}
-.vs-ans li{counter-increment:a;position:relative;padding:13px 0 13px 34px;border-top:1px solid rgba(226,207,161,.12)}
-.vs-ans li::before{content:counter(a);position:absolute;left:0;top:14px;font:500 13px Inter,sans-serif;color:var(--mu)}
-.vs-ans .aq{font:400 13.5px/1.5 Inter,sans-serif;color:var(--mu)}
-.vs-ans .aa{margin-top:3px;font:500 19px/1.35 'Cormorant Garamond',Georgia,serif;color:var(--iv)}
-.vs-ans li.off .aa{color:#bdb2c6}
-.vs-chip{display:inline-block;margin:4px 6px 0 0;padding:2px 9px;border:1px solid rgba(242,232,213,.22);border-radius:999px;font:500 12.5px/1.55 Inter,sans-serif;color:var(--mu)}
-.vs-chip.fit{border-color:rgba(226,207,161,.62);color:var(--g)}
+/* Anomaly Cards (the exact card style she loved!) */
+.ue-anoms{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:14px;margin-top:20px}
+.ue-anom{padding:20px;border:1px solid rgba(226,207,161,.32);background:linear-gradient(150deg,rgba(26,16,46,.76),rgba(9,7,15,.94));display:grid;gap:12px;align-content:start}
+.ue-anom-l{font:500 22px/1.24 'Cormorant Garamond',Georgia,serif;color:var(--iv);text-wrap:pretty}
+.ue-anom-chip{display:inline-flex;align-items:center;gap:8px;width:fit-content}
+.ue-anom-chip em{font:700 11.5px 'JetBrains Mono',monospace;font-style:normal;color:#141018;background:var(--g);padding:4px 9px;border-radius:999px}
+.ue-anom-chip span{font:500 12px Inter,sans-serif;color:var(--mu)}
+.ue-gbar{position:relative;height:14px}
+.ue-gbar::before{content:"";position:absolute;left:0;right:0;top:50%;height:2px;background:rgba(245,236,220,.14)}
+.ue-gbar-f{position:absolute;top:50%;height:3px;transform:translateY(-50%);background:linear-gradient(90deg,var(--li),var(--g));border-radius:2px}
+.ue-gbar-t{position:absolute;top:50%;width:9px;height:9px;transform:translate(-50%,-50%) rotate(45deg);border:1.5px solid var(--li);background:#08060e}
+.ue-gbar-m{position:absolute;top:50%;width:12px;height:12px;border-radius:50%;transform:translate(-50%,-50%);background:var(--g);box-shadow:0 0 12px rgba(226,207,161,.85)}
+.ue-rcpt{padding:11px 13px;border-left:2px solid var(--g);background:rgba(6,5,10,.55);display:grid;gap:4px}
+.ue-rcpt b{font:600 9.5px Cinzel,serif;letter-spacing:.2em;text-transform:uppercase;color:var(--g)}
+.ue-rcpt .rq{font:400 12px/1.4 Inter,sans-serif;color:var(--mu2)}
+.ue-rcpt .ra{font:italic 500 17.5px/1.32 'Cormorant Garamond',Georgia,serif;color:var(--iv)}
 
-.vs-foot{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:38px 0 84px}
+/* ============ 3. MODEL A 4-BLOCK MIND DIAGRAM (EGO / SUPER-EGO / SUPER-ID / ID) ============ */
+.ue-blocks{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.ue-blk{padding:18px;border:1px solid var(--ln);background:linear-gradient(160deg,rgba(20,13,34,.72),rgba(9,7,14,.92));display:grid;gap:12px}
+.ue-blk.is-ego{border-color:rgba(226,207,161,.46);background:radial-gradient(90% 90% at 0% 0%,rgba(226,207,161,.12),transparent 65%),linear-gradient(160deg,#181128,#0a0812)}
+.ue-blk.is-sego{border-color:rgba(230,163,181,.32)}
+.ue-blk-hd{display:flex;justify-content:space-between;align-items:baseline}
+.ue-blk-hd b{font:600 11.5px Cinzel,serif;letter-spacing:.22em;text-transform:uppercase;color:var(--g)}
+.ue-blk.is-sego .ue-blk-hd b{color:var(--rose)}
+.ue-blk.is-sid .ue-blk-hd b{color:var(--li)}
+.ue-blk.is-id .ue-blk-hd b{color:var(--mu)}
+.ue-blk-hd span{font:400 12px Inter,sans-serif;color:var(--mu2)}
+.ue-blk-pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ue-slot{padding:12px;border:1px solid rgba(226,207,161,.16);background:rgba(7,6,11,.6);display:grid;gap:4px}
+.ue-slot-t{display:flex;justify-content:space-between;align-items:baseline}
+.ue-slot-t code{font:700 15px 'JetBrains Mono',monospace;color:var(--iv)}
+.ue-slot-t em{font:600 11px 'JetBrains Mono',monospace;font-style:normal;color:var(--g)}
+.ue-slot b{font:600 10px Cinzel,serif;letter-spacing:.14em;text-transform:uppercase;color:var(--li)}
+.ue-slot.is-polr b{color:var(--rose)}
+.ue-slot span{font:400 12.5px/1.42 Inter,sans-serif;color:#d6cce4}
+
+/* ============ 4. OUTER (STEREOTYPE + ICONS) -> INNER (DARKER LAYER) ============ */
+.ue-dual{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.ue-card{padding:20px 22px;border:1px solid var(--ln);background:rgba(14,10,24,.66);display:grid;gap:8px;align-content:start}
+.ue-card.is-truth{border-color:rgba(226,207,161,.4);background:radial-gradient(90% 90% at 10% 0%,rgba(109,40,217,.26),transparent 65%),rgba(14,10,24,.82)}
+.ue-card b{font:600 10.5px Cinzel,serif;letter-spacing:.22em;text-transform:uppercase;color:var(--mu2)}
+.ue-card.is-truth b{color:var(--g)}
+.ue-card p{font:500 21px/1.34 'Cormorant Garamond',Georgia,serif;color:var(--iv)}
+
+.ue-icons{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.ue-icon-chip{padding:8px 14px;border-radius:999px;border:1px solid rgba(226,207,161,.26);background:rgba(16,11,28,.75);font:500 13px Inter,sans-serif;color:#e6ddf4}
+.ue-icon-chip small{color:var(--mu2);margin-left:6px;font-size:11.5px}
+
+.ue-dark3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}
+.ue-dcard{padding:20px;border:1px solid rgba(230,163,181,.24);background:linear-gradient(165deg,rgba(42,14,32,.46),rgba(8,6,12,.94));display:grid;gap:8px;align-content:start}
+.ue-dcard b{font:600 10.5px Cinzel,serif;letter-spacing:.22em;text-transform:uppercase;color:var(--rose)}
+.ue-dcard h3{font:500 22px/1.15 'Cormorant Garamond',Georgia,serif;color:var(--iv)}
+.ue-dcard p{font:400 13.5px/1.56 Inter,sans-serif;color:#ded5ec}
+
+/* ============ 5. LIFE GRID (POINT 6) + DIMENSIONAL TRAIT BARS ============ */
+.ue-life6{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.ue-lcard{padding:18px;border:1px solid var(--ln);background:linear-gradient(155deg,rgba(18,12,30,.72),rgba(8,7,13,.92));display:grid;gap:6px;align-content:start}
+.ue-lcard b{font:600 10.5px Cinzel,serif;letter-spacing:.22em;text-transform:uppercase;color:var(--g)}
+.ue-lcard p{font:400 14px/1.56 Inter,sans-serif;color:#e2d9f0}
+
+.ue-dimbox{margin-top:18px;padding:20px;border:1px solid rgba(226,207,161,.26);background:rgba(12,8,22,.68);display:grid;grid-template-columns:1fr 1fr;gap:16px 26px}
+.ue-dim{display:grid;gap:6px}
+.ue-dim-h{display:flex;justify-content:space-between;align-items:baseline}
+.ue-dim-h b{font:600 10.5px Cinzel,serif;letter-spacing:.18em;text-transform:uppercase;color:var(--g)}
+.ue-dim-h span{font:500 12px Inter,sans-serif;color:var(--iv)}
+.ue-dim-ends{display:flex;justify-content:space-between;font:400 11px Inter,sans-serif;color:var(--mu2)}
+.ue-dim-track{position:relative;height:6px;border-radius:99px;background:rgba(245,236,220,.1)}
+.ue-dim-track i{position:absolute;top:0;bottom:0;left:0;border-radius:99px;background:linear-gradient(90deg,rgba(124,58,237,.75),var(--g))}
+
+/* ============ 6. LOOKALIKES + COLLECTOR CARD + COLLAPSED VAULT ============ */
+.ue-alts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.ue-alt{padding:14px;border:1px solid var(--ln);background:rgba(14,10,24,.62);display:grid;gap:8px;align-content:start}
+.ue-alt-top{display:flex;align-items:center;gap:12px}
+.ue-alt-top img{width:46px;height:50px;object-fit:cover;object-position:56% 28%;border-radius:999px 999px 4px 4px;border:1px solid rgba(226,207,161,.45)}
+.ue-alt-top b{display:block;font:500 22px/1 'Cormorant Garamond',Georgia,serif;color:var(--iv)}
+.ue-alt-top span{display:block;font:italic 500 15px 'Cormorant Garamond',Georgia,serif;color:var(--li)}
+.ue-alt-top em{margin-left:auto;font:600 11.5px 'JetBrains Mono',monospace;font-style:normal;color:var(--g)}
+.ue-alt p{font:400 13px/1.48 Inter,sans-serif;color:var(--mu)}
+
+.ue-studio{display:grid;grid-template-columns:minmax(0,280px) minmax(0,1fr);gap:28px;align-items:center}
+.ue-cprev img{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:10px;border:1px solid rgba(226,207,161,.42);box-shadow:0 30px 80px -22px rgba(124,58,237,.65);background:#0b0814}
+.ue-ctog{display:inline-flex;gap:6px;padding:4px;border:1px solid rgba(226,207,161,.28);background:rgba(12,8,20,.82);width:fit-content;margin-bottom:16px}
+.ue-cmode{min-height:40px;padding:0 14px;border:0;background:transparent;color:var(--mu);font:600 10.5px Cinzel,serif;letter-spacing:.16em;text-transform:uppercase;cursor:pointer}
+.ue-cmode[aria-pressed=true]{background:linear-gradient(180deg,#f5ead6,#dfca9f);color:#141018}
+.ue-st-acts{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:400px}
+
+.ue-vault{margin-top:26px;border-top:1px solid var(--ln);border-bottom:1px solid var(--ln)}
+.ue-vault>summary,.ue-subdet>summary{display:flex;align-items:center;gap:12px;min-height:52px;padding:12px 0;cursor:pointer;list-style:none;font:600 11px/1.4 Cinzel,serif;letter-spacing:.18em;text-transform:uppercase;color:var(--g)}
+.ue-vault>summary::-webkit-details-marker,.ue-subdet>summary::-webkit-details-marker{display:none}
+.ue-vault>summary::before,.ue-subdet>summary::before{content:"+";flex:none;width:22px;height:22px;display:grid;place-items:center;border:1px solid rgba(226,207,161,.5);border-radius:50%;font:400 15px/1 Inter,sans-serif}
+.ue-vault[open]>summary::before,.ue-subdet[open]>summary::before{content:"−"}
+.ue-vin{padding:6px 0 22px;color:#ddd4e8;font-size:14px}
+.ue-vin h4{margin:20px 0 6px;font:600 11px Cinzel,serif;letter-spacing:.18em;text-transform:uppercase;color:var(--mu)}
+.ue-vin .small{font-size:13px;line-height:1.58;color:var(--mu);margin-top:6px}
+.ue-tw{overflow-x:auto;margin-top:8px}
+.ue-vin table{width:100%;border-collapse:collapse;font-size:13px}
+.ue-vin th{text-align:start;font-weight:600;color:var(--mu);padding:6px 8px;border-bottom:1px solid var(--ln);white-space:nowrap}
+.ue-vin td{padding:7px 8px;border-bottom:1px solid rgba(226,207,161,.08);white-space:nowrap}
+.ue-vin td .nb{display:inline-block;vertical-align:middle;width:64px;margin-right:6px}
+.ue-vin tr.off td{background:rgba(226,207,161,.08)}
+.ue-all span{display:inline-block;margin:6px 6px 0 0;padding:3px 9px;border:1px solid var(--ln);font:500 12.5px Inter,sans-serif;color:var(--mu)}
+.ue-all span.me{border-color:var(--g);color:var(--g)}
+.ue-subdet{border-top:1px solid var(--ln);margin-top:12px}
+.ue-ans{list-style:none;padding:0 0 12px;counter-reset:a}
+.ue-ans li{counter-increment:a;position:relative;padding:12px 0 12px 32px;border-top:1px solid rgba(226,207,161,.12)}
+.ue-ans li::before{content:counter(a);position:absolute;left:0;top:13px;font:500 12.5px Inter,sans-serif;color:var(--mu)}
+.ue-ans .aq{font:400 13px/1.45 Inter,sans-serif;color:var(--mu)}
+.ue-ans .aa{margin-top:3px;font:500 18px/1.3 'Cormorant Garamond',Georgia,serif;color:var(--iv)}
+.ue-chip{display:inline-block;margin:4px 5px 0 0;padding:2px 8px;border:1px solid rgba(242,232,213,.22);border-radius:999px;font:500 12px/1.5 Inter,sans-serif;color:var(--mu)}
+.ue-chip.fit{border-color:rgba(226,207,161,.62);color:var(--g)}
+.ue-foot{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:34px 0 80px}
 
 @media(max-width:860px){
- .vs-hero{grid-template-columns:1fr;gap:24px;padding:82px 0 36px}
- .vs-card3d{width:min(280px,78vw)}
- .vs-hero-act .vs-btn-gold{width:100%}
- .vs-sig-grid,.vs-studio,.vs-foot{grid-template-columns:1fr}
- .vs-tabs{grid-template-columns:1fr 1fr}
- .vs-cprev{width:min(270px,76vw);margin:0 auto}
- .vs-ctog{display:flex;width:100%}.vs-cmode{flex:1}
- .vs-st-acts{grid-template-columns:1fr;max-width:none}
- .vs-mir{padding:16px 16px}
- .vs-mir-why,.vs-mir-tag{margin-left:0}
+ .ue-hero,.ue-mapgrid,.ue-blocks,.ue-dual,.ue-dark3,.ue-life6,.ue-dimbox,.ue-alts,.ue-studio,.ue-foot{grid-template-columns:1fr}
+ .ue-hero{padding:80px 0 34px;gap:22px}
+ .ue-avcard{width:min(248px,72vw)}
+ .ue-axes{grid-template-columns:1fr}
+ .ue-hact .ue-btn-g{width:100%}
+ .ue-cprev{width:min(256px,72vw);margin:0 auto}
+ .ue-ctog{display:flex;width:100%}.ue-cmode{flex:1}
+ .ue-st-acts{grid-template-columns:1fr;max-width:none}
 }
 @media(max-width:600px){
- .vs-tw{overflow:visible}.vs-vin .tp{display:none}.vs-vin table{font-size:13px}.vs-vin th,.vs-vin td{padding:7px 4px}.vs-vin td .nb{width:42px;margin-right:5px}
+ .ue-tw{overflow:visible}.ue-vin .tp{display:none}.ue-vin th,.ue-vin td{padding:6px 4px}.ue-vin td .nb{width:38px}
 }
 </style>
 </head>
@@ -2011,7 +2027,7 @@ function loadPreview(code){
   settled=settleInfo(c,run,c,items,bans);
  }
  st={order:Q.map(q=>q.id),ans,i:Q.length-1,bonus:null,bonusDone:true,done:true,top:c,settled,fresh:false};
- V.isPreview=true;V.cardStyle='arcana';V.sigNode=null;V.anatTab='engine';V.mirSet={};return true}
+ V.isPreview=true;V.cardStyle='arcana';V.sigNode=null;return true}
 
 function route(){
  let raw=location.hash.slice(1)||'home';
@@ -2025,7 +2041,7 @@ function route(){
  if(h==='result'&&st.fresh){st.fresh=false;saveSt();setTimeout(confetti,500)}
  window.scrollTo(0,0)}
 
-/* ---------- v27: Velvet Sanctuary Psychological Dossier & Arcane Psyche Sigil ---------- */
+/* ---------- v28: UnlockedEgo Visual Dossier (Cofounder's 6-Point Progressive Depth Blueprint) ---------- */
 const UC={
   "ILE": {
     "full": "Intuitive-Logical Extravert",
@@ -2569,101 +2585,68 @@ const FX={
 const AV_DATA={};
 const clean=x=>String(x).replace(/\*/g,'').replace(/^\s*Final question:\s*/i,'');
 const PNAME=['','Leading','Creative','Role','Blind Spot (PoLR)','Suggestive','Mobilizing','Ignoring','Demonstrative'];
-const PROLE={
- 1:'Your crown lens. The automatic filter through which reality registers before you even choose to think.',
- 2:'Your active instrument. Flexible, sharp, and deployed intentionally to shape the world around you.',
- 3:'Your social armor. You can cover it briefly in public, though sustaining it quietly drains you.',
- 4:'Your fracture point (PoLR). Harsh external judgment or rigid demands here hit a raw nerve.',
- 5:'Your hidden hunger. Quietly valued and restorative when present, though hard to generate alone.',
- 6:'Your proving ground. You actively want to sharpen this muscle and take pride when it holds up.',
- 7:'Your quiet competence. Capable when pressed, yet you rarely respect it enough to build a life around it.',
- 8:'Your background instinct. Strong and fluent in the wings, operating smoothly without asking for credit.'
-};
+const MBTI_MAP={ILE:'ENTP',SEI:'ISFJ',ESE:'ESFJ',LII:'INTP',EIE:'ENFJ',LSI:'ISTJ',SLE:'ESTP',IEI:'INFJ',SEE:'ESFP',ILI:'INTJ',LIE:'ENTJ',ESI:'ISFP',LSE:'ESTJ',EII:'INFP',IEE:'ENFP',SLI:'ISTP'};
 const FN_META={
- Ni:{title:'Inner Vision',short:'Vision',desc:'Tracks arcs over time, turning points, subtext, and where momentum is quietly leading.'},
- Fe:{title:'Emotional Atmosphere',short:'Atmosphere',desc:'Reads and shifts the emotional weather of a room through tone, warmth, timing, and expression.'},
- Te:{title:'Pragmatic Systems',short:'Systems',desc:'Measures objective efficiency, concrete utility, raw output, and step-by-step execution.'},
- Ti:{title:'Internal Logic',short:'Logic',desc:'Tests coherence, definitions, structural truth, and whether the pieces genuinely fit.'},
- Se:{title:'Direct Force',short:'Force',desc:'Claims ground, reads power dynamics instantly, pushes back under pressure, and initiates action.'},
- Si:{title:'Sensory Ease',short:'Ease',desc:'Monitors physical comfort, bodily signals, pacing, taste, and environmental harmony.'},
- Fi:{title:'Personal Bonds',short:'Bonds',desc:'Weighs moral sincerity, personal loyalty, unspoken distance, and who truly belongs close.'},
- Ne:{title:'Open Potential',short:'Potential',desc:'Maps hidden angles, alternate paths, novelty, and what a person or idea could still become.'}
+ Ni:{adj:'Vision',title:'Inner Vision',line:'Senses arcs, timing, and endings before evidence catches up.'},
+ Fe:{adj:'Atmosphere',title:'Emotional Atmosphere',line:'Reads and shifts the emotional weather of any room.'},
+ Te:{adj:'Systems',title:'Pragmatic Systems',line:'Measures objective utility, efficiency, and raw output.'},
+ Ti:{adj:'Logic',title:'Internal Logic',line:'Tests structural truth, definitions, and consistency.'},
+ Se:{adj:'Force',title:'Direct Force',line:'Claims space, reads power instantly, and pushes outcomes.'},
+ Si:{adj:'Comfort',title:'Sensory Ease',line:'Tracks physical balance, pacing, taste, and comfort.'},
+ Fi:{adj:'Bonds',title:'Personal Bonds',line:'Weighs private loyalty, sincerity, and unspoken distance.'},
+ Ne:{adj:'Potential',title:'Open Potential',line:'Spots alternate angles, novelty, and hidden paths.'}
 };
 
-/* Bespoke deep psychological profile for IEI (flagship type perfected first) */
-const DEEP={
+/* Flagship IEI Visual Dossier Data (tight, zero-bloat, human, progressive light -> dark) */
+const TYPE_PACK={
  IEI:{
-  quote:'You watch life unfold like a film you have already seen the ending to.',
-  engine:[
-   'People often mistake your stillness for passivity because they cannot hear how loud the cinema inside your mind is. You do not experience life as isolated tasks; you experience it as trajectories, turning points, and shifting air. While others lunge at whatever is loudest in front of them, you stand half a step back and watch where the current is actually carrying everyone.',
-   'When you move, you rarely use brute force. Your creative instrument is emotional atmosphere: a timed pause, an ironic remark, a sudden warmth that cracks a stiff room open without anyone realizing you steered it. You are not trying to dominate people; you are shifting the weather until reality bends on its own.'
+  tagline:'Reads timing before the clock starts, and bends rooms through atmosphere rather than force.',
+  stereotype:'The passive, head-in-the-clouds dreamer lost in poetry and romance.',
+  reality:'A quiet strategist of mood and timing. Still on the outside, hyper-aware underneath.',
+  icons:[['Princess Diana','Icon'],['Vincent van Gogh','Artist'],['Kurt Cobain','Musician'],['Lana Del Rey','Lyricist']],
+  dark:[
+   ['The Dark Secret','Rehearsing entire futures','Waiting for the perfect sign until real openings pass while you are still picturing them.'],
+   ['The Hidden Wound','Te PoLR · Efficiency','Cold metrics and being called "unproductive" hit a quiet fear of failing in a machine world.'],
+   ['Under Pressure','Quiet shutdown','You do not get loud; you retreat into heavy moods while practical tasks pile up behind closed doors.']
   ],
-  shadow:[
-   'Every mind has one quiet fracture point. For IEI, that fault line is Pragmatic Systems (Te). Dry checklists, strict hourly quotas, and cold factual dissection do far more than bore you; they trigger a quiet terror that you are a ghost who cannot survive inside a machine world.',
-   'When you run empty, you do not get loud. You disappear inward into heavy moods and elaborate daydreams while ordinary logistics, messages, and obligations pile up untouched behind the door, feeding the exact self-doubt you were trying to outrun.'
+  life:[
+   ['In Love','All-in on depth, emotional resonance, and unspoken loyalty. Surface small talk bores you fast.'],
+   ['At Work','Excels in psychology, writing, art, and strategy. Wilts under rigid clock-punching routines.'],
+   ['As a Friend','The confidant who notices someone is off before they speak. Few friends, fiercely kept.'],
+   ['Strengths','Reading motives early, spotting turning points, disarming tense rooms with one timed line.'],
+   ['Struggles','Turning vivid inner plans into cold daily execution; dry bureaucracy and strict deadlines.'],
+   ['How You Learn','Through stories, patterns, and big-picture meaning first, never rote drills or dry manuals.']
   ],
-  unlock:[
-   ['Move before the mood arrives','Your mind waits for inner resonance before acting, which traps your sharpest instincts in rehearsal. Pick one physical first move and execute it cold before your imagination negotiates you out of it.'],
-   ['Stop grading your worth on assembly-line speed','Trying to turn yourself into a raw-output machine burns your real engine dry. Build minimal external rails for boring logistics, and put your ambition where foresight, psychology, and influence actually compound.'],
-   ['Name the turn while it can still be steered','You routinely watch outcomes unfold in slow motion because you waited for hard proof before speaking. Trust your pattern recognition early enough to change the ending instead of mourning it afterward.']
-  ],
-  mirrors:[
-   ['You often sense that a person, plan, or mood is turning sour weeks before you have a single hard fact to prove it, so you stay quiet rather than sound irrational.','Leading · Inner Vision (Ni)','Your dominant function compresses subtle shifts in tone and timing into an involuntary forecast. You see the trajectory long before external evidence catches up.'],
-   ['Being measured on raw speed, checklists, or dry logistical output leaves you feeling strangely hollow, and being called lazy or impractical cuts deeper than open conflict.','Blind Spot · Pragmatic Systems (Te PoLR)','Dry optimization sits in your fourth position, your point of least resistance. Rigid productivity grading drains your battery faster than real emotional crisis ever does.'],
-   ['You rarely fix a tense room by arguing louder. You drop one timed remark or shift your tone by half a degree, and watch everyone’s shoulders drop.','Creative · Emotional Atmosphere (Fe)','Your second function works as a scalpel rather than a megaphone. You alter the emotional climate so outcomes move without brute confrontation.'],
-   ['You can rehearse an entire future in your head while waiting for the moment to feel ripe, until weeks slip past and the opening closes while you were still picturing it.','The Vision-Action Loop (Ni over Se)','Because foresight comes effortlessly and physical initiation sits low in your base stack, waiting for inner alignment easily hardens into paralysis.']
-  ]
+  quote:'You watch life unfold like a film you have already seen the ending to.'
  }
 };
 
-const VARIANT_NAME={
- Se:'Armored',Ti:'Analytical',Fe:'Magnetic',Ni:'Prophetic',
- Te:'Tactical',Fi:'Guarded',Ne:'Restless',Si:'Grounded'
-};
-
+const VARIANT_NAME={Se:'Armored',Ti:'Analytical',Fe:'Magnetic',Ni:'Prophetic',Te:'Tactical',Fi:'Guarded',Ne:'Restless',Si:'Grounded'};
 const ix=v=>Math.max(5,Math.min(95,Math.round(50+50*v)));
 const rx=v=>Math.max(0,Math.min(100,Math.round(50+50*v)));
-const fx=e=>{const f=(FX&&FX[e])||{},m=FN_META[e];return{name:m.title,short:m.short,desc:m.desc,power:f.power||m.desc,zones:f.zones||{}}};
 const ucOf=c=>UC[c]||{};
 const plural=c=>c+'s';
 const fitOf=(ef,X)=>Object.keys(ef).reduce((a,e)=>a+(ef[e].value||0)*X.V[e]+.8*(ef[e].strength||0)*X.S[e],0);
 const tZone=(u,e)=>({1:'engine',2:'engine',3:'drain',4:'drain',5:'crave',6:'crave',7:'cando',8:'cando'})[u.m[e]];
-const ZW={engine:'their core engine',crave:'what they quietly hunger for',cando:'a background skill they shrug off',drain:'their friction point'};
-const PW={1:'their leading lens',2:'their creative tool',3:'their social armor',4:'their blind spot',5:'their suggestive hunger',6:'their mobilizing drive',7:'their ignoring background',8:'their demonstrative wing'};
 
 function topTwo(){const{r,P}=rank(st.ans);const t=T[st.top];const rest=r.filter(x=>x.c!==t.c);const run=st.settled?(st.settled.a===t.c?st.settled.b:st.settled.a):rest[0].c;const pOf=c=>(r.find(x=>x.c===c)||{p:0}).p;return{r,P,t,run:T[run],pct:Math.round(pOf(t.c)*100),rpct:Math.round(pOf(run)*100)}}
 function tieShort(t){const s=st.settled;if(!s)return '';if(s.n==null)return t.c+' won tiebreak';if(s.tie)return t.c+' held on tie';return t.c+' won '+s.w+' of '+s.n}
 
-function strictReceipt(e,P){
- const wantS=P.S[e]>=0?1:-1,wantV=P.V[e]>=0?1:-1;
- let best=null,bs=0;
- for(const q of Q){
-  const i=st.ans[q.id];if(i==null)continue;
-  const o=q.options[i],ef=o.effect[e];if(!ef)continue;
-  const ds=(ef.strength||0)*wantS,dv=(ef.value||0)*wantV;
-  if(ds<0||dv<0)continue;
-  const own=ds+dv;if(own<1.5)continue;
-  const other=Math.max(0,...Object.keys(o.effect).filter(k=>k!==e).map(k=>Math.abs(o.effect[k].strength||0)+Math.abs(o.effect[k].value||0)));
-  if(other>own)continue;
-  const sc=own*2-other*.6;
-  if(sc>bs){bs=sc;best={q:clean(q.text),a:clean(o.text)}}
- }return best}
-
 const DEVL={
- Ne:{su:'You generate sharp alternate angles faster than a textbook {t}.',sd:'You chase fewer scattered possibilities than most {t} and stay locked on one track.',vu:'Novelty and open territory pull harder on you than on most {t}.',vd:'Endless options appeal less to you than to most {t}.'},
- Ni:{su:'You read timing and long-range trajectories more sharply than most {t}.',sd:'You forecast less obsessively than most {t} and meet turns as they come.',vu:'Long-term meaning and direction weigh heavier on you than on most {t}.',vd:'Distant forecasts hold less pull on you than on most {t}.'},
- Se:{su:'Unlike the soft stereotype of {t}, when someone leans on you, a hard spine snaps into place.',sd:'You step clear of brute confrontation faster than most {t}.',vu:'High stakes, agency, and direct impact pull harder on you than on most {t}.',vd:'Power games leave you colder than they leave most {t}.'},
- Si:{su:'You track physical pacing and sensory balance more closely than most {t}.',sd:'You ignore bodily comfort longer than most {t} when locked into a pursuit.',vu:'Grounded ease and physical harmony matter more to you than to most {t}.',vd:'Routine comfort sits lower on your radar than for most {t}.'},
- Te:{su:'You cut through practical logistics far cleaner than a textbook {t}.',sd:'Dry external optimization wears you down faster than most {t}.',vu:'Measurable results and workable machinery matter more to you than to most {t}.',vd:'Raw productivity metrics move you less than they move most {t}.'},
- Ti:{su:'You demand far tighter logical coherence than the textbook {t} stereotype.',sd:'Formal rule-building interests you less than it interests most {t}.',vu:'Clean internal truth and structural logic matter more to you than to most {t}.',vd:'Formal proofs matter less to you than lived resonance.'},
- Fe:{su:'You read and bend the emotional weather of a room more forcefully than most {t}.',sd:'Broadcasting emotion openly comes less naturally to you than to most {t}.',vu:'Vivid shared emotion matters more to you than to most {t}.',vd:'Loud group sentiment moves you less than it moves most {t}.'},
- Fi:{su:'You read private motives and hidden loyalty lines more sharply than most {t}.',sd:'Unspoken relational politics sit further back for you than for most {t}.',vu:'Deep one-to-one loyalty weighs heavier on you than on most {t}.',vd:'You keep social distance lighter than most {t}.'}
+ Ne:{su:'You spot sharp alternate angles faster than most {t}.',sd:'You chase fewer scattered options than most {t}.',vu:'Novelty pulls harder on you than on most {t}.',vd:'Endless options move you less than most {t}.'},
+ Ni:{su:'You read timing and trajectories sharper than most {t}.',sd:'You forecast less far ahead than most {t}.',vu:'Long-term direction weighs heavier on you than on most {t}.',vd:'Distant forecasts hold less pull on you than on most {t}.'},
+ Se:{su:'Unlike the soft stereotype of {t}, when someone leans on you, a hard spine snaps into place.',sd:'You step back from brute conflict faster than most {t}.',vu:'High stakes and direct impact pull harder on you than on most {t}.',vd:'Power games leave you colder than most {t}.'},
+ Si:{su:'You track physical pacing and comfort closer than most {t}.',sd:'You ignore bodily comfort longer than most {t}.',vu:'Grounded ease matters more to you than to most {t}.',vd:'Routine comfort sits lower on your radar than for most {t}.'},
+ Te:{su:'You cut through practical logistics cleaner than a textbook {t}.',sd:'Dry external optimization drains you faster than most {t}.',vu:'Measurable results matter more to you than to most {t}.',vd:'Raw productivity metrics move you less than most {t}.'},
+ Ti:{su:'You demand tighter logical coherence than the textbook {t}.',sd:'Formal systems interest you less than most {t}.',vu:'Structural truth weighs heavier on you than on most {t}.',vd:'Formal proofs matter less to you than resonance.'},
+ Fe:{su:'You bend the emotional weather of a room harder than most {t}.',sd:'Broadcasting emotion comes less naturally than for most {t}.',vu:'Vivid shared emotion matters more to you than to most {t}.',vd:'Loud group sentiment moves you less than most {t}.'},
+ Fi:{su:'You read private motives sharper than most {t}.',sd:'Unspoken relational politics sit further back for you than for most {t}.',vu:'Deep one-to-one loyalty weighs heavier on you than on most {t}.',vd:'You keep social distance lighter than most {t}.'}
 };
 
 function breaks(t,P){
  const D=[];for(const e of ELS){D.push({e,k:'s',d:P.S[e]-t.S[e],tm:t.S[e],me:P.S[e]});D.push({e,k:'v',d:(P.V[e]-t.V[e]*.6),tm:t.V[e]*.6,me:P.V[e]})}
  D.sort((a,b)=>Math.abs(b.d)-Math.abs(a.d));const used=new Set(),out=[];
- for(const x of D){if(out.length>=3||Math.abs(x.d)<.55)break;if(used.has(x.e))continue;const dir=x.d>0?'u':'d';
+ for(const x of D){if(out.length>=2||Math.abs(x.d)<.55)break;if(used.has(x.e))continue;const dir=x.d>0?'u':'d';
   if(dir==='u'?x.me<.1:x.me>-.1)continue;
   let best=null,bv=0;for(const q of Q){const i=st.ans[q.id];if(i==null)continue;const o=q.options[i],ef=o.effect[x.e];if(!ef)continue;const w=(x.k==='s'?ef.strength:ef.value)||0;const sv=dir==='u'?w:-w;if(sv<1)continue;
    const other=Math.max(0,...Object.keys(o.effect).filter(k=>k!==x.e).map(k=>Math.max(Math.abs(o.effect[k].strength||0),Math.abs(o.effect[k].value||0))));if(other>sv&&sv<2)continue;
@@ -2673,112 +2656,42 @@ function breaks(t,P){
 
 function variantInfo(t,B){
  const b0=B[0];
- if(b0&&b0.delta>=20){
-  const adj=VARIANT_NAME[b0.e]||'Divergent';
-  return{tag:adj+' Variant',full:'The '+adj+' '+t.name.replace(/^The\s+/,''),stat:b0.e+' '+(b0.delta>0?'+':'')+b0.delta};
- }
+ if(b0&&b0.delta>=20){const adj=VARIANT_NAME[b0.e]||'Divergent';return{tag:adj+' Variant',full:'The '+adj+' '+t.name.replace(/^The\s+/,''),stat:b0.e+' +'+b0.delta}}
  return{tag:'Pure Archetype',full:t.name,stat:t.b+'-'+t.cr+' Core'};
 }
 
-/* Clockwise Model A compass: 12:00 Crown (Pos 1), 6:00 Fracture (Pos 4 PoLR) */
-function sigilOrder(t){
- const byP=p=>ELS.find(e=>t.m[e]===p);
- return[byP(1),byP(2),byP(8),byP(7),byP(4),byP(3),byP(5),byP(6)];
-}
+function sigilOrder(t){const byP=p=>ELS.find(e=>t.m[e]===p);return[byP(1),byP(2),byP(8),byP(7),byP(4),byP(3),byP(5),byP(6)]}
 
 function buildSigilSVG(t,P,sel){
  const ord=sigilOrder(t),cx=200,cy=200,R=136;
  const pt=(i,val)=>{const a=(-Math.PI/2)+(i*Math.PI/4),r=R*(0.16+0.84*(val/100));return[cx+r*Math.cos(a),cy+r*Math.sin(a)]};
- const rings=[25,50,75,100].map(p=>{
-  const pts=ord.map((_,i)=>pt(i,p).map(n=>n.toFixed(1)).join(',')).join(' ');
-  return '<polygon points="'+pts+'" fill="none" stroke="rgba(226,207,161,'+(p===100?.28:.12)+')" stroke-width="1"/>';
- }).join('');
+ const rings=[25,50,75,100].map(p=>'<polygon points="'+ord.map((_,i)=>pt(i,p).map(n=>n.toFixed(1)).join(',')).join(' ')+'" fill="none" stroke="rgba(226,207,161,'+(p===100?.28:.12)+')" stroke-width="1"/>').join('');
  const spokes=ord.map((_,i)=>{const[x2,y2]=pt(i,100);return '<line x1="'+cx+'" y1="'+cy+'" x2="'+x2.toFixed(1)+'" y2="'+y2.toFixed(1)+'" stroke="rgba(226,207,161,.14)" stroke-width="1"/>'}).join('');
  const typPts=ord.map((e,i)=>pt(i,ix(t.S[e])).map(n=>n.toFixed(1)).join(',')).join(' ');
  const youPts=ord.map((e,i)=>pt(i,ix(P.S[e])).map(n=>n.toFixed(1)).join(',')).join(' ');
  const nodes=ord.map((e,i)=>{
   const[nx,ny]=pt(i,ix(P.S[e]));
-  const a=(-Math.PI/2)+(i*Math.PI/4),lx=cx+(R+28)*Math.cos(a),ly=cy+(R+28)*Math.sin(a)+4;
+  const a=(-Math.PI/2)+(i*Math.PI/4),lx=cx+(R+26)*Math.cos(a),ly=cy+(R+26)*Math.sin(a)+4;
   const isS=e===sel,isPoLR=t.m[e]===4,isTop=t.m[e]===1;
-  return '<g class="vs-sig-node" data-sig="'+e+'" role="button" tabindex="0" aria-label="Inspect '+e+'">'
-   +(isS?'<circle cx="'+nx.toFixed(1)+'" cy="'+ny.toFixed(1)+'" r="13" fill="rgba(226,207,161,.2)" stroke="#e2cfa1" stroke-width="1.5"/>':'')
-   +'<circle cx="'+nx.toFixed(1)+'" cy="'+ny.toFixed(1)+'" r="'+(isS?6:4.5)+'" fill="'+(isPoLR?'#e6a3b5':'#f6eedf')+'" stroke="#06050a" stroke-width="1.5"/>'
-   +'<circle cx="'+lx.toFixed(1)+'" cy="'+(ly-4).toFixed(1)+'" r="20" fill="transparent"/>'
-   +'<text x="'+lx.toFixed(1)+'" y="'+ly.toFixed(1)+'" text-anchor="middle" fill="'+(isS?'#f6eedf':isPoLR?'#e6a3b5':isTop?'#e2cfa1':'#bfb3ce')+'" font-family="JetBrains Mono,monospace" font-size="'+(isS?14:12.5)+'" font-weight="700">'+e+'</text>'
-   +'</g>';
+  return '<g class="ue-signode" data-sig="'+e+'" role="button" tabindex="0" aria-label="'+e+'">'
+   +(isS?'<circle cx="'+nx.toFixed(1)+'" cy="'+ny.toFixed(1)+'" r="12" fill="rgba(226,207,161,.2)" stroke="#e2cfa1" stroke-width="1.5"/>':'')
+   +'<circle cx="'+nx.toFixed(1)+'" cy="'+ny.toFixed(1)+'" r="'+(isS?5.8:4.2)+'" fill="'+(isPoLR?'#e6a3b5':'#f6eedf')+'" stroke="#06050a" stroke-width="1.5"/>'
+   +'<circle cx="'+lx.toFixed(1)+'" cy="'+(ly-4).toFixed(1)+'" r="18" fill="transparent"/>'
+   +'<text x="'+lx.toFixed(1)+'" y="'+ly.toFixed(1)+'" text-anchor="middle" fill="'+(isS?'#f6eedf':isPoLR?'#e6a3b5':isTop?'#e2cfa1':'#bfb3ce')+'" font-family="JetBrains Mono,monospace" font-size="'+(isS?14:12.5)+'" font-weight="700">'+e+'</text></g>';
  }).join('');
- return '<svg class="vs-sig-svg" viewBox="0 0 400 400" aria-label="Cognitive psyche sigil comparing your profile to textbook '+t.c+'">'
-  +'<defs><radialGradient id="vsGoldG" cx="50%" cy="50%" r="55%"><stop offset="0%" stop-color="#f6eedf" stop-opacity=".42"/><stop offset="100%" stop-color="#c4a35d" stop-opacity=".14"/></radialGradient></defs>'
+ return '<svg class="ue-sigsvg" viewBox="0 0 400 400">'
+  +'<defs><radialGradient id="ueG" cx="50%" cy="50%" r="55%"><stop offset="0%" stop-color="#f6eedf" stop-opacity=".42"/><stop offset="100%" stop-color="#c4a35d" stop-opacity=".14"/></radialGradient></defs>'
   +rings+spokes
   +'<polygon points="'+typPts+'" fill="rgba(124,58,237,.16)" stroke="#c9b6f7" stroke-width="1.6" stroke-dasharray="5 5"/>'
-  +'<polygon points="'+youPts+'" fill="url(#vsGoldG)" stroke="#e2cfa1" stroke-width="2.2"/>'
+  +'<polygon points="'+youPts+'" fill="url(#ueG)" stroke="#e2cfa1" stroke-width="2.2"/>'
   +nodes+'</svg>';
 }
 
-function nodeCaseHTML(t,P,e){
- const pos=t.m[e],m=FN_META[e],youS=ix(P.S[e]),typS=ix(t.S[e]),youV=ix(P.V[e]);
- const delta=youS-typS,rc=strictReceipt(e,P);
- const dTag=Math.abs(delta)>=18?(delta>0?'+'+delta+' above textbook':delta+' below textbook'):'Aligned with textbook';
- return '<div class="vs-case-hd"><h3>'+esc(m.title)+'</h3><code>'+e+' · '+DIM[pos]+'D</code></div>'
-  +'<p class="vs-case-role">Position '+pos+' · '+PNAME[pos]+' ('+dTag+')</p>'
-  +'<div class="vs-case-nums"><div class="vs-cnum"><span>Your Signal</span><b>'+youS+'<em>vs typical '+typS+'</em></b></div><div class="vs-cnum"><span>Personal Weight</span><b>'+youV+'<em>/100</em></b></div></div>'
-  +'<p class="vs-case-p">'+esc(PROLE[pos])+' '+esc(m.desc)+'</p>'
-  +(rc?'<div class="vs-rcpt"><b>Scene receipt from your test</b><span class="rq">'+esc(rc.q)+'</span><span class="ra">“'+esc(rc.a)+'”</span></div>':'');
+function nodeReadHTML(t,P,e){
+ const pos=t.m[e],m=FN_META[e],you=ix(P.S[e]),typ=ix(t.S[e]);
+ return '<div class="ue-nread-h"><b>'+esc(m.title)+' ('+e+')</b><span>'+PNAME[pos]+' · You '+you+' / Typ '+typ+'</span></div><p>'+esc(m.line)+'</p>';
 }
 
-function buildMirrors(t,P,B){
- const deep=DEEP[t.c];
- const list=deep?deep.mirrors.slice():[
-  [ucOf(t.c).lead||FN_META[t.b].desc,'Leading · '+FN_META[t.b].title+' ('+t.b+')',PROLE[1]],
-  [ucOf(t.c).creative||FN_META[t.cr].desc,'Creative · '+FN_META[t.cr].title+' ('+t.cr+')',PROLE[2]],
-  [ucOf(t.c).blind||FN_META[t.polr].desc,'Blind Spot · '+FN_META[t.polr].title+' ('+t.polr+')',PROLE[4]],
-  [ucOf(t.c).tension||ucOf(t.c).stress,'The Core Tension','Your inner pattern pulls between your dominant vision and your blind spot.']
- ];
- if(B[0]){
-  const b0=B[0];
-  list.push([b0.line,'Your Anomaly · '+FN_META[b0.e].title+' ('+b0.e+': You '+b0.me+' vs typical '+t.c+' '+b0.tm+')','This is the exact divergence that makes generic stereotype quizzes mistype you.']);
- }
- return list;
-}
-
-function anatomyPanelHTML(t,P,B,tab){
- const deep=DEEP[t.c],U=ucOf(t.c),vr=variantInfo(t,B);
- if(tab==='engine'){
-  const ps=deep?deep.engine:[U.portrait||t.sum,U.inner||''].filter(Boolean);
-  return '<p class="vs-panel-k">01 · Core Engine · '+t.b+' → '+t.cr+'</p><h3 class="vs-panel-h">How your mind actually moves</h3>'
-   +'<div class="vs-panel-prose">'+ps.map(p=>'<p>'+esc(p)+'</p>').join('')+'</div>';
- }
- if(tab==='shadow'){
-  const ps=deep?deep.shadow:[U.blind||'',U.stress||'',U.tension||''].filter(Boolean);
-  return '<p class="vs-panel-k">02 · Shadow &amp; Fracture · '+t.polr+' PoLR</p><h3 class="vs-panel-h">What secretly drains and corners you</h3>'
-   +'<div class="vs-panel-prose">'+ps.map(p=>'<p>'+esc(p)+'</p>').join('')+'</div>';
- }
- if(tab==='anomaly'){
-  if(!B.length){
-   return '<p class="vs-panel-k">03 · Archetype Purity</p><h3 class="vs-panel-h">A rare textbook '+t.c+' signature</h3>'
-    +'<div class="vs-panel-prose"><p>Across all 50 scenes, your signal stayed remarkably close to the classic '+t.c+' Model A template without major cross-type spikes.</p></div>';
-  }
-  const cards=B.map(b=>{
-   const lo=Math.min(b.tm,b.me),hi=Math.max(b.tm,b.me),sg=b.delta>0?'+'+b.delta:String(b.delta);
-   return '<div class="vs-anom-card"><div class="vs-anom-top"><b>'+esc(b.line)+'</b><em>'+b.e+' '+sg+'</em></div>'
-    +'<div class="vs-anom-bar" aria-hidden="true"><span class="vs-anom-fill" style="left:'+lo+'%;width:'+(hi-lo)+'%"></span><span class="vs-anom-t" style="left:'+b.tm+'%"></span><span class="vs-anom-m" style="left:'+b.me+'%"></span></div>'
-    +'<p style="font:500 13px Inter,sans-serif;color:var(--mu)">'+esc(FN_META[b.e].title)+': Textbook '+t.c+' '+b.tm+' · You '+b.me+'</p>'
-    +'<div class="vs-rcpt"><b>Your scene</b><span class="rq">'+esc(b.ev.q)+'</span><span class="ra">“'+esc(b.ev.a)+'”</span></div></div>';
-  }).join('');
-  return '<p class="vs-panel-k">03 · Subtype Diagnosis · '+esc(vr.full)+'</p><h3 class="vs-panel-h">Why surface tests mistype you</h3>'
-   +'<div class="vs-panel-prose"><p>Generic typology sites treat every '+t.c+' as a carbon copy. Your answers broke away from the textbook curve on '+B.map(b=>FN_META[b.e].title+' ('+b.e+')').join(', ')+'. That is the pattern underneath the mask.</p></div>'
-   +'<div class="vs-anom-list">'+cards+'</div>';
- }
- const levers=deep?deep.unlock:[
-  ['Break the inertia loop',U.reset||'Pick one concrete step and move before overthinking takes over.'],
-  ['Protect your blind spot',U.blind||'Build minimal external rails around '+FN_META[t.polr].title+' rather than grading your self-worth on it.'],
-  ['Lead from your real engine',U.lead||'Put your energy where '+FN_META[t.b].title+' and '+FN_META[t.cr].title+' compound naturally.']
- ];
- return '<p class="vs-panel-k">04 · Psychological Leverage</p><h3 class="vs-panel-h">How you actually break your loop</h3>'
-  +'<div class="vs-levers">'+levers.map(([h,p],i)=>'<div class="vs-lever"><span>0'+(i+1)+'</span><div><b>'+esc(h)+'</b><p>'+esc(p)+'</p></div></div>').join('')+'</div>';
-}
-
-const diffWords=(u,t,e)=>tZone(u,e)!==tZone(t,e)?[ZW[tZone(u,e)],ZW[tZone(t,e)]]:[PW[u.m[e]],PW[t.m[e]]];
 function keyDiff(t,u,P,used){
  const pick=(zoned,strictUnused)=>{let best=null,bs=-1e9;
   for(const e of ELS){
@@ -2794,150 +2707,182 @@ function keyDiff(t,u,P,used){
 function answersHTML(t){
  const rows=Q.filter(q=>st.ans[q.id]!=null).slice().sort((a,b)=>a.id-b.id);let fit=0;
  const list=rows.map(q=>{const o=q.options[st.ans[q.id]],f=fitOf(o.effect,t);if(f>0)fit++;
-  const chips=Object.keys(o.effect).map(e=>{const s=o.effect[e].strength||0,v=o.effect[e].value||0;if(!s&&!v)return '';const al=v*t.V[e]+.8*s*t.S[e]>0;return '<span class="vs-chip'+(al?' fit':'')+'">'+e+(s?' S'+(s>0?'↑':'↓'):'')+(v?' V'+(v>0?'↑':'↓'):'')+'</span>'}).join('');
-  return '<li class="'+(f>0?'fit':'off')+'"><p class="aq">'+esc(clean(q.text))+'</p><p class="aa">'+esc(clean(o.text))+'</p><p class="ac">'+chips+'</p></li>'}).join('');
- return '<p class="small"><b>'+fit+' of your '+rows.length+' answers</b> aligned with '+t.c+'. The remaining '+(rows.length-fit)+' pulled elsewhere.</p>'
-  +'<details class="vs-subdet"><summary>Audit all '+rows.length+' scenes and weight shifts</summary><ol class="vs-ans">'+list+'</ol></details>'}
+  const chips=Object.keys(o.effect).map(e=>{const s=o.effect[e].strength||0,v=o.effect[e].value||0;if(!s&&!v)return '';const al=v*t.V[e]+.8*s*t.S[e]>0;return '<span class="ue-chip'+(al?' fit':'')+'">'+e+(s?' S'+(s>0?'↑':'↓'):'')+(v?' V'+(v>0?'↑':'↓'):'')+'</span>'}).join('');
+  return '<li><p class="aq">'+esc(clean(q.text))+'</p><p class="aa">'+esc(clean(o.text))+'</p><p>'+chips+'</p></li>'}).join('');
+ return '<p class="small"><b>'+fit+' of '+rows.length+' scenes</b> aligned with '+t.c+'.</p>'
+  +'<details class="ue-subdet"><summary>See all '+rows.length+' answers</summary><ol class="ue-ans">'+list+'</ol></details>'}
 
 V.result=()=>{if(!(st.done&&st.top))return V.home();
  const{r,P,t,run,pct,rpct}=topTwo();
  const U=ucOf(t.c),B=breaks(t,P),vr=variantInfo(t,B),s=st.settled;
- const ord=sigilOrder(t);
+ const pk=TYPE_PACK[t.c];
  const sigSel=V.sigNode&&ELS.includes(V.sigNode)?V.sigNode:t.b;V.sigNode=sigSel;
- const anatTab=V.anatTab||'engine';
  const cStyle=V.cardStyle||'arcana';
- const mirrors=buildMirrors(t,P,B);
- const mirSet=V.mirSet||(V.mirSet={});
- const hitN=mirrors.filter((_,i)=>mirSet[i]).length;
+ const prevBar=V.isPreview?'<div class="ue-prev"><select class="ue-prevsel" aria-label="Preview type">'+TYPES.map(u=>'<option value="'+u.c+'"'+(u.c===t.c?' selected':'')+'>'+u.c+'</option>').join('')+'</select><a href="#home">Exit</a></div>':'';
 
- /* Archivist dynamic opening verdict */
- const archP1=s
-  ?'For fifty scenes, you moved with enough signal to look close to <strong>'+run.c+' ('+run.name+')</strong>. The bonus round stripped that surface away: <strong>'+esc(tieShort(t))+'</strong>. Underneath the mask, your real structure is <strong>'+t.c+', '+t.name+'</strong>.'
-  :'Across all fifty scenes, your pattern settled cleanly on <strong>'+t.c+', '+t.name+'</strong> ('+pct+'% fit across all 16 Model A templates).';
- const archP2=B[0]
-  ?'What makes your reading unusual is your <strong>'+esc(FN_META[B[0].e].title)+' ('+B[0].e+')</strong> spike ('+B[0].me+' vs textbook '+t.c+' '+B[0].tm+'). That is why stereotype tests mistype you: you carry the '+t.b+'-'+t.cr+' core with a '+esc(vr.tag.toLowerCase())+' edge.'
-  :esc(U.thesis||t.sum);
+ /* 4 Letter Spectrum Sliders (from her sketch!) */
+ const pRaw=c=>(r.find(x=>x.c===c)||{p:0}).p;
+ const sum=fn=>Math.round(TYPES.filter(fn).reduce((a,u)=>a+pRaw(u.c),0)*100);
+ const N=x=>['Ne','Ni'].includes(x),Ex=x=>x[1]==='e',Lg=x=>['Te','Ti'].includes(x);
+ const axE=sum(u=>Ex(u.b)),axN=sum(u=>N(u.b)||N(u.cr)),axT=sum(u=>Lg(u.b)||Lg(u.cr)),axJ=sum(u=>u.rational);
+ const axes=[
+  ['I · Inward',100-axE,'E · Outward',axE],
+  ['N · Patterns',axN,'S · Concrete',100-axN],
+  ['F · Feeling',100-axT,'T · Logic',axT],
+  ['P · Fluid',100-axJ,'J · Structured',axJ]
+ ].map(([l1,v1,l2,v2])=>{
+  const leftW=v1>=v2,pos=leftW?Math.max(8,100-v1):Math.min(92,v2);
+  const fL=Math.min(50,pos),fW=Math.abs(pos-50);
+  return '<div class="ue-ax"><div class="ue-ax-lbl"><span class="'+(leftW?'win':'')+'">'+l1+'</span><em>'+Math.max(v1,v2)+'%</em><span class="'+(!leftW?'win':'')+'">'+l2+'</span></div>'
+   +'<div class="ue-ax-bar"><i style="left:'+fL+'%;width:'+fW+'%"></i><u style="left:'+pos+'%"></u></div></div>';
+ }).join('');
 
- const nP=s&&s.n?s.n:6,wP=s&&s.w!=null?s.w:nP;
- const pipsHTML=s
-  ?'<div class="vs-pips-row"><span class="vs-pips" aria-hidden="true">'+Array.from({length:nP},(_,i)=>'<i class="'+(i<wP?'on':'')+'"></i>').join('')+'</span><span class="vs-pips-txt"><b>'+esc(tieShort(t))+'</b> · Before tiebreak: '+run.c+' '+rpct+'% / '+t.c+' '+pct+'%</span></div>'
-  :'<div class="vs-pips-row"><span class="vs-pips-txt"><b>'+pct+'% template separation</b> · Next closest: '+run.c+' '+rpct+'%</span></div>';
+ /* Ranked Stack Chain + 8-function clean bars */
+ const ranked=ELS.slice().sort((a,b)=>(P.S[b]+.5*P.V[b])-(P.S[a]+.5*P.V[a]));
+ const chainHTML=ranked.map((e,i)=>'<b class="'+(i<2?'top':i===7?'low':'')+'">'+e+'</b>'+(i<7?'<span>›</span>':'')).join('');
+ const fn8HTML=ranked.map(e=>'<button type="button" class="ue-fnb" data-sig="'+e+'" aria-selected="'+(e===sigSel)+'"><div class="ue-fnb-t"><span>'+e+'<small>'+FN_META[e].adj+'</small></span><em>'+ix(P.S[e])+'%</em></div><div class="ue-fnb-bar"><i style="width:'+ix(P.S[e])+'%"></i></div></button>').join('');
 
- const prevBar=V.isPreview?'<div class="vs-prev"><select class="vs-prevsel" aria-label="Preview type">'+TYPES.map(u=>'<option value="'+u.c+'"'+(u.c===t.c?' selected':'')+'>'+u.c+'</option>').join('')+'</select><a href="#home">Exit</a></div>':'';
+ /* Anomaly Cards (she specifically loved this card!) */
+ const anomHTML=B.length?'<div class="ue-anoms">'+B.map(b=>{
+  const lo=Math.min(b.tm,b.me),hi=Math.max(b.tm,b.me),sg=b.delta>0?'+'+b.delta:String(b.delta);
+  return '<article class="ue-anom"><p class="ue-anom-l">'+esc(b.line)+'</p>'
+   +'<div class="ue-anom-chip"><em>'+b.e+' '+sg+'</em><span>'+esc(FN_META[b.e].title)+': Typical '+t.c+' '+b.tm+' · You '+b.me+'</span></div>'
+   +'<div class="ue-gbar" aria-hidden="true"><span class="ue-gbar-f" style="left:'+lo+'%;width:'+(hi-lo)+'%"></span><span class="ue-gbar-t" style="left:'+b.tm+'%"></span><span class="ue-gbar-m" style="left:'+b.me+'%"></span></div>'
+   +'<div class="ue-rcpt"><b>Your scene</b><span class="rq">'+esc(b.ev.q)+'</span><span class="ra">“'+esc(b.ev.a)+'”</span></div></article>';
+ }).join('')+'</div>':'';
 
- /* Closest lookalikes */
+ /* 4-Block Freud/Jung Model A Diagram (Ego / Super-Ego / Super-Id / Id) */
+ const byP=p=>ELS.find(e=>t.m[e]===p);
+ const slot=(p)=>{const e=byP(p),m=FN_META[e];return '<div class="ue-slot'+(p===4?' is-polr':'')+'"><div class="ue-slot-t"><code>'+e+'</code><em>'+ix(P.S[e])+'%</em></div><b>'+PNAME[p]+' · '+m.adj+'</b><span>'+esc(m.line)+'</span></div>'};
+ const blocksHTML='<div class="ue-blocks">'
+  +'<div class="ue-blk is-ego"><div class="ue-blk-hd"><b>Ego</b><span>Who you are</span></div><div class="ue-blk-pair">'+slot(1)+slot(2)+'</div></div>'
+  +'<div class="ue-blk is-sego"><div class="ue-blk-hd"><b>Super-Ego</b><span>Mask &amp; wound</span></div><div class="ue-blk-pair">'+slot(3)+slot(4)+'</div></div>'
+  +'<div class="ue-blk is-sid"><div class="ue-blk-hd"><b>Super-Id</b><span>What you crave</span></div><div class="ue-blk-pair">'+slot(5)+slot(6)+'</div></div>'
+  +'<div class="ue-blk is-id"><div class="ue-blk-hd"><b>Id</b><span>Unconscious power</span></div><div class="ue-blk-pair">'+slot(7)+slot(8)+'</div></div>'
+  +'</div>';
+
+ /* Outer (Stereotype + Icons) -> Inner (Darker Layer) */
+ const stereo=pk?pk.stereotype:'Often reduced to a surface caricature of '+t.name+'.';
+ const reality=pk?pk.reality:(U.thesis||t.sum);
+ const iconsHTML=pk?'<div class="ue-icons">'+pk.icons.map(([n,r])=>'<span class="ue-icon-chip">'+esc(n)+'<small>'+esc(r)+'</small></span>').join('')+'</div>':'';
+ const darkCards=(pk?pk.dark:[
+  ['The Core Tension','Inner split',U.tension||''],
+  ['The Hidden Wound',t.polr+' PoLR',U.blind||''],
+  ['Under Pressure','Stress response',U.stress||'']
+ ]).map(([k,h,p])=>'<article class="ue-dcard"><b>'+esc(k)+'</b><h3>'+esc(h)+'</h3><p>'+esc(p)+'</p></article>').join('');
+
+ /* Point 6: 6 Crisp Life Cards + Dimensional Trait Bars */
+ const lifeCards=(pk?pk.life:[
+  ['Strengths',U.lead||FN_META[t.b].line],
+  ['Struggles',U.blind||FN_META[t.polr].line],
+  ['In Action',U.creative||FN_META[t.cr].line],
+  ['Reset',U.reset||''],
+  ['Core Lens',U.portrait||t.sum],
+  ['Underneath',U.tension||'']
+ ]).map(([k,p])=>'<article class="ue-lcard"><b>'+esc(k)+'</b><p>'+esc(p)+'</p></article>').join('');
+
+ const clamp=(v)=>Math.max(12,Math.min(92,Math.round(v)));
+ const dims=[
+  ['Motive','Output','Meaning',clamp(50+(P.V.Ni+P.V.Fe-P.V.Te)*28)],
+  ['Influence','Direct Force','Atmosphere',clamp(50+(P.S.Fe-P.S.Se)*26)],
+  ['Impulse','Instant Action','Right Timing',clamp(50+(P.S.Ni-P.S.Se)*26)],
+  ['Social Type','Broadcast','Inner Circle',clamp(50+(P.S.Ni+P.S.Fi-P.S.Fe)*22)],
+  ['Edge','Soft','Armored',clamp(50+(P.S.Se+P.S.Ti-P.S.Si)*24)],
+  ['Primary Nature','Grounded','Visionary',clamp(50+(P.S.Ni+P.S.Ne-P.S.Si)*24)]
+ ].map(([k,lo,hi,v])=>'<div class="ue-dim"><div class="ue-dim-h"><b>'+k+'</b><span>'+(v>=50?hi:lo)+' · '+(v>=50?v:100-v)+'%</span></div><div class="ue-dim-track"><i style="width:'+v+'%"></i></div><div class="ue-dim-ends"><span>'+lo+'</span><span>'+hi+'</span></div></div>').join('');
+
+ /* Closest Lookalikes */
  const usedK=new Set();
  const alts=[run.c].concat(r.filter(x=>x.c!==t.c&&x.c!==run.c).map(x=>x.c)).slice(0,3);
  const pOf=c=>Math.round(((r.find(x=>x.c===c)||{p:0}).p)*100);
- const altRows=alts.map((c,i)=>{const u=T[c],k=keyDiff(t,u,P,usedK),m=k?FN_META[k.e]:null;
-  return '<article class="vs-alt"><img src="img/av_'+u.c+'.jpg" alt="'+u.c+'"><div><p class="vs-ah"><b>'+u.c+'</b><span>'+u.name+'</span><em>'+(s&&c===run.c?'Eliminated in tiebreak':pOf(c)+'%')+'</em></p>'
-   +(k?'<p class="vs-ad">Split by <b>'+esc(m.title)+' ('+k.e+')</b>. For '+u.c+' it is '+diffWords(u,t,k.e)[0]+'; for '+t.c+' it is '+diffWords(u,t,k.e)[1]+'.</p>':'')
-   +'</div></article>'}).join('');
+ const altRows=alts.map(c=>{const u=T[c],k=keyDiff(t,u,P,usedK);
+  return '<article class="ue-alt"><div class="ue-alt-top"><img src="img/av_'+u.c+'.jpg" alt="'+u.c+'"><div><b>'+u.c+'</b><span>'+u.name+'</span></div><em>'+(s&&c===run.c?'Tiebreak':pOf(c)+'%')+'</em></div>'
+   +(k?'<p>Split by <b>'+esc(FN_META[k.e].title)+' ('+k.e+')</b></p>':'')+'</article>'}).join('');
 
- /* Model A Technical Archive */
- const pOfRaw=c=>(r.find(x=>x.c===c)||{p:0}).p;
+ /* Model A Technical Archive (collapsed) */
  const mrows=[1,2,3,4,5,6,7,8].map(k=>{const e=ELS.find(x=>t.m[x]===k),ev=t.V[e]>0?'valued':'unvalued',ms=rx(P.S[e]),mv=rx(P.V[e]);
   const off=Math.abs(P.S[e]-t.S[e])>.55||Math.abs(P.V[e]-t.V[e]*.6)>.55;
   return '<tr'+(off?' class="off"':'')+'><td>'+k+'</td><td>'+PNAME[k]+'</td><td class="mono">'+e+'</td><td class="tp">'+DIM[k]+'D · '+ev+'</td><td><i class="nb"><b style="width:'+ms+'%"></b></i><span class="mono">'+ms+'</span></td><td><i class="nb v"><b style="width:'+mv+'%"></b></i><span class="mono">'+mv+'</span></td></tr>'}).join('');
- const sum=fn=>Math.round(TYPES.filter(fn).reduce((a,u)=>a+pOfRaw(u.c),0)*100);
- const qd=['Alpha','Beta','Gamma','Delta'].map(q=>[q,sum(u=>u.q===q)]).sort((a,b)=>b[1]-a[1]);
- const N=x=>['Ne','Ni'].includes(x),Ex=x=>x[1]==='e',Lg=x=>['Te','Ti'].includes(x),nw=x=>'<span class="nw">'+x+'</span>';
- const dich=[['Extratim',sum(u=>Ex(u.b)),'Introtim'],['Intuitive',sum(u=>N(u.b)||N(u.cr)),'Sensing'],['Logical',sum(u=>Lg(u.b)||Lg(u.cr)),'Ethical'],['Rational',sum(u=>u.rational),'Irrational']];
 
- return '<section class="vn vs">'+VNBG+prevBar+'<div class="vs-in">'
-  /* ACT I: HERO COLLECTOR CARD + ARCHIVIST VERDICT */
-  +'<header class="vs-hero">'
-  +'<div class="vs-relic-wrap"><div class="vs-card3d tilt">'
-  +'<img src="img/av_'+t.c+'.jpg" alt="'+t.c+', '+t.name+'">'
-  +'<div class="vs-c3-top"><span>Arcana '+t.num+' · '+t.q+'</span><em>'+esc(vr.stat)+'</em></div>'
-  +'<div class="vs-c3-bot"><span class="vs-c3-var">'+esc(vr.tag)+'</span><span class="r9code">'+t.c+'</span><span class="vs-c3-nick">'+t.name+'</span>'
-  +'<div class="vs-c3-meta"><span>CORE <b>'+t.b+' · '+t.cr+'</b></span><span>FRACTURE <b>'+t.polr+'</b></span></div></div>'
-  +'</div></div>'
-  +'<div class="vs-verdict-col">'
-  +'<p class="vs-k">UnlockedEgo · Case File '+t.num+'</p>'
-  +'<h1 class="vs-headline">'+esc(vr.full)+'. <em>'+esc(U.full||'')+'</em></h1>'
-  +'<div class="vs-dlg">'+orn()
-  +'<div class="vs-archv"><img src="img/g_neutral.jpg" alt="The Archivist"><div><b>The Archivist</b><span>Reading past the surface mask</span></div></div>'
-  +'<p>'+archP1+'</p><p>'+archP2+'</p>'+pipsHTML+'</div>'
-  +'<div class="vs-hero-act"><button class="vs-btn-gold" id="goCard" type="button">Get your collector card</button><button class="vs-linkbtn" id="replay" type="button">Replay the reveal</button></div>'
+ return '<section class="vn ue">'+VNBG+prevBar+'<div class="ue-in">'
+  /* 1. HERO: AVATAR + IDENTITY + MBTI COUSIN + 4 LETTER SLIDERS */
+  +'<header class="ue-hero">'
+  +'<div class="ue-avwrap"><div class="ue-avcard tilt"><img src="img/av_'+t.c+'.jpg" alt="'+t.c+', '+t.name+'"><div class="ue-avtag"><span>Arcana '+t.num+' · '+t.q+'</span><b>'+esc(vr.stat)+'</b></div></div></div>'
+  +'<div class="ue-id">'
+  +'<div class="ue-id-top"><h1 class="r9code">'+t.c+'</h1><span class="ue-nick">'+t.name+'</span></div>'
+  +'<div class="ue-badges"><span class="ue-pill is-hi"><b>'+esc(vr.tag)+'</b></span><span class="ue-pill">MBTI cousin: <b>'+MBTI_MAP[t.c]+'</b></span><span class="ue-pill"><b>'+(s?esc(tieShort(t)):pct+'% match')+'</b></span></div>'
+  +'<p class="ue-oneliner">'+esc(pk?pk.tagline:(U.thesis||t.sum))+'</p>'
+  +'<div class="ue-axes">'+axes+'</div>'
+  +'<div class="ue-hact"><button class="ue-btn-g" id="goCard" type="button">Get your card</button><button class="ue-link" id="replay" type="button">Replay reveal</button></div>'
   +'</div></header>'
 
-  /* ACT II: INTERACTIVE MIRROR CHECK */
-  +'<section class="vs-sec" id="s-mirror">'
-  +'<div class="vs-mir-hd"><div><p class="vs-k">The Mirror Check</p><h2 class="vs-h2">Did the algorithm actually read you?</h2></div><span class="vs-mir-count" id="mirCount">'+hitN+' of '+mirrors.length+' hit</span></div>'
-  +'<p class="vs-dek">Tap every moment below that hits close to home. Each one unlocks the exact psychological mechanism behind it.</p>'
-  +'<div class="vs-mirrors">'+mirrors.map(([q,mech,why],i)=>'<button type="button" class="vs-mir" data-mir="'+i+'" aria-pressed="'+!!mirSet[i]+'"><div class="vs-mir-top"><span class="vs-mir-dot" aria-hidden="true">'+(mirSet[i]?'✓':'')+'</span><span class="vs-mir-q">“'+esc(q)+'”</span></div><span class="vs-mir-tag">Tap if this is you → reveals why</span><div class="vs-mir-why"><b>'+esc(mech)+'</b><span>'+esc(why)+'</span></div></button>').join('')+'</div>'
+  /* 2. PERSONAL MIND MAP: DUAL OCTAGRAM + RANKED STACK + ANOMALY CARDS */
+  +'<section class="ue-sec">'
+  +'<p class="ue-k">Your Cognitive Map</p><h2 class="ue-h2">Your mind vs. textbook '+t.c+'</h2>'
+  +'<div class="ue-mapgrid">'
+  +'<div class="ue-sigbox"><div id="ueSigSvg">'+buildSigilSVG(t,P,sigSel)+'</div><div class="ue-sigleg"><span><i class="ly"></i>You</span><span><i class="lt"></i>Typical '+t.c+'</span></div></div>'
+  +'<div class="ue-stackbox">'
+  +'<div class="ue-chain"><span class="ue-chain-k">Your personal order</span><div class="ue-chain-seq">'+chainHTML+'</div></div>'
+  +'<div class="ue-fn8">'+fn8HTML+'</div>'
+  +'<div class="ue-nread" id="ueNread">'+nodeReadHTML(t,P,sigSel)+'</div>'
+  +'</div></div>'+anomHTML+'</section>'
+
+  /* 3. MODEL A 4-BLOCK DIAGRAM (EGO / SUPER-EGO / SUPER-ID / ID) */
+  +'<section class="ue-sec">'
+  +'<p class="ue-k">Socionics Model A</p><h2 class="ue-h2">The 4 blocks of your mind</h2>'
+  +blocksHTML+'</section>'
+
+  /* 4. OUTER (STEREOTYPE + ICONS) -> INNER (DARKER UNFILTERED LAYER) */
+  +'<section class="ue-sec">'
+  +'<p class="ue-k">Surface &amp; Shadow</p><h2 class="ue-h2">Beyond the stereotype</h2>'
+  +'<div class="ue-dual"><article class="ue-card"><b>The Stereotype</b><p>'+esc(stereo)+'</p></article><article class="ue-card is-truth"><b>The Reality</b><p>'+esc(reality)+'</p></article></div>'
+  +iconsHTML
+  +'<div class="ue-dark3">'+darkCards+'</div>'
   +'</section>'
 
-  /* ACT III: INTERACTIVE DUAL OCTAGRAM PSYCHE SIGIL */
-  +'<section class="vs-sec" id="s-sigil">'
-  +'<p class="vs-k">Your Psyche Sigil</p><h2 class="vs-h2">Your mind vs. the '+t.c+' stereotype</h2>'
-  +'<p class="vs-dek">Gold is your actual measured signature from 50 scenes. Violet dashed is the textbook '+t.c+' archetype. Tap any node to inspect the real mechanism and your scene receipt.</p>'
-  +'<div class="vs-sig-grid">'
-  +'<div class="vs-sig-box"><div id="vsSigSvg">'+buildSigilSVG(t,P,sigSel)+'</div><div class="vs-sig-leg"><span><i class="ly"></i>You (50 scenes)</span><span><i class="lt"></i>Textbook '+t.c+'</span></div></div>'
-  +'<div><div class="vs-node-pills" role="tablist" aria-label="Eight cognitive functions">'+ord.map(e=>'<button type="button" class="vs-npill" data-sig="'+e+'" aria-selected="'+(e===sigSel)+'">'+e+'</button>').join('')+'</div>'
-  +'<div class="vs-case" id="vsCase" style="margin-top:12px">'+nodeCaseHTML(t,P,sigSel)+'</div></div>'
-  +'</div></section>'
-
-  /* ACT IV: 4-CHAPTER PSYCHOLOGICAL ANATOMY */
-  +'<section class="vs-sec" id="s-anatomy">'
-  +'<p class="vs-k">Psychological Anatomy</p><h2 class="vs-h2">Inside the '+t.c+' mind</h2>'
-  +'<div class="vs-tabs" role="tablist" aria-label="Reading chapters">'
-  +[['engine','01 · Engine'],['shadow','02 · Shadow'],['anomaly','03 · Anomaly'],['unlock','04 · The Unlock']].map(([k,l])=>'<button type="button" class="vs-tab" data-anat="'+k+'" aria-selected="'+(anatTab===k)+'">'+l+'</button>').join('')
-  +'</div>'
-  +'<div class="vs-panel" id="vsAnatPanel">'+anatomyPanelHTML(t,P,B,anatTab)+'</div>'
+  /* 5. LIFE SNAPSHOT (POINT 6) + DIMENSIONAL TRAIT BARS */
+  +'<section class="ue-sec">'
+  +'<p class="ue-k">How You Move Through Life</p><h2 class="ue-h2">The '+t.c+' portrait</h2>'
+  +'<div class="ue-life6">'+lifeCards+'</div>'
+  +'<div class="ue-dimbox">'+dims+'</div>'
   +'</section>'
 
-  /* ACT V: COLLECTOR CARD STUDIO */
-  +'<section class="vs-sec" id="mycard">'
-  +'<p class="vs-k">Collector Card · 9:16 PNG</p><h2 class="vs-h2">Your Arcana Artifact</h2>'
-  +'<div class="vs-studio"><div class="vs-cprev"><img id="cardImg" alt="Your UnlockedEgo Collector Card"></div>'
-  +'<div class="vs-st-ctrl">'
-  +'<div class="vs-ctog" role="group" aria-label="Card edition"><button type="button" class="vs-cmode" data-cstyle="arcana" aria-pressed="'+(cStyle==='arcana')+'">Arcana Sigil Card</button><button type="button" class="vs-cmode" data-cstyle="quote" aria-pressed="'+(cStyle==='quote')+'">Archivist Quote Card</button></div>'
-  +'<p class="vs-st-note">Full-bleed portrait, your variant title, and your actual gold-vs-violet cognitive sigil rendered at crisp 1080×1920 for Stories, TikTok, or X.</p>'
-  +'<div class="vs-st-acts"><button class="vs-btn-gold" id="saveCard2" type="button">Save 9:16 PNG</button><button class="vs-btn-ghost" id="shareCard2" type="button">Share Card</button></div>'
+  /* 6. LOOKALIKES + COLLECTOR CARD + COLLAPSED VAULT */
+  +'<section class="ue-sec" id="mycard">'
+  +'<p class="ue-k">Collector Card · 9:16 PNG</p><h2 class="ue-h2">Your Arcana Artifact</h2>'
+  +'<div class="ue-studio"><div class="ue-cprev"><img id="cardImg" alt="Your UnlockedEgo Collector Card"></div>'
+  +'<div><div class="ue-ctog" role="group"><button type="button" class="ue-cmode" data-cstyle="arcana" aria-pressed="'+(cStyle==='arcana')+'">Sigil Card</button><button type="button" class="ue-cmode" data-cstyle="quote" aria-pressed="'+(cStyle==='quote')+'">Quote Card</button></div>'
+  +'<div class="ue-st-acts"><button class="ue-btn-g" id="saveCard2" type="button">Save 9:16 PNG</button><button class="ue-btn-o" id="shareCard2" type="button">Share</button></div>'
   +'</div></div></section>'
 
-  /* ACT VI: LOOKALIKES + MODEL A TECHNICAL ARCHIVE */
-  +'<section class="vs-sec" id="r-alts">'
-  +'<p class="vs-k">Ruled Out</p><h2 class="vs-h2">Why the closest lookalikes lost</h2>'
-  +'<div class="vs-alts">'+altRows+'</div>'
-  +'<details class="vs-vault"><summary>Inspect the Model A Table &amp; All 50 Scene Receipts</summary><div class="vs-vin">'
-  +'<p>'+t.c+' · '+esc(U.full||'')+' · '+t.b+'-'+t.cr+' · '+t.q+' quadra · aka '+AKA[t.c]+'</p>'
-  +'<h4>Model A: expected vs measured</h4><div class="vs-tw"><table><thead><tr><th>#</th><th>Position</th><th>Fn</th><th class="tp">Template</th><th>Strength</th><th>Value</th></tr></thead><tbody>'+mrows+'</tbody></table></div>'
-  +'<p class="small">Template: Bukalov dimensionality (4D in 1 &amp; 8, 3D in 2 &amp; 7, 2D in 3 &amp; 6, 1D in 4 &amp; 5). Your columns are 0 to 100 centered on your own mean.</p>'
-  +'<h4>Quadra &amp; Dichotomies</h4><p class="small">Quadra: '+qd.map(([q,v])=>nw(q+' '+v+'%')).join(' · ')+'</p>'
-  +'<p class="small">'+dich.map(([a,v,b])=>nw(a+' '+v+'%')+' / '+nw(b+' '+(100-v)+'%')).join('<br>')+'</p>'
-  +'<h4>All 16 templates'+(s?' (before tiebreak)':'')+'</h4><p class="vs-all">'+r.map(x=>'<span'+(x.c===t.c?' class="me"':'')+'>'+x.c+' '+Math.round(x.p*100)+(s&&x.c===t.c?' · tiebreak':'')+'</span>').join('')+'</p>'
-  +'<h4>Complete 50-scene audit</h4>'+answersHTML(t)
-  +'<div style="margin-top:18px;display:flex;flex-wrap:wrap;gap:10px"><button class="vs-btn-ghost" id="copyAns" type="button">Copy raw JSON</button></div>'
+  +'<section class="ue-sec">'
+  +'<p class="ue-k">Other Types You Resemble</p><h2 class="ue-h2">Closest lookalikes</h2>'
+  +'<div class="ue-alts">'+altRows+'</div>'
+  +'<details class="ue-vault"><summary>Full Model A Table &amp; All 50 Answers</summary><div class="ue-vin">'
+  +'<p>'+t.c+' · '+esc(U.full||'')+' · '+t.b+'-'+t.cr+' · '+t.q+' · aka '+AKA[t.c]+'</p>'
+  +'<h4>Model A: expected vs measured</h4><div class="ue-tw"><table><thead><tr><th>#</th><th>Position</th><th>Fn</th><th class="tp">Template</th><th>Strength</th><th>Value</th></tr></thead><tbody>'+mrows+'</tbody></table></div>'
+  +'<h4>All 16 types'+(s?' (pre-tiebreak)':'')+'</h4><p class="ue-all">'+r.map(x=>'<span'+(x.c===t.c?' class="me"':'')+'>'+x.c+' '+Math.round(x.p*100)+'</span>').join('')+'</p>'
+  +'<h4>Your 50 answers</h4>'+answersHTML(t)
+  +'<div style="margin-top:16px"><button class="ue-btn-o" id="copyAns" type="button">Copy JSON</button></div>'
   +'</div></details>'
-  +'<nav class="vs-foot" aria-label="Next doors"><a class="tdoor soon" href="#enneagram"><span class="vnum">II</span><span class="tdt"><b>Enneagram test</b><small>Naranjo’s 27 subtypes · coming soon</small></span><span class="tgo">Soon</span></a><button class="tdoor" id="retake" type="button"><span class="vnum">↺</span><span class="tdt"><b>Retake Socionics</b><small>Start fresh from scene 1</small></span><span class="tgo">Go</span></button></nav>'
+  +'<nav class="ue-foot"><a class="tdoor soon" href="#enneagram"><span class="vnum">II</span><span class="tdt"><b>Enneagram test</b><small>Naranjo’s 27 subtypes · coming soon</small></span><span class="tgo">Soon</span></a><button class="tdoor" id="retake" type="button"><span class="vnum">↺</span><span class="tdt"><b>Retake Socionics</b><small>Start fresh from scene 1</small></span><span class="tgo">Go</span></button></nav>'
   +'</section></div></section>';
 };
 
-/* ---------- 1080x1920 Collector Card Canvas Renderer (Arcana Sigil & Archivist Quote) ---------- */
+/* ---------- 1080x1920 Collector Card Canvas Renderer ---------- */
 function wrapLines(x,txt,maxW){const w=String(txt).split(' '),out=[];let line='';for(const word of w){const t2=line?line+' '+word:word;if(x.measureText(t2).width>maxW&&line){out.push(line);line=word}else line=t2}if(line)out.push(line);return out}
 
 function drawCanvasSigil(x,cx,cy,R,t,P){
  const ord=sigilOrder(t);
  const pt=(i,val)=>{const a=(-Math.PI/2)+(i*Math.PI/4),r=R*(0.16+0.84*(val/100));return[cx+r*Math.cos(a),cy+r*Math.sin(a)]};
- [25,50,75,100].forEach(p=>{
-  x.beginPath();ord.forEach((_,i)=>{const[px,py]=pt(i,p);i?x.lineTo(px,py):x.moveTo(px,py)});x.closePath();
-  x.strokeStyle='rgba(226,207,161,'+(p===100?.34:.14)+')';x.lineWidth=p===100?1.8:1;x.stroke();
- });
+ [25,50,75,100].forEach(p=>{x.beginPath();ord.forEach((_,i)=>{const[px,py]=pt(i,p);i?x.lineTo(px,py):x.moveTo(px,py)});x.closePath();x.strokeStyle='rgba(226,207,161,'+(p===100?.34:.14)+')';x.lineWidth=p===100?1.8:1;x.stroke()});
  ord.forEach((_,i)=>{const[x2,y2]=pt(i,100);x.beginPath();x.moveTo(cx,cy);x.lineTo(x2,y2);x.strokeStyle='rgba(226,207,161,.16)';x.lineWidth=1;x.stroke()});
- /* Textbook dashed violet polygon */
- x.save();x.setLineDash([7,7]);x.beginPath();
- ord.forEach((e,i)=>{const[px,py]=pt(i,ix(t.S[e]));i?x.lineTo(px,py):x.moveTo(px,py)});x.closePath();
- x.fillStyle='rgba(124,58,237,.2)';x.fill();x.strokeStyle='#c9b6f7';x.lineWidth=2.5;x.stroke();x.restore();
- /* User molten-gold polygon */
+ x.save();x.setLineDash([7,7]);x.beginPath();ord.forEach((e,i)=>{const[px,py]=pt(i,ix(t.S[e]));i?x.lineTo(px,py):x.moveTo(px,py)});x.closePath();x.fillStyle='rgba(124,58,237,.2)';x.fill();x.strokeStyle='#c9b6f7';x.lineWidth=2.5;x.stroke();x.restore();
  x.beginPath();ord.forEach((e,i)=>{const[px,py]=pt(i,ix(P.S[e]));i?x.lineTo(px,py):x.moveTo(px,py)});x.closePath();
  const rg=x.createRadialGradient(cx,cy,10,cx,cy,R);rg.addColorStop(0,'rgba(246,238,223,.48)');rg.addColorStop(1,'rgba(196,163,93,.16)');
  x.fillStyle=rg;x.fill();x.strokeStyle='#e2cfa1';x.lineWidth=3.5;x.stroke();
  ord.forEach((e,i)=>{
-  const[px,py]=pt(i,ix(P.S[e]));
-  x.fillStyle=t.m[e]===4?'#e6a3b5':'#f6eedf';x.beginPath();x.arc(px,py,6.5,0,7);x.fill();
+  const[px,py]=pt(i,ix(P.S[e]));x.fillStyle=t.m[e]===4?'#e6a3b5':'#f6eedf';x.beginPath();x.arc(px,py,6.5,0,7);x.fill();
   const a=(-Math.PI/2)+(i*Math.PI/4),lx=cx+(R+36)*Math.cos(a),ly=cy+(R+36)*Math.sin(a)+8;
   x.textAlign='center';x.fillStyle=t.m[e]===4?'#e6a3b5':t.m[e]===1?'#e2cfa1':'#d6cce4';
   x.font='700 22px "JetBrains Mono", monospace';x.fillText(e,lx,ly);
@@ -2946,81 +2891,51 @@ function drawCanvasSigil(x,cx,cy,R,t,P){
 
 function drawCollectorCard(img,style){
  style=style||V.cardStyle||'arcana';
- const t=T[st.top],U=ucOf(t.c),{P}=topTwo(),B=breaks(t,P),vr=variantInfo(t,B),deep=DEEP[t.c];
+ const t=T[st.top],U=ucOf(t.c),{P}=topTwo(),B=breaks(t,P),vr=variantInfo(t,B),pk=TYPE_PACK[t.c];
  const cv=document.createElement('canvas');cv.width=1080;cv.height=1920;const x=cv.getContext('2d');
-
  if(style==='quote'){
-  const g=x.createLinearGradient(0,0,0,1920);g.addColorStop(0,'#170e2c');g.addColorStop(.55,'#090710');g.addColorStop(1,'#050408');
-  x.fillStyle=g;x.fillRect(0,0,1080,1920);
-  const rg=x.createRadialGradient(540,480,30,540,480,680);rg.addColorStop(0,'rgba(124,58,237,.38)');rg.addColorStop(1,'rgba(124,58,237,0)');
-  x.fillStyle=rg;x.fillRect(0,0,1080,1920);
+  const g=x.createLinearGradient(0,0,0,1920);g.addColorStop(0,'#170e2c');g.addColorStop(.55,'#090710');g.addColorStop(1,'#050408');x.fillStyle=g;x.fillRect(0,0,1080,1920);
   x.strokeStyle='rgba(226,207,161,.5)';x.lineWidth=2;x.strokeRect(48,48,984,1824);
-  x.strokeStyle='rgba(226,207,161,.18)';x.lineWidth=1.5;x.strokeRect(64,64,952,1792);
   x.textAlign='center';x.fillStyle='#e2cfa1';x.font='600 25px Cinzel, Georgia, serif';x.fillText('U N L O C K E D E G O',540,148);
-  const mr=130,mx=540,my=366;
-  x.save();x.beginPath();x.arc(mx,my,mr,0,7);x.clip();
+  const mr=130,mx=540,my=366;x.save();x.beginPath();x.arc(mx,my,mr,0,7);x.clip();
   if(img){const iw=img.naturalWidth||img.width,ih=img.naturalHeight||img.height,sc=Math.max(mr*2/iw,mr*2/ih),dw=iw*sc,dh=ih*sc;x.drawImage(img,mx-dw*.54,my-dh*.34,dw,dh)}
-  x.restore();
-  x.lineWidth=3.5;x.strokeStyle='#e2cfa1';x.beginPath();x.arc(mx,my,mr,0,7);x.stroke();
+  x.restore();x.lineWidth=3.5;x.strokeStyle='#e2cfa1';x.beginPath();x.arc(mx,my,mr,0,7);x.stroke();
   x.fillStyle='#f6eedf';x.font='500 132px "Cormorant Garamond", Georgia, serif';x.fillText(t.c,540,656);
   x.fillStyle='#c9b6f7';x.font='italic 500 56px "Cormorant Garamond", Georgia, serif';x.fillText(vr.full,540,728);
-  x.strokeStyle='rgba(226,207,161,.38)';x.lineWidth=1.5;x.beginPath();x.moveTo(390,784);x.lineTo(690,784);x.stroke();
-  const qLine=deep?deep.quote:(U.thesis||t.sum);
-  const subLine=B[0]?B[0].line:(U.thesis||t.sum);
-  x.fillStyle='#faf3e4';x.font='italic 500 66px "Cormorant Garamond", Georgia, serif';
-  let y=920;for(const l of wrapLines(x,'“'+qLine+'”',840).slice(0,4)){x.fillText(l,540,y);y+=86}
+  const qLine=pk?pk.quote:(U.thesis||t.sum),subLine=B[0]?B[0].line:(U.thesis||t.sum);
+  x.fillStyle='#faf3e4';x.font='italic 500 64px "Cormorant Garamond", Georgia, serif';
+  let y=910;for(const l of wrapLines(x,'“'+qLine+'”',840).slice(0,4)){x.fillText(l,540,y);y+=84}
   x.fillStyle='#cfc4de';x.font='400 36px Inter, sans-serif';
-  y+=48;for(const l of wrapLines(x,subLine,820).slice(0,3)){x.fillText(l,540,y);y+=52}
+  y+=46;for(const l of wrapLines(x,subLine,820).slice(0,3)){x.fillText(l,540,y);y+=52}
   x.fillStyle='#e2cfa1';x.font='600 24px "JetBrains Mono", monospace';
   x.fillText('CORE '+t.b+'·'+t.cr+'   |   PoLR '+t.polr+'   |   '+vr.stat.toUpperCase(),540,1640);
-  x.fillStyle='#f6eedf';x.font='600 26px Cinzel, Georgia, serif';x.fillText('WHAT PATTERN IS UNDER YOUR MASK?',540,1768);
-  x.fillStyle='#b8acc8';x.font='400 26px Inter, sans-serif';x.fillText('unlockedego.com',540,1818);
+  x.fillStyle='#b8acc8';x.font='500 26px Inter, sans-serif';x.fillText('unlockedego.com',540,1818);
   return cv;
  }
-
- /* ARCANA SIGIL COLLECTOR CARD (Full-Bleed Portrait + Live Dual Octagram Sigil) */
  x.fillStyle='#06050a';x.fillRect(0,0,1080,1920);
- if(img){
-  const iw=img.naturalWidth||img.width,ih=img.naturalHeight||img.height;
-  const sc=Math.max(1080/iw,1180/ih),dw=iw*sc,dh=ih*sc;
-  x.save();x.beginPath();x.rect(0,0,1080,1180);x.clip();
-  x.drawImage(img,(1080-dw)*.54,(1180-dh)*.22,dw,dh);x.restore();
- }
- const vg=x.createLinearGradient(0,0,0,1240);
- vg.addColorStop(0,'rgba(6,5,10,.68)');vg.addColorStop(.2,'rgba(6,5,10,.08)');
- vg.addColorStop(.55,'rgba(12,7,24,.32)');vg.addColorStop(.86,'rgba(6,5,10,.96)');vg.addColorStop(1,'#06050a');
+ if(img){const iw=img.naturalWidth||img.width,ih=img.naturalHeight||img.height,sc=Math.max(1080/iw,1180/ih),dw=iw*sc,dh=ih*sc;x.save();x.beginPath();x.rect(0,0,1080,1180);x.clip();x.drawImage(img,(1080-dw)*.54,(1180-dh)*.22,dw,dh);x.restore()}
+ const vg=x.createLinearGradient(0,0,0,1240);vg.addColorStop(0,'rgba(6,5,10,.68)');vg.addColorStop(.2,'rgba(6,5,10,.08)');vg.addColorStop(.55,'rgba(12,7,24,.32)');vg.addColorStop(.86,'rgba(6,5,10,.96)');vg.addColorStop(1,'#06050a');
  x.fillStyle=vg;x.fillRect(0,0,1080,1240);
- const rg=x.createRadialGradient(310,1480,20,310,1480,440);rg.addColorStop(0,'rgba(109,40,217,.3)');rg.addColorStop(1,'rgba(109,40,217,0)');
- x.fillStyle=rg;x.fillRect(0,1100,1080,820);
  x.strokeStyle='rgba(226,207,161,.55)';x.lineWidth=2.5;x.strokeRect(42,42,996,1836);
  x.textAlign='left';x.fillStyle='#e2cfa1';x.font='600 26px Cinzel, Georgia, serif';x.fillText('U N L O C K E D E G O',86,118);
  x.textAlign='right';x.fillStyle='rgba(246,238,223,.85)';x.font='600 22px Cinzel, Georgia, serif';x.fillText(('ARCANA '+t.num+'  ·  '+t.q).toUpperCase(),994,118);
-
- /* Dramatic Typography Overlay at Portrait Horizon */
- x.textAlign='left';x.fillStyle='#e2cfa1';x.font='600 24px Cinzel, Georgia, serif';x.fillText(vr.tag.toUpperCase(),88,890);
+ x.textAlign='left';x.fillStyle='#e2cfa1';x.font='600 24px Cinzel, Georgia, serif';x.fillText((vr.tag+'  ·  MBTI '+MBTI_MAP[t.c]).toUpperCase(),88,890);
  x.fillStyle='#faf3e4';x.font='500 250px "Cormorant Garamond", Georgia, serif';x.fillText(t.c,80,1095);
  x.fillStyle='#c9b6f7';x.font='italic 500 76px "Cormorant Garamond", Georgia, serif';x.fillText(t.name,88,1182);
  x.strokeStyle='rgba(226,207,161,.35)';x.lineWidth=1.5;x.beginPath();x.moveTo(86,1228);x.lineTo(994,1228);x.stroke();
-
- /* Lower Half: Dual Octagram Sigil (left) + High-Impact Case Stats (right) */
  drawCanvasSigil(x,326,1490,180,t,P);
- x.textAlign='left';
- const sx=612;
+ x.textAlign='left';const sx=612;
  x.fillStyle='#9488a4';x.font='600 20px Cinzel, Georgia, serif';x.fillText('CORE ENGINE',sx,1328);
  x.fillStyle='#faf3e4';x.font='500 50px "Cormorant Garamond", Georgia, serif';x.fillText(t.b+' → '+t.cr,sx,1384);
- x.fillStyle='#bfb3ce';x.font='400 24px Inter, sans-serif';x.fillText(FN_META[t.b].short+' · '+FN_META[t.cr].short,sx,1420);
-
- x.fillStyle='#e6a3b5';x.font='600 20px Cinzel, Georgia, serif';x.fillText('FRACTURE POINT',sx,1498);
+ x.fillStyle='#bfb3ce';x.font='400 24px Inter, sans-serif';x.fillText(FN_META[t.b].adj+' · '+FN_META[t.cr].adj,sx,1420);
+ x.fillStyle='#e6a3b5';x.font='600 20px Cinzel, Georgia, serif';x.fillText('BLIND SPOT',sx,1498);
  x.fillStyle='#faf3e4';x.font='500 46px "Cormorant Garamond", Georgia, serif';x.fillText(t.polr+' PoLR',sx,1552);
  x.fillStyle='#bfb3ce';x.font='400 24px Inter, sans-serif';x.fillText(FN_META[t.polr].title,sx,1586);
-
  x.fillStyle='#e2cfa1';x.font='600 20px Cinzel, Georgia, serif';x.fillText('ANOMALY',sx,1662);
  x.fillStyle='#faf3e4';x.font='700 44px "JetBrains Mono", monospace';x.fillText(vr.stat.toUpperCase(),sx,1716);
-
- /* Bottom Legend + URL */
  x.strokeStyle='rgba(226,207,161,.25)';x.beginPath();x.moveTo(86,1774);x.lineTo(994,1774);x.stroke();
  x.textAlign='left';x.font='500 22px Inter, sans-serif';x.fillStyle='#e2cfa1';x.fillText('▬ You',86,1824);
- x.fillStyle='#c9b6f7';x.fillText('┄ Textbook '+t.c,210,1824);
+ x.fillStyle='#c9b6f7';x.fillText('┄ Typical '+t.c,210,1824);
  x.textAlign='right';x.fillStyle='#f6eedf';x.font='600 24px Cinzel, Georgia, serif';x.fillText('UNLOCKEDEGO.COM',994,1824);
  return cv;
 }
@@ -3028,62 +2943,40 @@ function drawCollectorCard(img,style){
 function cardCanvas(cb,style){
  const s=style||V.cardStyle||'arcana';
  const go=()=>{
-  const el=document.querySelector('.vs-card3d>img');
+  const el=document.querySelector('.ue-avcard img');
   if(el&&el.complete&&el.naturalWidth){try{const cv=drawCollectorCard(el,s);cv.toDataURL();return cb(cv)}catch(e){}}
   const src=(AV_DATA&&AV_DATA[st.top])||('img/av_'+st.top+'.jpg');
-  const im=new Image();
-  im.onload=()=>{try{const cv=drawCollectorCard(im,s);cv.toDataURL();cb(cv)}catch(e){cb(drawCollectorCard(null,s))}};
-  im.onerror=()=>cb(drawCollectorCard(null,s));
-  im.src=src;
+  const im=new Image();im.onload=()=>{try{const cv=drawCollectorCard(im,s);cv.toDataURL();cb(cv)}catch(e){cb(drawCollectorCard(null,s))}};im.onerror=()=>cb(drawCollectorCard(null,s));im.src=src;
  };
  (document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve()).then(go,go);
 }
 function cardPreview(){const el=$('#cardImg');if(!el||!st.top)return;cardCanvas(cv=>{const i=$('#cardImg');if(i)i.src=cv.toDataURL('image/jpeg',.9)},V.cardStyle)}
 function saveCard2(){if(!st.top)return;const t=T[st.top],s=V.cardStyle||'arcana';cardCanvas(cv=>cv.toBlob(async b=>{const fn='unlockedego-'+t.c+'-'+s+'.png';
  let dl=null;try{dl=window.claude&&window.claude.use?await window.claude.use('downloads'):null}catch(e){}
- if(dl){try{await dl.save({filename:fn,data:b});toast('Collector card saved')}catch(e){try{await dl.save({filename:fn,data:new Uint8Array(await b.arrayBuffer())});toast('Collector card saved')}catch(e2){toast('Save cancelled')}}return}
- const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=fn;document.body.append(a);a.click();a.remove();toast('Collector card saved (9:16 PNG)')},'image/png'),s)}
-function shareCard(){if(!st.top)return;const t=T[st.top],s=V.cardStyle||'arcana',txt='UnlockedEgo read past my mask: '+t.c+', '+t.name+'. What is your pattern?';
+ if(dl){try{await dl.save({filename:fn,data:b});toast('Card saved')}catch(e){try{await dl.save({filename:fn,data:new Uint8Array(await b.arrayBuffer())});toast('Card saved')}catch(e2){toast('Save cancelled')}}return}
+ const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=fn;document.body.append(a);a.click();a.remove();toast('Card saved (9:16 PNG)')},'image/png'),s)}
+function shareCard(){if(!st.top)return;const t=T[st.top],s=V.cardStyle||'arcana',txt='My UnlockedEgo reading: '+t.c+', '+t.name+'. What is your type?';
  cardCanvas(cv=>cv.toBlob(b=>{const f=new File([b],'unlockedego-'+t.c+'-'+s+'.png',{type:'image/png'});
   if(navigator.canShare&&navigator.canShare({files:[f]})){navigator.share({files:[f],text:txt}).catch(()=>{})}else shareRes()},'image/png'),s)}
 function copyTxt(txt,msg){const ok=()=>toast(msg||'Copied');if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(txt).then(ok).catch(()=>fallbackCopy(txt,msg));else fallbackCopy(txt,msg)}
 function fallbackCopy(txt,msg){const ta=document.createElement('textarea');ta.value=txt;ta.style.cssText='position:fixed;opacity:0';document.body.append(ta);ta.select();let ok=false;try{ok=document.execCommand('copy')}catch(e){}ta.remove();toast(ok?(msg||'Copied'):'Select and copy it by hand')}
 
-document.addEventListener('change',e=>{if(e.target.classList&&e.target.classList.contains('vs-prevsel')){location.hash='preview-'+e.target.value.toLowerCase()}});
+document.addEventListener('change',e=>{if(e.target.classList&&e.target.classList.contains('ue-prevsel')){location.hash='preview-'+e.target.value.toLowerCase()}});
 document.addEventListener('click',e=>{
  if(!st.top)return;
  const t=T[st.top];
  const sigEl=e.target.closest('[data-sig]');
  if(sigEl){
   const code=sigEl.dataset.sig,P=rank(st.ans).P;V.sigNode=code;
-  const svgW=$('#vsSigSvg'),cs=$('#vsCase');
+  const svgW=$('#ueSigSvg'),nr=$('#ueNread');
   if(svgW)svgW.innerHTML=buildSigilSVG(t,P,code);
-  if(cs)cs.innerHTML=nodeCaseHTML(t,P,code);
-  document.querySelectorAll('.vs-npill').forEach(x=>x.setAttribute('aria-selected',String(x.dataset.sig===code)));
+  if(nr)nr.innerHTML=nodeReadHTML(t,P,code);
+  document.querySelectorAll('.ue-fnb').forEach(x=>x.setAttribute('aria-selected',String(x.dataset.sig===code)));
   return;
  }
  const b=e.target.closest('button');if(!b)return;
- if(b.dataset.mir!=null){
-  const i=+b.dataset.mir;V.mirSet=V.mirSet||{};V.mirSet[i]=!V.mirSet[i];
-  b.setAttribute('aria-pressed',String(!!V.mirSet[i]));
-  const dot=b.querySelector('.vs-mir-dot');if(dot)dot.textContent=V.mirSet[i]?'✓':'';
-  const all=document.querySelectorAll('.vs-mir'),hits=[...all].filter(x=>x.getAttribute('aria-pressed')==='true').length;
-  const cnt=$('#mirCount');if(cnt)cnt.textContent=hits+' of '+all.length+' hit';
-  return;
- }
- if(b.dataset.anat){
-  V.anatTab=b.dataset.anat;
-  document.querySelectorAll('.vs-tab').forEach(x=>x.setAttribute('aria-selected',String(x===b)));
-  const{P}=rank(st.ans),B=breaks(t,P),p=$('#vsAnatPanel');
-  if(p)p.innerHTML=anatomyPanelHTML(t,P,B,V.anatTab);
-  return;
- }
- if(b.dataset.cstyle){
-  V.cardStyle=b.dataset.cstyle;
-  document.querySelectorAll('.vs-cmode').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
-  cardPreview();return;
- }
- if(b.id==='copyAns'){copyTxt(JSON.stringify({type:st.top,settled:st.settled||null,answers:st.ans}),'Raw JSON copied');return}
+ if(b.dataset.cstyle){V.cardStyle=b.dataset.cstyle;document.querySelectorAll('.ue-cmode').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));cardPreview();return}
+ if(b.id==='copyAns'){copyTxt(JSON.stringify({type:st.top,settled:st.settled||null,answers:st.ans}),'JSON copied');return}
 });
 window.addEventListener('hashchange',route);
 
