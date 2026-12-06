@@ -1119,6 +1119,20 @@ body:has(.chcard) .hdr2{opacity:0}
 
 .ue-hact{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:4px}
 
+/* ============ 1B. WHO YOU ARE (Digestible Overall Type Portrait) ============ */
+.ue-who{position:relative;padding:clamp(22px,3.4vw,36px);border:1px solid rgba(226,207,161,.32);background:radial-gradient(88% 92% at 12% 0%,rgba(91,33,182,.24),transparent 64%),linear-gradient(165deg,#150f24,#0a0812 82%);display:grid;gap:14px}
+.ue-who p{font:400 15.5px/1.74 Inter,sans-serif;color:#e6def3;max-width:62ch;text-wrap:pretty}
+.ue-fnjump{display:inline-flex;align-items:center;padding:1px 7px;margin:0 2px;border-radius:4px;border:1px solid rgba(226,207,161,.45);background:rgba(226,207,161,.1);color:var(--g);font:700 12px/1.35 'JetBrains Mono',monospace;cursor:pointer;vertical-align:baseline;transition:background .18s,border-color .18s}
+@media(hover:hover) and (pointer:fine){.ue-fnjump:hover{background:rgba(226,207,161,.22);border-color:var(--g)}}
+
+/* Clean 2x2 Gothic Monogram Crests (matches atmosphere, zero jarring real photos) */
+.ue-crests{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+.ue-crest{display:flex;align-items:center;gap:12px;padding:12px 14px;border:1px solid rgba(226,207,161,.24);background:linear-gradient(145deg,rgba(20,13,34,.75),rgba(8,7,13,.92))}
+.ue-crest-m{flex:none;width:40px;height:40px;border-radius:50%;border:1px solid rgba(226,207,161,.55);background:radial-gradient(circle at 30% 25%,rgba(124,58,237,.35),rgba(10,7,18,.95));display:grid;place-items:center;font:500 14px/1 Cinzel,serif;letter-spacing:.08em;color:var(--g)}
+.ue-crest b{display:block;font:500 19px/1.1 'Cormorant Garamond',Georgia,serif;color:var(--iv)}
+.ue-crest span{display:block;margin-top:2px;font:400 12px/1.3 Inter,sans-serif;color:var(--mu2)}
+@media(max-width:560px){.ue-crests{grid-template-columns:1fr}}
+
 /* ============ 2. PERSONAL MIND MAP: OCTAGRAM + RANKED STACK + ANOMALY ============ */
 .ue-mapgrid{display:grid;grid-template-columns:minmax(0,390px) minmax(0,1fr);gap:24px;align-items:start}
 .ue-sigbox{padding:16px;border:1px solid rgba(226,207,161,.26);background:radial-gradient(75% 75% at 50% 50%,rgba(91,33,182,.26),transparent 70%),linear-gradient(180deg,#130d21,#08060d)}
@@ -2598,12 +2612,17 @@ const FN_META={
 };
 
 /* Flagship IEI Visual Dossier Data (tight, zero-bloat, human, progressive light -> dark) */
+const fnJump=(e,lbl)=>'<button type="button" class="ue-fnjump" data-jump-fn="'+e+'">'+e+'</button>'+(lbl?' ('+lbl+')':'');
 const TYPE_PACK={
  IEI:{
-  tagline:'Reads timing before the clock starts, and bends rooms through atmosphere rather than force.',
+  tagline:'Reads timing before the clock starts, and shifts rooms through atmosphere rather than force.',
+  who:[
+   'IEI, The Lyricist, is a quiet observer who reads life through timing, mood, and hidden trajectories. Led by '+fnJump('Ni','inner vision')+' and '+fnJump('Fe','emotional atmosphere')+', you sense where people and situations are heading long before anyone puts it into words. You rarely force outcomes head-on; you shift the tone of a room until things move on their own.',
+   'From the outside you can look calm, dreamy, or unhurried, while inside your mind is constantly tracking subtext and waiting for the right opening. Because your blind spot is '+fnJump('Te','dry efficiency')+', rigid checklists and clock-punching routines drain you fast. What keeps you alive is emotional depth, meaning, and work that truly resonates.'
+  ],
   stereotype:'The passive, head-in-the-clouds dreamer lost in poetry and romance.',
   reality:'A quiet strategist of mood and timing. Still on the outside, hyper-aware underneath.',
-  icons:[['Princess Diana','Icon'],['Vincent van Gogh','Artist'],['Kurt Cobain','Musician'],['Lana Del Rey','Lyricist']],
+  icons:[['PD','Princess Diana','Quiet magnetism'],['VG','Vincent van Gogh','Nocturnal vision'],['KC','Kurt Cobain','Raw resonance'],['LD','Lana Del Rey','Cinematic melancholy']],
   dark:[
    ['The Dark Secret','Rehearsing entire futures','Waiting for the perfect sign until real openings pass while you are still picturing them.'],
    ['The Hidden Wound','Te PoLR · Efficiency','Cold metrics and being called "unproductive" hit a quiet fear of failing in a machine world.'],
@@ -2635,10 +2654,10 @@ function tieShort(t){const s=st.settled;if(!s)return '';if(s.n==null)return t.c+
 const DEVL={
  Ne:{su:'You spot sharp alternate angles faster than most {t}.',sd:'You chase fewer scattered options than most {t}.',vu:'Novelty pulls harder on you than on most {t}.',vd:'Endless options move you less than most {t}.'},
  Ni:{su:'You read timing and trajectories sharper than most {t}.',sd:'You forecast less far ahead than most {t}.',vu:'Long-term direction weighs heavier on you than on most {t}.',vd:'Distant forecasts hold less pull on you than on most {t}.'},
- Se:{su:'Unlike the soft stereotype of {t}, when someone leans on you, a hard spine snaps into place.',sd:'You step back from brute conflict faster than most {t}.',vu:'High stakes and direct impact pull harder on you than on most {t}.',vd:'Power games leave you colder than most {t}.'},
- Si:{su:'You track physical pacing and comfort closer than most {t}.',sd:'You ignore bodily comfort longer than most {t}.',vu:'Grounded ease matters more to you than to most {t}.',vd:'Routine comfort sits lower on your radar than for most {t}.'},
- Te:{su:'You cut through practical logistics cleaner than a textbook {t}.',sd:'Dry external optimization drains you faster than most {t}.',vu:'Measurable results matter more to you than to most {t}.',vd:'Raw productivity metrics move you less than most {t}.'},
- Ti:{su:'You demand tighter logical coherence than the textbook {t}.',sd:'Formal systems interest you less than most {t}.',vu:'Structural truth weighs heavier on you than on most {t}.',vd:'Formal proofs matter less to you than resonance.'},
+ Se:{su:'Most {t} bend when pushed. You do not. Beneath the quiet intuition, you have a sharp backbone when someone tests your boundaries.',sd:'You step back from direct conflict faster than most {t}.',vu:'High stakes and direct impact pull harder on you than on most {t}.',vd:'Power games leave you colder than most {t}.'},
+ Si:{su:'You stay more tuned in to physical comfort and pacing than most {t}.',sd:'You tune out bodily comfort longer than most {t}.',vu:'Grounded ease matters more to you than to most {t}.',vd:'Routine comfort sits lower on your radar than for most {t}.'},
+ Te:{su:'You handle practical execution cleaner than the textbook {t}.',sd:'Dry external optimization drains you faster than most {t}.',vu:'Measurable results matter more to you than to most {t}.',vd:'Raw productivity metrics move you less than most {t}.'},
+ Ti:{su:'You do not run on pure feeling. You quietly cross-check motives and ideas until they make airtight sense.',sd:'Formal systems interest you less than most {t}.',vu:'Clean internal logic weighs heavier on you than on most {t}.',vd:'Formal proofs matter less to you than resonance.'},
  Fe:{su:'You bend the emotional weather of a room harder than most {t}.',sd:'Broadcasting emotion comes less naturally than for most {t}.',vu:'Vivid shared emotion matters more to you than to most {t}.',vd:'Loud group sentiment moves you less than most {t}.'},
  Fi:{su:'You read private motives sharper than most {t}.',sd:'Unspoken relational politics sit further back for you than for most {t}.',vu:'Deep one-to-one loyalty weighs heavier on you than on most {t}.',vd:'You keep social distance lighter than most {t}.'}
 };
@@ -2743,13 +2762,13 @@ V.result=()=>{if(!(st.done&&st.top))return V.home();
  const fn8HTML=ranked.map(e=>'<button type="button" class="ue-fnb" data-sig="'+e+'" aria-selected="'+(e===sigSel)+'"><div class="ue-fnb-t"><span>'+e+'<small>'+FN_META[e].adj+'</small></span><em>'+ix(P.S[e])+'%</em></div><div class="ue-fnb-bar"><i style="width:'+ix(P.S[e])+'%"></i></div></button>').join('');
 
  /* Anomaly Cards (she specifically loved this card!) */
- const anomHTML=B.length?'<div class="ue-anoms">'+B.map(b=>{
+ const anomHTML=B.length?'<div style="margin-top:26px"><p class="ue-k" style="margin-bottom:12px">What makes your '+t.c+' unique</p><div class="ue-anoms">'+B.map(b=>{
   const lo=Math.min(b.tm,b.me),hi=Math.max(b.tm,b.me),sg=b.delta>0?'+'+b.delta:String(b.delta);
-  return '<article class="ue-anom"><p class="ue-anom-l">'+esc(b.line)+'</p>'
-   +'<div class="ue-anom-chip"><em>'+b.e+' '+sg+'</em><span>'+esc(FN_META[b.e].title)+': Typical '+t.c+' '+b.tm+' · You '+b.me+'</span></div>'
+  return '<article class="ue-anom"><div class="ue-anom-chip"><em>'+b.e+' '+sg+'</em><span>'+esc(FN_META[b.e].title)+' · Typical '+b.tm+' vs You '+b.me+'</span></div>'
+   +'<p class="ue-anom-l">'+esc(b.line)+'</p>'
    +'<div class="ue-gbar" aria-hidden="true"><span class="ue-gbar-f" style="left:'+lo+'%;width:'+(hi-lo)+'%"></span><span class="ue-gbar-t" style="left:'+b.tm+'%"></span><span class="ue-gbar-m" style="left:'+b.me+'%"></span></div>'
-   +'<div class="ue-rcpt"><b>Your scene</b><span class="rq">'+esc(b.ev.q)+'</span><span class="ra">“'+esc(b.ev.a)+'”</span></div></article>';
- }).join('')+'</div>':'';
+   +'</article>';
+ }).join('')+'</div></div>':'';
 
  /* 4-Block Freud/Jung Model A Diagram (Ego / Super-Ego / Super-Id / Id) */
  const byP=p=>ELS.find(e=>t.m[e]===p);
@@ -2764,7 +2783,9 @@ V.result=()=>{if(!(st.done&&st.top))return V.home();
  /* Outer (Stereotype + Icons) -> Inner (Darker Layer) */
  const stereo=pk?pk.stereotype:'Often reduced to a surface caricature of '+t.name+'.';
  const reality=pk?pk.reality:(U.thesis||t.sum);
- const iconsHTML=pk?'<div class="ue-icons">'+pk.icons.map(([n,r])=>'<span class="ue-icon-chip">'+esc(n)+'<small>'+esc(r)+'</small></span>').join('')+'</div>':'';
+ const iconsHTML=pk?'<div class="ue-crests">'+pk.icons.map(([m,n,r])=>'<div class="ue-crest"><span class="ue-crest-m">'+esc(m)+'</span><div><b>'+esc(n)+'</b><span>'+esc(r)+'</span></div></div>').join('')+'</div>':'';
+ const whoPs=pk?pk.who:['<p>'+esc(U.portrait||t.sum)+'</p>'+(U.inner?'<p>'+esc(U.inner)+'</p>':'')];
+ const whoHTML='<section class="ue-sec" id="s-who"><p class="ue-k">The Type</p><h2 class="ue-h2">Who is '+t.c+'?</h2><div class="ue-who">'+(pk?pk.who.map(p=>'<p>'+p+'</p>').join(''):whoPs.join(''))+'</div></section>';
  const darkCards=(pk?pk.dark:[
   ['The Core Tension','Inner split',U.tension||''],
   ['The Hidden Wound',t.polr+' PoLR',U.blind||''],
@@ -2816,8 +2837,9 @@ V.result=()=>{if(!(st.done&&st.top))return V.home();
   +'<div class="ue-hact"><button class="ue-btn-g" id="goCard" type="button">Get your card</button><button class="ue-link" id="replay" type="button">Replay reveal</button></div>'
   +'</div></header>'
 
+  +whoHTML
   /* 2. PERSONAL MIND MAP: DUAL OCTAGRAM + RANKED STACK + ANOMALY CARDS */
-  +'<section class="ue-sec">'
+  +'<section class="ue-sec" id="s-map">'
   +'<p class="ue-k">Your Cognitive Map</p><h2 class="ue-h2">Your mind vs. textbook '+t.c+'</h2>'
   +'<div class="ue-mapgrid">'
   +'<div class="ue-sigbox"><div id="ueSigSvg">'+buildSigilSVG(t,P,sigSel)+'</div><div class="ue-sigleg"><span><i class="ly"></i>You</span><span><i class="lt"></i>Typical '+t.c+'</span></div></div>'
@@ -2965,6 +2987,16 @@ document.addEventListener('change',e=>{if(e.target.classList&&e.target.classList
 document.addEventListener('click',e=>{
  if(!st.top)return;
  const t=T[st.top];
+ const jumpFn=e.target.closest('[data-jump-fn]');
+ if(jumpFn){
+  const code=jumpFn.dataset.jumpFn,P=rank(st.ans).P;V.sigNode=code;
+  const svgW=$('#ueSigSvg'),nr=$('#ueNread');
+  if(svgW)svgW.innerHTML=buildSigilSVG(t,P,code);
+  if(nr)nr.innerHTML=nodeReadHTML(t,P,code);
+  document.querySelectorAll('.ue-fnb').forEach(x=>x.setAttribute('aria-selected',String(x.dataset.sig===code)));
+  const mp=$('#s-map');if(mp)mp.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'});
+  return;
+ }
  const sigEl=e.target.closest('[data-sig]');
  if(sigEl){
   const code=sigEl.dataset.sig,P=rank(st.ans).P;V.sigNode=code;
