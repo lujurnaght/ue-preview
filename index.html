@@ -1059,91 +1059,94 @@ body:has(.chcard) .hdr2{opacity:0}
 .xb .btn.ghost{color:#f2e8d5}
 .tsub,.ttag,.mag p,.mag h2,.vtext,.vopt span,.bl,.lede{text-wrap:pretty}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-/* ---- v28 UnlockedEgo Visual Dossier (strictly scoped to .ue) ---- */
-.ue{--g:#e2cfa1;--g2:#b89754;--iv:#f6eedf;--li:#c9b6f7;--mu:#bfb3ce;--mu2:#8e829e;--ln:rgba(226,207,161,.18);--ln2:rgba(226,207,161,.42);--rose:#e6a3b5;position:relative;min-height:100vh;background:#06050a;color:#efe5d4;isolation:isolate;overflow-x:clip}
+/* ---- v33 UnlockedEgo S-Tier Result (strictly scoped to .ue) ---- */
+.ue{--g:#e2cfa1;--g2:#b89754;--iv:#f6eedf;--li:#c9b6f7;--mu:#bfb3ce;--mu2:#8a7f9b;--ln:rgba(255,255,255,.08);--ln2:rgba(226,207,161,.3);--rose:#e6a3b5;position:relative;min-height:100vh;background:#06050a;color:#efe5d4;isolation:isolate;overflow-x:clip}
 :where(.ue) :where(p,h1,h2,h3,h4,figure,blockquote,ol,ul){margin:0}
 .ue a{color:var(--g)}
-.ue .smk{opacity:.2}
-.ue .vnbg{bottom:auto;height:min(980px,120vh)}
-.ue .vnbg>img:first-child{opacity:.38}
-.ue .vnbg::after{background:radial-gradient(60% 48% at 50% 18%,rgba(91,33,182,.28),rgba(6,5,10,.84) 70%),linear-gradient(180deg,rgba(6,5,10,.16),rgba(6,5,10,.95) 64%,#06050a 95%)}
-.ue::before{content:"";position:absolute;inset:0;z-index:-2;background:radial-gradient(56% 20% at 86% 26%,rgba(109,40,217,.16),transparent 68%),radial-gradient(54% 22% at 12% 58%,rgba(109,40,217,.14),transparent 70%),radial-gradient(48% 18% at 80% 85%,rgba(226,207,161,.07),transparent 70%),#06050a}
-.ue-in{position:relative;max-width:1020px;margin:0 auto;padding:0 clamp(18px,4vw,44px)}
+.ue .smk{opacity:.18}
+.ue .vnbg{bottom:auto;height:min(940px,118vh)}
+.ue .vnbg>img:first-child{opacity:.36}
+.ue .vnbg::after{background:radial-gradient(60% 48% at 50% 18%,rgba(91,33,182,.28),rgba(6,5,10,.84) 70%),linear-gradient(180deg,rgba(6,5,10,.16),rgba(6,5,10,.96) 64%,#06050a 96%)}
+.ue::before{content:"";position:absolute;inset:0;z-index:-2;background:radial-gradient(56% 18% at 88% 24%,rgba(109,40,217,.17),transparent 68%),radial-gradient(56% 20% at 10% 56%,rgba(124,58,237,.15),transparent 70%),radial-gradient(52% 18% at 82% 82%,rgba(146,42,84,.12),transparent 70%),#06050a}
+.ue-in{position:relative;max-width:1000px;margin:0 auto;padding:0 clamp(18px,4vw,44px)}
 
-/* Compact preview switcher parked in empty top-right corner */
-.ue-prev{position:absolute;top:16px;right:clamp(14px,4vw,44px);z-index:20;display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border:1px solid rgba(226,207,161,.4);border-radius:999px;background:rgba(12,8,22,.84);backdrop-filter:blur(8px)}
+/* Compact preview switcher parked in top-right */
+.ue-prev{position:absolute;top:16px;right:clamp(14px,4vw,44px);z-index:20;display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border:1px solid rgba(226,207,161,.35);border-radius:999px;background:rgba(12,8,22,.82);backdrop-filter:blur(12px)}
 .ue-prev select{border:0;background:transparent;color:var(--g);font:600 12px Cinzel,serif;letter-spacing:.12em;cursor:pointer;outline:none;padding:4px 2px}
 .ue-prev select option{background:#0e0918;color:#f5ecdc}
-.ue-prev a{font:500 12px Inter,sans-serif;color:var(--mu);text-decoration:none;padding:4px 4px 4px 6px;border-left:1px solid rgba(226,207,161,.2)}
+.ue-prev a{font:500 12px Inter,sans-serif;color:var(--mu);text-decoration:none;padding:4px 4px 4px 6px;border-left:1px solid rgba(255,255,255,.12)}
 
-/* Scoped buttons */
-.ue .ue-btn-g{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:4px;border:1px solid #ead9b8!important;background:linear-gradient(180deg,#f6ecd8,#dfca9f)!important;color:#141018!important;font:600 11.5px/1 Cinzel,serif;letter-spacing:.16em;text-transform:uppercase;cursor:pointer;text-decoration:none}
-.ue .ue-btn-o{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:4px;border:1px solid rgba(226,207,161,.44)!important;background:rgba(16,11,28,.72)!important;color:#f5ecdc!important;font:600 11.5px/1 Cinzel,serif;letter-spacing:.16em;text-transform:uppercase;cursor:pointer;text-decoration:none}
+/* Modern sleek buttons */
+.ue .ue-btn-g{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:999px;border:1px solid #ead9b8!important;background:linear-gradient(180deg,#f6ecd8,#dfca9f)!important;color:#141018!important;font:600 11.5px/1 Cinzel,serif;letter-spacing:.16em;text-transform:uppercase;cursor:pointer;text-decoration:none;box-shadow:0 10px 30px -10px rgba(226,207,161,.35)}
+.ue .ue-btn-o{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:999px;border:1px solid rgba(255,255,255,.18)!important;background:rgba(255,255,255,.04)!important;backdrop-filter:blur(10px);color:#f5ecdc!important;font:600 11.5px/1 Cinzel,serif;letter-spacing:.16em;text-transform:uppercase;cursor:pointer;text-decoration:none}
 .ue-link{background:none;border:0;padding:8px 0;min-height:42px;color:var(--mu);font:500 13px Inter,sans-serif;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
 
-/* Section Rhythm (Airy, minimal text chrome) */
-.ue-sec{padding:clamp(40px,5.5vw,68px) 0;border-top:1px solid rgba(226,207,161,.11)}
-.ue-k{font:600 11px/1.2 Cinzel,serif;letter-spacing:.26em;text-transform:uppercase;color:var(--g)}
-.ue-h2{font:500 clamp(28px,3.6vw,42px)/1.12 'Cormorant Garamond',Georgia,serif;color:var(--iv);margin:8px 0 22px}
+/* Section Rhythm */
+.ue-sec{padding:clamp(36px,5vw,60px) 0}
+.ue-sec+.ue-sec{border-top:1px solid rgba(255,255,255,.06)}
+.ue-k{font:600 10.5px/1.2 Cinzel,serif;letter-spacing:.26em;text-transform:uppercase;color:var(--g)}
+.ue-h2{font:500 clamp(28px,3.6vw,42px)/1.1 'Cormorant Garamond',Georgia,serif;color:var(--iv);margin:8px 0 20px}
 
-/* ============ 1. HERO: AVATAR + IDENTITY + 4 LETTER SLIDERS ============ */
-.ue-hero{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(24px,4.5vw,56px);align-items:center;padding:88px 0 44px}
+/* ============ 1. HERO ============ */
+.ue-hero{display:grid;grid-template-columns:minmax(0,295px) minmax(0,1fr);gap:clamp(24px,4.5vw,56px);align-items:center;padding:86px 0 38px}
 .ue-avwrap{position:relative;display:grid;justify-items:center}
-.ue-avwrap::before{content:"";position:absolute;inset:-20px;border-radius:50%;background:radial-gradient(circle,rgba(124,58,237,.44),rgba(226,207,161,.1) 48%,transparent 72%);filter:blur(20px);pointer-events:none}
-.ue-avcard{position:relative;z-index:2;width:min(285px,100%);aspect-ratio:3/4;border-radius:16px;overflow:hidden;border:1px solid rgba(226,207,161,.62);background:#0c0816;box-shadow:0 0 0 4px #06050a,0 0 0 5px rgba(226,207,161,.18),0 30px 76px -22px rgba(109,40,217,.75)}
+.ue-avwrap::before{content:"";position:absolute;inset:-22px;border-radius:50%;background:radial-gradient(circle,rgba(124,58,237,.46),rgba(226,207,161,.1) 48%,transparent 72%);filter:blur(22px);pointer-events:none}
+.ue-avcard{position:relative;z-index:2;width:min(280px,100%);aspect-ratio:3/4;border-radius:20px;overflow:hidden;border:1px solid rgba(226,207,161,.55);background:#0c0816;box-shadow:0 30px 80px -22px rgba(109,40,217,.75)}
 .ue-avcard img{width:100%;height:100%;object-fit:cover;object-position:54% 22%}
-.ue-avcard::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 52%,rgba(6,5,10,.92) 94%)}
-.ue-avtag{position:absolute;left:14px;right:14px;bottom:14px;z-index:3;display:flex;justify-content:space-between;align-items:center}
+.ue-avcard::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 50%,rgba(6,5,10,.94) 94%)}
+.ue-avtag{position:absolute;left:16px;right:16px;bottom:15px;z-index:3;display:flex;justify-content:space-between;align-items:center}
 .ue-avtag span{font:600 10px/1 Cinzel,serif;letter-spacing:.2em;text-transform:uppercase;color:var(--g)}
-.ue-avtag b{font:600 10px/1 'JetBrains Mono',monospace;color:var(--iv);padding:4px 8px;border-radius:999px;border:1px solid rgba(226,207,161,.45);background:rgba(10,7,18,.72)}
+.ue-avtag b{font:600 10px/1 'JetBrains Mono',monospace;color:var(--iv);padding:4px 9px;border-radius:999px;border:1px solid rgba(226,207,161,.45);background:rgba(10,7,18,.72)}
 
 .ue-id{display:grid;gap:14px}
 .ue-id-top{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px}
-.ue .r9code{font:500 clamp(72px,10vw,116px)/.82 'Cormorant Garamond',Georgia,serif;color:var(--iv);letter-spacing:.02em;text-shadow:0 0 48px rgba(226,207,161,.2)}
+.ue .r9code{font:500 clamp(74px,10vw,116px)/.82 'Cormorant Garamond',Georgia,serif;color:var(--iv);letter-spacing:.02em;text-shadow:0 0 48px rgba(226,207,161,.2)}
 .ue-nick{font:italic 500 clamp(28px,3.2vw,40px)/1.05 'Cormorant Garamond',Georgia,serif;color:var(--li)}
-.ue-badges{display:flex;flex-wrap:wrap;gap:8px}
-.ue-pill{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:999px;border:1px solid var(--ln);background:rgba(16,11,28,.75);font:500 12px/1 Inter,sans-serif;color:#dfd6ec}
+.ue-badges{display:flex;flex-wrap:wrap;gap:7px}
+.ue-pill{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.04);font:500 12px/1 Inter,sans-serif;color:#dfd6ec}
 .ue-pill b{color:var(--g);font-weight:600}
-.ue-pill.is-hi{border-color:rgba(226,207,161,.48);background:rgba(28,17,50,.8)}
-.ue-oneliner{font:500 clamp(21px,2.3vw,28px)/1.3 'Cormorant Garamond',Georgia,serif;color:var(--iv);max-width:34ch;text-wrap:pretty}
+.ue-pill.is-hi{border-color:rgba(226,207,161,.42);background:rgba(124,58,237,.18)}
+.ue-oneliner{font:italic 500 clamp(22px,2.5vw,30px)/1.25 'Cormorant Garamond',Georgia,serif;color:var(--iv);max-width:30ch}
 
-/* 4 Dichotomy Spectrum Bars (from her sketch: E-I, N-S, T-F, P-J) */
-.ue-axes{display:grid;grid-template-columns:1fr 1fr;gap:12px 20px;padding:16px 18px;border:1px solid var(--ln);background:rgba(12,8,22,.66)}
+/* 4 Dichotomy Sliders (clean modern glass) */
+.ue-axes{display:grid;grid-template-columns:1fr 1fr;gap:13px 22px;padding:18px 20px;border-radius:16px;border:1px solid var(--ln);background:rgba(255,255,255,.03)}
 .ue-ax{display:grid;gap:6px}
 .ue-ax-lbl{display:flex;justify-content:space-between;align-items:baseline;font:600 11px/1 Inter,sans-serif;color:var(--mu2)}
 .ue-ax-lbl span.win{color:var(--iv)}
 .ue-ax-lbl em{font-style:normal;font:600 10.5px 'JetBrains Mono',monospace;color:var(--g)}
-.ue-ax-bar{position:relative;height:5px;border-radius:99px;background:rgba(245,236,220,.1)}
+.ue-ax-bar{position:relative;height:5px;border-radius:99px;background:rgba(255,255,255,.09)}
 .ue-ax-bar i{position:absolute;top:0;bottom:0;border-radius:99px;background:linear-gradient(90deg,var(--li),var(--g))}
 .ue-ax-bar u{position:absolute;top:50%;width:9px;height:9px;border-radius:50%;transform:translate(-50%,-50%);background:var(--iv);box-shadow:0 0 10px rgba(226,207,161,.85)}
-
 .ue-hact{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:4px}
 
-/* ============ 1B. THE ARCHIVIST'S READING (Overall Type Portrait) ============ */
-.ue-who{position:relative;padding:clamp(24px,3.6vw,40px);border:1px solid rgba(226,207,161,.44);background:radial-gradient(88% 92% at 12% 0%,rgba(91,33,182,.34),transparent 62%),linear-gradient(165deg,#171026,#0b0813 80%);box-shadow:0 0 0 4px #06050a,0 0 0 5px rgba(226,207,161,.16),0 26px 64px -24px rgba(109,40,217,.5);display:grid;gap:15px}
-.ue-who .oc{width:30px;height:30px}
-.ue-archv{display:flex;align-items:center;gap:14px;padding-bottom:16px;border-bottom:1px solid var(--ln)}
+/* ============ 2. DIMENSIONAL SUMMARY SHEET (UP FRONT!) ============ */
+.ue-sumbox{border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.09);background:radial-gradient(85% 90% at 10% 0%,rgba(124,58,237,.16),transparent 62%),rgba(16,12,26,.72);backdrop-filter:blur(12px)}
+.ue-sumhd{padding:16px 22px;border-bottom:1px solid rgba(255,255,255,.08);display:flex;justify-content:space-between;align-items:baseline}
+.ue-sumhd b{font:500 24px/1 'Cormorant Garamond',Georgia,serif;color:var(--iv)}
+.ue-sumhd span{font:600 10px Cinzel,serif;letter-spacing:.22em;text-transform:uppercase;color:var(--g)}
+.ue-sumlist{display:grid}
+.ue-sumrow{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:12px 22px;border-top:1px solid rgba(255,255,255,.05);font:400 13.5px/1.35 Inter,sans-serif}
+.ue-sumrow:first-child{border-top:0}
+.ue-sumrow>span{color:var(--mu);font-weight:500;flex:none}
+.ue-sumvals{text-align:right;color:rgba(191,179,206,.28);font-weight:500}
+.ue-sumvals b{color:var(--iv);font-weight:600}
+.ue-sumvals b.nat{color:var(--g)}
+.ue-sumvals b.nat::before{content:"✦ ";font-size:11px;color:var(--li)}
+.ue-sumvals i{font-style:normal;margin:0 4px;color:rgba(191,179,206,.2)}
+
+/* ============ 3. THE ARCHIVIST'S READING (Ornate Gothic Signature Piece) ============ */
+.ue-who{position:relative;padding:clamp(24px,3.6vw,40px);border:1px solid rgba(226,207,161,.42);border-radius:4px;background:radial-gradient(88% 92% at 12% 0%,rgba(91,33,182,.32),transparent 62%),linear-gradient(165deg,#171026,#0b0813 80%);box-shadow:0 0 0 4px #06050a,0 0 0 5px rgba(226,207,161,.14),0 26px 64px -24px rgba(109,40,217,.48);display:grid;gap:15px}
+.ue-who .oc{width:28px;height:28px}
+.ue-archv{display:flex;align-items:center;gap:14px;padding-bottom:15px;border-bottom:1px solid rgba(226,207,161,.18)}
 .ue-archv img{width:54px;height:54px;border-radius:50%;object-fit:cover;object-position:50% 24%;border:1.5px solid var(--g);box-shadow:0 0 20px rgba(196,181,253,.4);flex:none}
-.ue-archv b{display:block;font:600 11px Cinzel,serif;letter-spacing:.24em;text-transform:uppercase;color:var(--g)}
+.ue-archv b{display:block;font:600 10.5px Cinzel,serif;letter-spacing:.24em;text-transform:uppercase;color:var(--g)}
 .ue-archv span{display:block;margin-top:3px;font:italic 500 24px/1.1 'Cormorant Garamond',Georgia,serif;color:var(--iv)}
 .ue-who p{font:400 15.5px/1.74 Inter,sans-serif;color:#e7dff4;max-width:62ch;text-wrap:pretty}
-.ue-fnjump{display:inline-flex;align-items:center;padding:1px 7px;margin:0 2px;border-radius:4px;border:1px solid rgba(226,207,161,.45);background:rgba(226,207,161,.1);color:var(--g);font:700 12px/1.35 'JetBrains Mono',monospace;cursor:pointer;vertical-align:baseline;transition:background .18s,border-color .18s}
-@media(hover:hover) and (pointer:fine){.ue-fnjump:hover{background:rgba(226,207,161,.22);border-color:var(--g)}}
+.ue-fnjump{display:inline-flex;align-items:center;padding:1px 7px;margin:0 2px;border-radius:5px;border:1px solid rgba(226,207,161,.45);background:rgba(226,207,161,.1);color:var(--g);font:700 12px/1.35 'JetBrains Mono',monospace;cursor:pointer;vertical-align:baseline}
 
-/* Distinct Royal-Violet Notable Archetypes Showcase (pops clearly from Stereotype & Shadow) */
-.ue-echo{margin-top:28px;padding:22px 22px 24px;border:1px solid rgba(201,182,247,.44);background:radial-gradient(90% 95% at 50% 0%,rgba(124,58,237,.34),transparent 68%),linear-gradient(180deg,#1c1134,#0d081a);box-shadow:0 0 0 4px #06050a,0 0 0 5px rgba(201,182,247,.16),0 22px 54px -22px rgba(124,58,237,.55);display:grid;gap:14px}
-.ue-echo-hd{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding-bottom:10px;border-bottom:1px solid rgba(201,182,247,.22)}
-.ue-echo-k{font:600 11px Cinzel,serif;letter-spacing:.24em;text-transform:uppercase;color:var(--li)}
-.ue-echo-hd em{font:italic 500 16px 'Cormorant Garamond',Georgia,serif;color:var(--g)}
-.ue-echo-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
-.ue-echo-item{padding:14px 14px 16px;border:1px solid rgba(226,207,161,.26);border-top:2px solid var(--g);background:rgba(10,7,20,.72);display:grid;gap:4px}
-.ue-echo-item b{font:italic 500 21px/1.12 'Cormorant Garamond',Georgia,serif;color:#faf3e4}
-.ue-echo-item span{font:600 10px/1.3 Cinzel,serif;letter-spacing:.16em;text-transform:uppercase;color:var(--g)}
-@media(max-width:700px){.ue-echo-grid{grid-template-columns:1fr 1fr}}
-
-/* ============ 2. PERSONAL MIND MAP: OCTAGRAM + RANKED STACK + ANOMALY ============ */
-.ue-mapgrid{display:grid;grid-template-columns:minmax(0,390px) minmax(0,1fr);gap:24px;align-items:start}
-.ue-sigbox{padding:16px;border:1px solid rgba(226,207,161,.26);background:radial-gradient(75% 75% at 50% 50%,rgba(91,33,182,.26),transparent 70%),linear-gradient(180deg,#130d21,#08060d)}
+/* ============ 4. COGNITIVE MAP (OCTAGRAM + STACK + COMPACT STANDOUT STRIP) ============ */
+.ue-mapgrid{display:grid;grid-template-columns:minmax(0,390px) minmax(0,1fr);gap:22px;align-items:start}
+.ue-sigbox{padding:18px;border-radius:20px;border:1px solid var(--ln);background:radial-gradient(75% 75% at 50% 50%,rgba(91,33,182,.26),transparent 70%),rgba(14,10,24,.72)}
 .ue-sigsvg{display:block;width:100%;height:auto;max-width:350px;margin:0 auto;overflow:visible}
 .ue-signode{cursor:pointer}
 .ue-sigleg{display:flex;justify-content:center;gap:16px;margin-top:8px;font:500 11.5px Inter,sans-serif;color:var(--mu)}
@@ -1151,159 +1154,141 @@ body:has(.chcard) .hdr2{opacity:0}
 .ue-sigleg i{display:inline-block;width:12px;height:3px;border-radius:2px}
 .ue-sigleg .ly{background:var(--g)}.ue-sigleg .lt{border-top:2px dashed var(--li);height:0}
 
-.ue-stackbox{display:grid;gap:16px}
-.ue-chain{padding:14px 16px;border:1px solid var(--ln);background:rgba(12,8,22,.68);display:grid;gap:8px}
+.ue-stackbox{display:grid;gap:14px}
+.ue-chain{padding:14px 16px;border-radius:16px;border:1px solid var(--ln);background:rgba(255,255,255,.03);display:grid;gap:8px}
 .ue-chain-k{font:600 10px Cinzel,serif;letter-spacing:.2em;text-transform:uppercase;color:var(--mu2)}
-.ue-chain-seq{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font:700 13px 'JetBrains Mono',monospace}
-.ue-chain-seq b{padding:4px 8px;border-radius:4px;border:1px solid rgba(226,207,161,.24);background:rgba(20,13,34,.8);color:var(--iv)}
-.ue-chain-seq b.top{border-color:var(--g);color:var(--g);background:rgba(226,207,161,.12)}
+.ue-chain-seq{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font:700 12.5px 'JetBrains Mono',monospace}
+.ue-chain-seq b{padding:4px 8px;border-radius:6px;border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.04);color:var(--iv)}
+.ue-chain-seq b.top{border-color:rgba(226,207,161,.5);color:var(--g);background:rgba(226,207,161,.12)}
 .ue-chain-seq b.low{border-color:rgba(230,163,181,.36);color:var(--rose)}
 .ue-chain-seq span{color:var(--mu2);font-weight:400;font-size:11px}
 
-/* Compact 2-column 8-function percentage bars */
-.ue-fn8{display:grid;grid-template-columns:1fr 1fr;gap:10px 18px;padding:16px;border:1px solid var(--ln);background:rgba(12,8,22,.56)}
-.ue-fnb{display:grid;gap:4px;cursor:pointer;padding:4px 6px;border-radius:4px;border:1px solid transparent;background:transparent;text-align:left}
-.ue-fnb[aria-selected=true]{border-color:rgba(226,207,161,.48);background:rgba(226,207,161,.08)}
+.ue-fn8{display:grid;grid-template-columns:1fr 1fr;gap:8px 16px;padding:14px 16px;border-radius:16px;border:1px solid var(--ln);background:rgba(255,255,255,.025)}
+.ue-fnb{display:grid;gap:4px;cursor:pointer;padding:6px 8px;border-radius:8px;border:1px solid transparent;background:transparent;text-align:left;transition:background .16s,border-color .16s}
+.ue-fnb[aria-selected=true]{border-color:rgba(226,207,161,.45);background:rgba(226,207,161,.08)}
 .ue-fnb-t{display:flex;justify-content:space-between;align-items:baseline;font:600 12px 'JetBrains Mono',monospace;color:var(--iv)}
 .ue-fnb-t small{font:400 11px Inter,sans-serif;color:var(--mu2);margin-left:5px}
 .ue-fnb-t em{font-style:normal;color:var(--g)}
-.ue-fnb-bar{height:4px;border-radius:99px;background:rgba(245,236,220,.1);overflow:hidden}
+.ue-fnb-bar{height:4px;border-radius:99px;background:rgba(255,255,255,.08);overflow:hidden}
 .ue-fnb-bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#7c3aed,#e2cfa1)}
 
-/* Compact selected node readout */
-.ue-nread{padding:14px 16px;border:1px solid rgba(226,207,161,.3);background:linear-gradient(145deg,rgba(24,15,42,.74),rgba(10,8,16,.9));display:grid;gap:6px}
+.ue-nread{padding:14px 16px;border-radius:14px;border:1px solid rgba(226,207,161,.26);background:rgba(124,58,237,.1);display:grid;gap:5px}
 .ue-nread-h{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
-.ue-nread-h b{font:500 22px/1.1 'Cormorant Garamond',Georgia,serif;color:var(--iv)}
-.ue-nread-h span{font:600 10px Cinzel,serif;letter-spacing:.18em;text-transform:uppercase;color:var(--li)}
-.ue-nread p{font:400 13.5px/1.54 Inter,sans-serif;color:#dfd6ec}
+.ue-nread-h b{font:500 21px/1.1 'Cormorant Garamond',Georgia,serif;color:var(--iv)}
+.ue-nread-h span{font:600 10px Cinzel,serif;letter-spacing:.16em;text-transform:uppercase;color:var(--li)}
+.ue-nread p{font:400 13.5px/1.52 Inter,sans-serif;color:#dfd6ec}
 
-/* Anomaly Cards (the exact card style she loved!) */
-.ue-anoms{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:14px;margin-top:20px}
-.ue-anom{padding:22px;border:1px solid rgba(226,207,161,.4);border-top:2px solid var(--g);background:radial-gradient(90% 90% at 10% 0%,rgba(124,58,237,.24),transparent 65%),linear-gradient(155deg,#171028,#09070f);box-shadow:inset 0 0 0 4px #09070f,inset 0 0 0 5px rgba(226,207,161,.12);display:grid;gap:12px;align-content:start}
-.ue-anom-l{font:500 22px/1.24 'Cormorant Garamond',Georgia,serif;color:var(--iv);text-wrap:pretty}
-.ue-anom-chip{display:inline-flex;align-items:center;gap:8px;width:fit-content}
-.ue-anom-chip em{font:700 11.5px 'JetBrains Mono',monospace;font-style:normal;color:#141018;background:var(--g);padding:4px 9px;border-radius:999px}
-.ue-anom-chip span{font:500 12px Inter,sans-serif;color:var(--mu)}
-.ue-gbar{position:relative;height:14px}
-.ue-gbar::before{content:"";position:absolute;left:0;right:0;top:50%;height:2px;background:rgba(245,236,220,.14)}
+/* Compact Modern Standout Strip (replaces oversized anomaly boxes!) */
+.ue-standout{margin-top:20px;border-radius:18px;border:1px solid var(--ln);background:rgba(255,255,255,.028);overflow:hidden}
+.ue-so-hd{padding:12px 18px;border-bottom:1px solid rgba(255,255,255,.06);font:600 10px Cinzel,serif;letter-spacing:.24em;text-transform:uppercase;color:var(--g)}
+.ue-so-row{display:grid;grid-template-columns:auto 1fr;gap:8px 14px;align-items:center;padding:14px 18px;border-top:1px solid rgba(255,255,255,.05)}
+.ue-so-row:first-of-type{border-top:0}
+.ue-so-badge{padding:5px 10px;border-radius:999px;background:linear-gradient(180deg,#f5ead6,#d8be89);color:#141018;font:700 11.5px/1 'JetBrains Mono',monospace;white-space:nowrap}
+.ue-so-txt{display:grid;gap:4px}
+.ue-so-txt b{font:500 14.5px/1.38 Inter,sans-serif;color:var(--iv)}
+.ue-so-txt span{font:400 12px/1.3 Inter,sans-serif;color:var(--mu2)}
+.ue-gbar{position:relative;height:10px;margin-top:4px;max-width:260px}
+.ue-gbar::before{content:"";position:absolute;left:0;right:0;top:50%;height:2px;background:rgba(255,255,255,.1)}
 .ue-gbar-f{position:absolute;top:50%;height:3px;transform:translateY(-50%);background:linear-gradient(90deg,var(--li),var(--g));border-radius:2px}
-.ue-gbar-t{position:absolute;top:50%;width:9px;height:9px;transform:translate(-50%,-50%) rotate(45deg);border:1.5px solid var(--li);background:#08060e}
-.ue-gbar-m{position:absolute;top:50%;width:12px;height:12px;border-radius:50%;transform:translate(-50%,-50%);background:var(--g);box-shadow:0 0 12px rgba(226,207,161,.85)}
-.ue-rcpt{padding:11px 13px;border-left:2px solid var(--g);background:rgba(6,5,10,.55);display:grid;gap:4px}
-.ue-rcpt b{font:600 9.5px Cinzel,serif;letter-spacing:.2em;text-transform:uppercase;color:var(--g)}
-.ue-rcpt .rq{font:400 12px/1.4 Inter,sans-serif;color:var(--mu2)}
-.ue-rcpt .ra{font:italic 500 17.5px/1.32 'Cormorant Garamond',Georgia,serif;color:var(--iv)}
+.ue-gbar-t{position:absolute;top:50%;width:7px;height:7px;transform:translate(-50%,-50%) rotate(45deg);border:1.5px solid var(--li);background:#08060e}
+.ue-gbar-m{position:absolute;top:50%;width:10px;height:10px;border-radius:50%;transform:translate(-50%,-50%);background:var(--g);box-shadow:0 0 10px rgba(226,207,161,.85)}
 
-/* ============ 3. MODEL A 4-BLOCK MIND DIAGRAM (EGO / SUPER-EGO / SUPER-ID / ID) ============ */
+/* ============ 5. MODEL A 4-BLOCK DIAGRAM (Modern Rounded Glass) ============ */
 .ue-blocks{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.ue-blk{padding:18px;border:1px solid var(--ln);background:linear-gradient(160deg,rgba(20,13,34,.72),rgba(9,7,14,.92));display:grid;gap:12px}
-.ue-blk.is-ego{border-color:rgba(226,207,161,.46);background:radial-gradient(90% 90% at 0% 0%,rgba(226,207,161,.12),transparent 65%),linear-gradient(160deg,#181128,#0a0812)}
-.ue-blk.is-sego{border-color:rgba(230,163,181,.32)}
+.ue-blk{padding:18px;border-radius:18px;border:1px solid var(--ln);background:rgba(255,255,255,.028);display:grid;gap:12px}
+.ue-blk.is-ego{border-color:rgba(226,207,161,.3);background:radial-gradient(90% 90% at 0% 0%,rgba(226,207,161,.1),transparent 65%),rgba(255,255,255,.03)}
+.ue-blk.is-sego{border-color:rgba(230,163,181,.24)}
 .ue-blk-hd{display:flex;justify-content:space-between;align-items:baseline}
-.ue-blk-hd b{font:600 11.5px Cinzel,serif;letter-spacing:.22em;text-transform:uppercase;color:var(--g)}
+.ue-blk-hd b{font:600 11px Cinzel,serif;letter-spacing:.22em;text-transform:uppercase;color:var(--g)}
 .ue-blk.is-sego .ue-blk-hd b{color:var(--rose)}
 .ue-blk.is-sid .ue-blk-hd b{color:var(--li)}
 .ue-blk.is-id .ue-blk-hd b{color:var(--mu)}
 .ue-blk-hd span{font:400 12px Inter,sans-serif;color:var(--mu2)}
 .ue-blk-pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.ue-slot{padding:12px;border:1px solid rgba(226,207,161,.16);background:rgba(7,6,11,.6);display:grid;gap:4px}
+.ue-slot{padding:12px;border-radius:12px;border:1px solid rgba(255,255,255,.07);background:rgba(6,5,10,.58);display:grid;gap:4px}
 .ue-slot-t{display:flex;justify-content:space-between;align-items:baseline}
-.ue-slot-t code{font:700 15px 'JetBrains Mono',monospace;color:var(--iv)}
+.ue-slot-t code{font:700 14.5px 'JetBrains Mono',monospace;color:var(--iv)}
 .ue-slot-t em{font:600 11px 'JetBrains Mono',monospace;font-style:normal;color:var(--g)}
-.ue-slot b{font:600 10px Cinzel,serif;letter-spacing:.14em;text-transform:uppercase;color:var(--li)}
+.ue-slot b{font:600 9.5px Cinzel,serif;letter-spacing:.14em;text-transform:uppercase;color:var(--li)}
 .ue-slot.is-polr b{color:var(--rose)}
 .ue-slot span{font:400 12.5px/1.42 Inter,sans-serif;color:#d6cce4}
 
-/* ============ 4. OUTER (STEREOTYPE + ICONS) -> INNER (DARKER LAYER) ============ */
-.ue-dual{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.ue-card{padding:20px 22px;border:1px solid var(--ln);background:rgba(14,10,24,.66);display:grid;gap:8px;align-content:start}
-.ue-card.is-truth{border-color:rgba(226,207,161,.4);background:radial-gradient(90% 90% at 10% 0%,rgba(109,40,217,.26),transparent 65%),rgba(14,10,24,.82)}
-.ue-card b{font:600 10.5px Cinzel,serif;letter-spacing:.22em;text-transform:uppercase;color:var(--mu2)}
-.ue-card.is-truth b{color:var(--g)}
-.ue-card p{font:500 21px/1.34 'Cormorant Garamond',Georgia,serif;color:var(--iv)}
+/* ============ 6. BEYOND THE STEREOTYPE (Borderless Modern Toggle — ZERO 80s boxes!) ============ */
+.ue-myth-bar{display:inline-flex;gap:4px;padding:4px;border-radius:999px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.04);margin-bottom:20px}
+.ue-mtab{min-height:36px;padding:0 18px;border-radius:999px;border:0;background:transparent;color:var(--mu);font:600 11px Cinzel,serif;letter-spacing:.16em;text-transform:uppercase;cursor:pointer;transition:background .2s,color .2s}
+.ue-mtab[aria-pressed=true]{background:linear-gradient(180deg,#f5ead6,#dfca9f);color:#141018}
+.ue-myth-stage{padding:4px 0 8px 20px;border-left:2px solid var(--g);max-width:56ch}
+.ue-myth-stage p{font:500 clamp(22px,2.8vw,31px)/1.34 'Cormorant Garamond',Georgia,serif;color:var(--iv);text-wrap:pretty}
+.ue-myth-stage.is-myth{border-left-color:rgba(191,179,206,.35)}
+.ue-myth-stage.is-myth p{color:var(--mu);font-style:italic}
 
-.ue-icons{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
-.ue-icon-chip{padding:8px 14px;border-radius:999px;border:1px solid rgba(226,207,161,.26);background:rgba(16,11,28,.75);font:500 13px Inter,sans-serif;color:#e6ddf4}
-.ue-icon-chip small{color:var(--mu2);margin-left:6px;font-size:11.5px}
+/* ============ 7. NOTABLE FIGURES (HORIZONTAL SWIPE CAROUSEL!) ============ */
+.ue-rail-hd{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin:30px 0 14px}
+.ue-rail-hd span{font:500 11.5px Inter,sans-serif;color:var(--mu2)}
+.ue-hscroll{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 calc(-1 * clamp(18px,4vw,44px));padding:4px clamp(18px,4vw,44px) 10px;scrollbar-width:none}
+.ue-hscroll::-webkit-scrollbar{display:none}
+.ue-figcard{position:relative;flex:0 0 218px;scroll-snap-align:start;padding:20px 18px 22px;border-radius:18px;border:1px solid rgba(201,182,247,.26);background:radial-gradient(90% 90% at 85% 0%,rgba(124,58,237,.32),transparent 65%),linear-gradient(165deg,#18102d,#0b0815);display:grid;gap:10px;align-content:space-between;overflow:hidden}
+.ue-fig-bg{position:absolute;right:-6px;top:-10px;font:600 84px/.9 'Cormorant Garamond',Georgia,serif;color:rgba(226,207,161,.07);pointer-events:none}
+.ue-fig-role{font:600 9.5px/1 Cinzel,serif;letter-spacing:.2em;text-transform:uppercase;color:var(--li)}
+.ue-figcard b{font:italic 500 25px/1.1 'Cormorant Garamond',Georgia,serif;color:#faf3e4;position:relative}
+.ue-figcard p{font:400 13px/1.46 Inter,sans-serif;color:#cfc4de;position:relative}
 
-.ue-shhd{margin:32px 0 14px;display:flex;align-items:center;gap:12px}
-.ue-shhd b{font:600 11px Cinzel,serif;letter-spacing:.26em;text-transform:uppercase;color:var(--rose);white-space:nowrap}
-.ue-shhd i{flex:1;height:1px;background:linear-gradient(90deg,rgba(230,163,181,.4),transparent)}
-.ue-dark3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-.ue-dcard{padding:22px;border:1px solid rgba(230,163,181,.34);border-top:2px solid var(--rose);background:radial-gradient(90% 85% at 15% 0%,rgba(146,42,84,.28),transparent 65%),linear-gradient(165deg,#1d0d19,#09060d);box-shadow:inset 0 0 0 4px #09060d,inset 0 0 0 5px rgba(230,163,181,.1);display:grid;gap:9px;align-content:start}
-.ue-dcard b{font:600 10.5px Cinzel,serif;letter-spacing:.22em;text-transform:uppercase;color:var(--rose)}
-.ue-dcard h3{font:500 24px/1.14 'Cormorant Garamond',Georgia,serif;color:#faf3e4}
-.ue-dcard p{font:400 14.5px/1.64 Inter,sans-serif;color:#e4dbed;text-wrap:pretty}
+/* ============ 8. IEI SHADOW (CINEMATIC HORIZONTAL SWIPE DECK!) ============ */
+.ue-sh-hero{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:16px}
+.ue-sh-title{font:500 clamp(32px,4.5vw,50px)/1 'Cormorant Garamond',Georgia,serif;color:#faf3e4;letter-spacing:.01em}
+.ue-sh-title span{color:var(--rose);font-style:italic}
+.ue-shcard{position:relative;flex:0 0 min(315px,82vw);scroll-snap-align:start;padding:24px 22px 26px;border-radius:20px;border:1px solid rgba(230,163,181,.26);background:radial-gradient(95% 95% at 10% 0%,rgba(146,42,84,.34),transparent 65%),linear-gradient(165deg,#1a0c17,#09060d);display:grid;gap:10px;align-content:start}
+.ue-sh-num{font:600 10.5px/1 'JetBrains Mono',monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--rose)}
+.ue-shcard h3{font:500 28px/1.1 'Cormorant Garamond',Georgia,serif;color:#faf3e4}
+.ue-shcard p{font:400 14.5px/1.64 Inter,sans-serif;color:#e5dcef;text-wrap:pretty}
 
-/* ============ 5. LIFE GRID (POINT 6) + DIMENSIONAL SUMMARY ============ */
-.ue-life6{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-.ue-lcard{padding:20px 20px 22px;border:1px solid rgba(226,207,161,.26);border-top:2px solid rgba(226,207,161,.55);background:radial-gradient(88% 85% at 0% 0%,rgba(91,33,182,.2),transparent 62%),linear-gradient(160deg,#150f24,#09070e);box-shadow:inset 0 0 0 4px #09070e,inset 0 0 0 5px rgba(226,207,161,.08);display:grid;gap:9px;align-content:start}
-.ue-lcard-hd{display:flex;align-items:center;gap:8px}
-.ue-lcard-hd i{font-style:normal;font-size:13px;color:var(--li)}
-.ue-lcard-hd b{font:600 11px Cinzel,serif;letter-spacing:.22em;text-transform:uppercase;color:var(--g)}
-.ue-lcard p{font:400 14.5px/1.64 Inter,sans-serif;color:#e6def2;text-wrap:pretty}
+/* ============ 9. IN REAL LIFE (INTERACTIVE PILL-TAB SPOTLIGHT — ZERO 6-BOX WALL!) ============ */
+.ue-ltabs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 calc(-1 * clamp(18px,4vw,44px)) 18px;padding:2px clamp(18px,4vw,44px)}
+.ue-ltabs::-webkit-scrollbar{display:none}
+.ue-ltab{flex:none;display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:0 16px;border-radius:999px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.04);color:var(--mu);font:600 11px/1 Cinzel,serif;letter-spacing:.15em;text-transform:uppercase;cursor:pointer;transition:background .18s,color .18s,border-color .18s}
+.ue-ltab[aria-selected=true]{border-color:#ead9b8;background:linear-gradient(180deg,#f5ead6,#dfca9f);color:#141018}
+.ue-lspot{padding:clamp(24px,3.6vw,36px);border-radius:22px;border:1px solid rgba(255,255,255,.1);background:radial-gradient(90% 95% at 0% 0%,rgba(124,58,237,.22),transparent 64%),rgba(15,11,24,.78);display:grid;gap:10px}
+.ue-lspot-k{font:600 10.5px Cinzel,serif;letter-spacing:.22em;text-transform:uppercase;color:var(--g)}
+.ue-lspot h3{font:500 clamp(26px,3.2vw,36px)/1.12 'Cormorant Garamond',Georgia,serif;color:#faf3e4}
+.ue-lspot p{font:400 15.5px/1.7 Inter,sans-serif;color:#e6def3;max-width:58ch;text-wrap:pretty}
 
-/* Dimensional-style Typographic Trait Summary Sheet (zero fake percentages) */
-.ue-sumbox{margin-top:26px;border:1px solid rgba(226,207,161,.4);background:radial-gradient(90% 80% at 10% 0%,rgba(91,33,182,.22),transparent 60%),linear-gradient(165deg,#161026,#09070e);box-shadow:0 0 0 4px #06050a,0 0 0 5px rgba(226,207,161,.14)}
-.ue-sumhd{padding:15px 20px;border-bottom:1px solid rgba(226,207,161,.22);display:flex;justify-content:space-between;align-items:baseline}
-.ue-sumhd b{font:500 24px/1 'Cormorant Garamond',Georgia,serif;color:var(--iv)}
-.ue-sumhd span{font:600 10px Cinzel,serif;letter-spacing:.22em;text-transform:uppercase;color:var(--g)}
-.ue-sumlist{display:grid}
-.ue-sumrow{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:12px 20px;border-top:1px solid rgba(226,207,161,.1);font:400 13.5px/1.35 Inter,sans-serif}
-.ue-sumrow:first-child{border-top:0}
-.ue-sumrow>span{color:var(--mu);font-weight:500;flex:none}
-.ue-sumvals{text-align:right;color:rgba(191,179,206,.28);font-weight:500}
-.ue-sumvals b{color:var(--iv);font-weight:600}
-.ue-sumvals b.nat{color:var(--g)}
-.ue-sumvals b.nat::before{content:"✦ ";font-size:11px;color:var(--li)}
-.ue-sumvals i{font-style:normal;margin:0 4px;color:rgba(191,179,206,.22)}
+/* ============ 10. COLLECTOR CARD + LOOKALIKES + CLEAN MODEL A ARCHIVE ============ */
+.ue-studio{display:grid;grid-template-columns:minmax(0,280px) minmax(0,1fr);gap:28px;align-items:center}
+.ue-cprev img{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:16px;border:1px solid rgba(226,207,161,.38);box-shadow:0 30px 80px -22px rgba(124,58,237,.65);background:#0b0814}
+.ue-ctog{display:inline-flex;gap:4px;padding:4px;border-radius:999px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.04);width:fit-content;margin-bottom:16px}
+.ue-cmode{min-height:38px;padding:0 16px;border-radius:999px;border:0;background:transparent;color:var(--mu);font:600 10.5px Cinzel,serif;letter-spacing:.16em;text-transform:uppercase;cursor:pointer}
+.ue-cmode[aria-pressed=true]{background:linear-gradient(180deg,#f5ead6,#dfca9f);color:#141018}
+.ue-st-acts{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:380px}
 
-/* ============ 6. LOOKALIKES + COLLECTOR CARD + COLLAPSED VAULT ============ */
 .ue-alts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-.ue-alt{padding:14px;border:1px solid var(--ln);background:rgba(14,10,24,.62);display:grid;gap:8px;align-content:start}
+.ue-alt{padding:16px;border-radius:16px;border:1px solid var(--ln);background:rgba(255,255,255,.03);display:grid;gap:8px;align-content:start}
 .ue-alt-top{display:flex;align-items:center;gap:12px}
-.ue-alt-top img{width:46px;height:50px;object-fit:cover;object-position:56% 28%;border-radius:999px 999px 4px 4px;border:1px solid rgba(226,207,161,.45)}
+.ue-alt-top img{width:44px;height:48px;object-fit:cover;object-position:56% 28%;border-radius:12px;border:1px solid rgba(226,207,161,.4)}
 .ue-alt-top b{display:block;font:500 22px/1 'Cormorant Garamond',Georgia,serif;color:var(--iv)}
 .ue-alt-top span{display:block;font:italic 500 15px 'Cormorant Garamond',Georgia,serif;color:var(--li)}
 .ue-alt-top em{margin-left:auto;font:600 11.5px 'JetBrains Mono',monospace;font-style:normal;color:var(--g)}
-.ue-alt p{font:400 13px/1.48 Inter,sans-serif;color:var(--mu)}
+.ue-alt p{font:400 13px/1.46 Inter,sans-serif;color:var(--mu)}
 
-.ue-studio{display:grid;grid-template-columns:minmax(0,280px) minmax(0,1fr);gap:28px;align-items:center}
-.ue-cprev img{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:10px;border:1px solid rgba(226,207,161,.42);box-shadow:0 30px 80px -22px rgba(124,58,237,.65);background:#0b0814}
-.ue-ctog{display:inline-flex;gap:6px;padding:4px;border:1px solid rgba(226,207,161,.28);background:rgba(12,8,20,.82);width:fit-content;margin-bottom:16px}
-.ue-cmode{min-height:40px;padding:0 14px;border:0;background:transparent;color:var(--mu);font:600 10.5px Cinzel,serif;letter-spacing:.16em;text-transform:uppercase;cursor:pointer}
-.ue-cmode[aria-pressed=true]{background:linear-gradient(180deg,#f5ead6,#dfca9f);color:#141018}
-.ue-st-acts{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:400px}
-
-.ue-vault{margin-top:26px;border-top:1px solid var(--ln);border-bottom:1px solid var(--ln)}
-.ue-vault>summary,.ue-subdet>summary{display:flex;align-items:center;gap:12px;min-height:52px;padding:12px 0;cursor:pointer;list-style:none;font:600 11px/1.4 Cinzel,serif;letter-spacing:.18em;text-transform:uppercase;color:var(--g)}
-.ue-vault>summary::-webkit-details-marker,.ue-subdet>summary::-webkit-details-marker{display:none}
-.ue-vault>summary::before,.ue-subdet>summary::before{content:"+";flex:none;width:22px;height:22px;display:grid;place-items:center;border:1px solid rgba(226,207,161,.5);border-radius:50%;font:400 15px/1 Inter,sans-serif}
-.ue-vault[open]>summary::before,.ue-subdet[open]>summary::before{content:"−"}
+.ue-vault{margin-top:24px;border-top:1px solid rgba(255,255,255,.08);border-bottom:1px solid rgba(255,255,255,.08)}
+.ue-vault>summary{display:flex;align-items:center;gap:12px;min-height:52px;padding:12px 0;cursor:pointer;list-style:none;font:600 11px/1.4 Cinzel,serif;letter-spacing:.18em;text-transform:uppercase;color:var(--g)}
+.ue-vault>summary::-webkit-details-marker{display:none}
+.ue-vault>summary::before{content:"+";flex:none;width:22px;height:22px;display:grid;place-items:center;border:1px solid rgba(226,207,161,.5);border-radius:50%;font:400 15px/1 Inter,sans-serif}
+.ue-vault[open]>summary::before{content:"−"}
 .ue-vin{padding:6px 0 22px;color:#ddd4e8;font-size:14px}
 .ue-vin h4{margin:20px 0 6px;font:600 11px Cinzel,serif;letter-spacing:.18em;text-transform:uppercase;color:var(--mu)}
-.ue-vin .small{font-size:13px;line-height:1.58;color:var(--mu);margin-top:6px}
 .ue-tw{overflow-x:auto;margin-top:8px}
 .ue-vin table{width:100%;border-collapse:collapse;font-size:13px}
-.ue-vin th{text-align:start;font-weight:600;color:var(--mu);padding:6px 8px;border-bottom:1px solid var(--ln);white-space:nowrap}
-.ue-vin td{padding:7px 8px;border-bottom:1px solid rgba(226,207,161,.08);white-space:nowrap}
+.ue-vin th{text-align:start;font-weight:600;color:var(--mu);padding:6px 8px;border-bottom:1px solid rgba(255,255,255,.1);white-space:nowrap}
+.ue-vin td{padding:7px 8px;border-bottom:1px solid rgba(255,255,255,.05);white-space:nowrap}
 .ue-vin td .nb{display:inline-block;vertical-align:middle;width:64px;margin-right:6px}
 .ue-vin tr.off td{background:rgba(226,207,161,.08)}
-.ue-all span{display:inline-block;margin:6px 6px 0 0;padding:3px 9px;border:1px solid var(--ln);font:500 12.5px Inter,sans-serif;color:var(--mu)}
+.ue-all span{display:inline-block;margin:6px 6px 0 0;padding:3px 9px;border-radius:6px;border:1px solid rgba(255,255,255,.1);font:500 12.5px Inter,sans-serif;color:var(--mu)}
 .ue-all span.me{border-color:var(--g);color:var(--g)}
-.ue-subdet{border-top:1px solid var(--ln);margin-top:12px}
-.ue-ans{list-style:none;padding:0 0 12px;counter-reset:a}
-.ue-ans li{counter-increment:a;position:relative;padding:12px 0 12px 32px;border-top:1px solid rgba(226,207,161,.12)}
-.ue-ans li::before{content:counter(a);position:absolute;left:0;top:13px;font:500 12.5px Inter,sans-serif;color:var(--mu)}
-.ue-ans .aq{font:400 13px/1.45 Inter,sans-serif;color:var(--mu)}
-.ue-ans .aa{margin-top:3px;font:500 18px/1.3 'Cormorant Garamond',Georgia,serif;color:var(--iv)}
-.ue-chip{display:inline-block;margin:4px 5px 0 0;padding:2px 8px;border:1px solid rgba(242,232,213,.22);border-radius:999px;font:500 12px/1.5 Inter,sans-serif;color:var(--mu)}
-.ue-chip.fit{border-color:rgba(226,207,161,.62);color:var(--g)}
 .ue-foot{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:34px 0 80px}
 
 @media(max-width:860px){
- .ue-hero,.ue-mapgrid,.ue-blocks,.ue-dual,.ue-dark3,.ue-life6,.ue-alts,.ue-studio,.ue-foot{grid-template-columns:1fr}
- .ue-hero{padding:80px 0 34px;gap:22px}
+ .ue-hero,.ue-mapgrid,.ue-blocks,.ue-alts,.ue-studio,.ue-foot{grid-template-columns:1fr}
+ .ue-hero{padding:80px 0 30px;gap:22px}
  .ue-avcard{width:min(248px,72vw)}
  .ue-axes{grid-template-columns:1fr}
  .ue-hact .ue-btn-g{width:100%}
@@ -2060,7 +2045,7 @@ function loadPreview(code){
   settled=settleInfo(c,run,c,items,bans);
  }
  st={order:Q.map(q=>q.id),ans,i:Q.length-1,bonus:null,bonusDone:true,done:true,top:c,settled,fresh:false};
- V.isPreview=true;V.cardStyle='arcana';V.sigNode=null;return true}
+ V.isPreview=true;V.cardStyle='arcana';V.sigNode=null;V.lifeTab=0;V.mythMode='truth';return true}
 
 function route(){
  let raw=location.hash.slice(1)||'home';
@@ -2074,7 +2059,7 @@ function route(){
  if(h==='result'&&st.fresh){st.fresh=false;saveSt();setTimeout(confetti,500)}
  window.scrollTo(0,0)}
 
-/* ---------- v28: UnlockedEgo Visual Dossier (Cofounder's 6-Point Progressive Depth Blueprint) ---------- */
+/* ---------- v33: UnlockedEgo S-Tier Result (Modern Glass + Horizontal Swipe Decks + Interactive Tabs) ---------- */
 const UC={
   "ILE": {
     "full": "Intuitive-Logical Extravert",
@@ -2616,7 +2601,6 @@ const FX={
   }
 };
 const AV_DATA={};
-const clean=x=>String(x).replace(/\*/g,'').replace(/^\s*Final question:\s*/i,'');
 const PNAME=['','Leading','Creative','Role','Blind Spot (PoLR)','Suggestive','Mobilizing','Ignoring','Demonstrative'];
 const MBTI_MAP={ILE:'ENTP',SEI:'ISFJ',ESE:'ESFJ',LII:'INTP',EIE:'ENFJ',LSI:'ISTJ',SLE:'ESTP',IEI:'INFJ',SEE:'ESFP',ILI:'INTJ',LIE:'ENTJ',ESI:'ISFP',LSE:'ESTJ',EII:'INFP',IEE:'ENFP',SLI:'ISTP'};
 const FN_META={
@@ -2630,31 +2614,37 @@ const FN_META={
  Ne:{adj:'Potential',title:'Open Potential',line:'Spots alternate angles, novelty, and hidden paths.'}
 };
 
-/* Flagship IEI Visual Dossier Data (tight, zero-bloat, human, progressive light -> dark) */
 const fnJump=(e,lbl)=>'<button type="button" class="ue-fnjump" data-jump-fn="'+e+'">'+e+'</button>'+(lbl?' ('+lbl+')':'');
+
 const TYPE_PACK={
  IEI:{
-  tagline:'You read the turn in the room before anyone speaks, and shift outcomes through atmosphere rather than force.',
+  tagline:'Quiet on the surface. Already ten steps ahead.',
   who:[
    'IEI, The Lyricist, is a quiet observer who reads life through timing, mood, and hidden trajectories. Led by '+fnJump('Ni','inner vision')+' and '+fnJump('Fe','emotional atmosphere')+', you sense where people and situations are heading long before anyone puts it into words. You rarely force outcomes head-on; you shift the tone of a room until things move on their own.',
    'From the outside you can look calm, dreamy, or unhurried, while inside your mind is constantly tracking subtext and waiting for the right opening. Because your blind spot is '+fnJump('Te','dry efficiency')+', rigid checklists and clock-punching routines drain you fast. What keeps you alive is emotional depth, meaning, and work that truly resonates.'
   ],
-  stereotype:'People picture IEI as a fragile, passive romantic who floats through life lost in daydreams and poetry, waiting to be rescued.',
-  reality:'You are far sharper than you let on. You read unspoken tension before anyone else notices it, know the exact second to speak or hold back, and quietly steer the emotional tone of the room.',
+  stereotype:'A fragile, head-in-the-clouds romantic drifting through life waiting to be rescued.',
+  reality:'Far sharper than you let on. You catch unspoken tension before anyone else notices it, pick the exact second to speak, and quietly bend the tone of the room.',
   nature:'Meaning & Resonance',
-  figures:[['Sergei Yesenin','Poet · Namesake'],['Frédéric Chopin','Composer'],['Edgar Allan Poe','Writer'],['Vincent van Gogh','Painter']],
-  dark:[
-   ['The Dark Secret','Living in rehearsal','You can spend weeks playing out an entire future in your mind, waiting for the moment to feel right, until the real opening quietly slips away.'],
-   ['The Hidden Wound','Judged on routine','Being measured purely on speed, spreadsheets, or rigid output hits a raw nerve. Deep down, it feeds a quiet fear that the world only rewards people wired differently from you.'],
-   ['Under Pressure','The quiet disappearance','When life gets too heavy, you rarely lash out. You pull inward into thick moods and vivid daydreams, leaving messages, errands, and obligations untouched behind a locked door.']
+  figures:[
+   ['Sergei Yesenin','Poet · Namesake','Lyrical intensity and restless romantic vision.'],
+   ['Frédéric Chopin','Composer','Refined melancholy shaped into pure atmosphere.'],
+   ['Edgar Allan Poe','Writer','Obsessed with mood, omen, and hidden dread.'],
+   ['Vincent van Gogh','Painter','Felt the inner weather of every scene vividly.'],
+   ['Kaworu Nagisa','Evangelion','Quiet calm carrying an uncanny sense of fate.']
+  ],
+  shadow:[
+   ['01 · The Loop','Living in rehearsal','You can spend weeks playing out an entire future in your head, waiting for the moment to feel right, until the real opening quietly slips past.'],
+   ['02 · The Wound','Judged on routine','Being measured purely on speed, spreadsheets, or rigid output cuts deep. It feeds a quiet fear that the world only rewards people wired differently from you.'],
+   ['03 · Under Stress','The quiet disappearance','When life gets too heavy, you rarely lash out. You pull inward into thick moods and vivid daydreams while ordinary obligations pile up untouched behind a locked door.']
   ],
   life:[
-   ['♡','In Love','You crave an intense, unspoken bond where you feel deeply understood without performing. Shallow charm fades on you fast; you want loyalty, depth, and a connection that feels like its own private world.'],
-   ['◈','At Work','You come alive in work built around psychology, writing, art, or strategy, where timing and insight actually matter. Put you in a soulless, clock-watching routine and your energy drains within days.'],
-   ['✦','As a Friend','You are the confidant who notices someone is hurting long before they text. You keep your real circle small, remembering the quiet emotional details everyone else walks right past.'],
-   ['▲','Strengths','You read hidden motives effortlessly, sense when a situation is about to turn, and know how to soften a tense room with a single well-timed line.'],
-   ['▽','Struggles','Turning a vivid inner vision into step-by-step daily execution is your hardest climb. Dry admin work, strict schedules, and relentless deadlines drain you faster than real crises do.'],
-   ['◎','How You Learn','You absorb ideas through stories, atmosphere, and the big picture first. Once you feel what something means, the details click into place; dry memorization leaves you completely cold.']
+   ['♡','Love','An unspoken world of two','You crave an intense, private bond where you feel understood without performing. Shallow charm fades on you fast; you want loyalty, depth, and real emotional weight.'],
+   ['◈','Work','Meaning over busywork','You come alive in psychology, writing, art, or strategy, where timing and insight actually matter. Put you in a soulless, clock-watching routine and your battery dies within days.'],
+   ['✦','Friends','The quiet confidant','You are the friend who senses someone is hurting long before they text. You keep your true circle small, remembering the subtle emotional details everyone else walks right past.'],
+   ['▲','Strengths','Precision without force','You read hidden motives effortlessly, sense when a situation is about to turn, and know how to soften a tense room with a single well-timed line.'],
+   ['▽','Struggles','From vision to motion','Turning a vivid inner vision into step-by-step daily execution is your hardest climb. Dry admin work, strict schedules, and relentless deadlines drain you faster than real crises do.'],
+   ['◎','Learning','Atmosphere first, details second','You absorb ideas through stories, patterns, and the big picture first. Once you feel what something means, the details lock into place; dry memorization leaves you completely cold.']
   ],
   quote:'You watch life unfold like a film you have already seen the ending to.'
  }
@@ -2665,21 +2655,20 @@ const ix=v=>Math.max(5,Math.min(95,Math.round(50+50*v)));
 const rx=v=>Math.max(0,Math.min(100,Math.round(50+50*v)));
 const ucOf=c=>UC[c]||{};
 const plural=c=>c+'s';
-const fitOf=(ef,X)=>Object.keys(ef).reduce((a,e)=>a+(ef[e].value||0)*X.V[e]+.8*(ef[e].strength||0)*X.S[e],0);
 const tZone=(u,e)=>({1:'engine',2:'engine',3:'drain',4:'drain',5:'crave',6:'crave',7:'cando',8:'cando'})[u.m[e]];
 
 function topTwo(){const{r,P}=rank(st.ans);const t=T[st.top];const rest=r.filter(x=>x.c!==t.c);const run=st.settled?(st.settled.a===t.c?st.settled.b:st.settled.a):rest[0].c;const pOf=c=>(r.find(x=>x.c===c)||{p:0}).p;return{r,P,t,run:T[run],pct:Math.round(pOf(t.c)*100),rpct:Math.round(pOf(run)*100)}}
 function tieShort(t){const s=st.settled;if(!s)return '';if(s.n==null)return t.c+' won tiebreak';if(s.tie)return t.c+' held on tie';return t.c+' won '+s.w+' of '+s.n}
 
-const DEVL={
- Ne:{su:'You spot sharp alternate angles faster than most {t}.',sd:'You chase fewer scattered options than most {t}.',vu:'Novelty pulls harder on you than on most {t}.',vd:'Endless options move you less than most {t}.'},
- Ni:{su:'You read timing and trajectories sharper than most {t}.',sd:'You forecast less far ahead than most {t}.',vu:'Long-term direction weighs heavier on you than on most {t}.',vd:'Distant forecasts hold less pull on you than on most {t}.'},
- Se:{su:'Soft on the surface, immovable underneath. Where a textbook {t} yields to keep the peace, you hold your ground the second someone crosses a line.',sd:'You step clear of direct conflict faster than most {t}.',vu:'High stakes and direct impact pull harder on you than on most {t}.',vd:'Power games leave you colder than most {t}.'},
- Si:{su:'You stay more tuned in to physical comfort and pacing than most {t}.',sd:'You tune out bodily comfort longer than most {t}.',vu:'Grounded ease matters more to you than to most {t}.',vd:'Routine comfort sits lower on your radar than for most {t}.'},
- Te:{su:'You handle practical execution cleaner than the textbook {t}.',sd:'Dry external optimization drains you faster than most {t}.',vu:'Measurable results matter more to you than to most {t}.',vd:'Raw productivity metrics move you less than most {t}.'},
- Ti:{su:'Your intuition is never blind feeling. You quietly test people’s motives and claims for hidden contradictions until the whole picture locks together.',sd:'Formal systems interest you less than most {t}.',vu:'Clean internal logic weighs heavier on you than on most {t}.',vd:'Formal proofs matter less to you than resonance.'},
- Fe:{su:'You bend the emotional weather of a room harder than most {t}.',sd:'Broadcasting emotion comes less naturally than for most {t}.',vu:'Vivid shared emotion matters more to you than to most {t}.',vd:'Loud group sentiment moves you less than most {t}.'},
- Fi:{su:'You read private motives sharper than most {t}.',sd:'Unspoken relational politics sit further back for you than for most {t}.',vu:'Deep one-to-one loyalty weighs heavier on you than on most {t}.',vd:'You keep social distance lighter than most {t}.'}
+const SHORT_DEV={
+ Ne:{u:'Faster at spotting sharp alternate angles than a textbook {t}.',d:'More focused on one track than most {t}.'},
+ Ni:{u:'Even sharper long-range timing than a textbook {t}.',d:'More grounded in the present moment than most {t}.'},
+ Se:{u:'Far stronger backbone under pressure than a textbook {t}.',d:'Steps clear of direct conflict faster than most {t}.'},
+ Si:{u:'More attuned to physical pacing and comfort than most {t}.',d:'Tunes out bodily comfort longer than most {t}.'},
+ Te:{u:'Cleaner on practical logistics than a textbook {t}.',d:'Drained even faster by dry optimization than most {t}.'},
+ Ti:{u:'Quietly cross-checks logic and motives tighter than a textbook {t}.',d:'Less drawn to formal rule-building than most {t}.'},
+ Fe:{u:'Bends the emotional tone of a room harder than a textbook {t}.',d:'More guarded with outward emotion than most {t}.'},
+ Fi:{u:'Reads private loyalty lines sharper than a textbook {t}.',d:'Keeps relational politics lighter than most {t}.'}
 };
 
 function breaks(t,P){
@@ -2687,10 +2676,9 @@ function breaks(t,P){
  D.sort((a,b)=>Math.abs(b.d)-Math.abs(a.d));const used=new Set(),out=[];
  for(const x of D){if(out.length>=2||Math.abs(x.d)<.55)break;if(used.has(x.e))continue;const dir=x.d>0?'u':'d';
   if(dir==='u'?x.me<.1:x.me>-.1)continue;
-  let best=null,bv=0;for(const q of Q){const i=st.ans[q.id];if(i==null)continue;const o=q.options[i],ef=o.effect[x.e];if(!ef)continue;const w=(x.k==='s'?ef.strength:ef.value)||0;const sv=dir==='u'?w:-w;if(sv<1)continue;
-   const other=Math.max(0,...Object.keys(o.effect).filter(k=>k!==x.e).map(k=>Math.max(Math.abs(o.effect[k].strength||0),Math.abs(o.effect[k].value||0))));if(other>sv&&sv<2)continue;
-   const sc=sv*2-other*.5;if(sc>bv){bv=sc;best={q:clean(q.text),a:clean(o.text)}}}
-  if(!best)continue;used.add(x.e);out.push({e:x.e,k:x.k,dir,tm:ix(x.tm),me:ix(x.me),delta:ix(x.me)-ix(x.tm),line:DEVL[x.e][x.k+dir].split('{t}').join(plural(t.c)).replace('a textbook '+plural(t.c),'a textbook '+t.c),ev:best})}
+  used.add(x.e);
+  const raw=SHORT_DEV[x.e][dir].split('{t}').join(plural(t.c)).replace('a textbook '+plural(t.c),'a textbook '+t.c);
+  out.push({e:x.e,dir,tm:ix(x.tm),me:ix(x.me),delta:ix(x.me)-ix(x.tm),line:raw})}
  return out}
 
 function variantInfo(t,B){
@@ -2743,23 +2731,29 @@ function keyDiff(t,u,P,used){
  const res=pick(true,true)||pick(false,true)||pick(true,false)||pick(false,false);
  if(res&&used)used.add(res.e);return res}
 
-function answersHTML(t){
- const rows=Q.filter(q=>st.ans[q.id]!=null).slice().sort((a,b)=>a.id-b.id);let fit=0;
- const list=rows.map(q=>{const o=q.options[st.ans[q.id]],f=fitOf(o.effect,t);if(f>0)fit++;
-  const chips=Object.keys(o.effect).map(e=>{const s=o.effect[e].strength||0,v=o.effect[e].value||0;if(!s&&!v)return '';const al=v*t.V[e]+.8*s*t.S[e]>0;return '<span class="ue-chip'+(al?' fit':'')+'">'+e+(s?' S'+(s>0?'↑':'↓'):'')+(v?' V'+(v>0?'↑':'↓'):'')+'</span>'}).join('');
-  return '<li><p class="aq">'+esc(clean(q.text))+'</p><p class="aa">'+esc(clean(o.text))+'</p><p>'+chips+'</p></li>'}).join('');
- return '<p class="small"><b>'+fit+' of '+rows.length+' scenes</b> aligned with '+t.c+'.</p>'
-  +'<details class="ue-subdet"><summary>See all '+rows.length+' answers</summary><ol class="ue-ans">'+list+'</ol></details>'}
+function lifeListOf(t,U,pk){
+ return pk?pk.life:[
+  ['▲','Strengths','Core engine',U.lead||FN_META[t.b].line],
+  ['▽','Struggles','Blind spot',U.blind||FN_META[t.polr].line],
+  ['◈','Work','Creative instrument',U.creative||FN_META[t.cr].line],
+  ['◎','Reset','Back to center',U.reset||''],
+  ['✦','Lens','How you see',U.portrait||t.sum],
+  ['♡','Tension','Inner pull',U.tension||'']
+ ];
+}
 
 V.result=()=>{if(!(st.done&&st.top))return V.home();
- const{r,P,t,run,pct,rpct}=topTwo();
+ const{r,P,t,run,pct}=topTwo();
  const U=ucOf(t.c),B=breaks(t,P),vr=variantInfo(t,B),s=st.settled;
  const pk=TYPE_PACK[t.c];
  const sigSel=V.sigNode&&ELS.includes(V.sigNode)?V.sigNode:t.b;V.sigNode=sigSel;
  const cStyle=V.cardStyle||'arcana';
+ const lifeList=lifeListOf(t,U,pk);
+ const lTab=Math.max(0,Math.min(lifeList.length-1,V.lifeTab||0));V.lifeTab=lTab;
+ const mythM=V.mythMode||'truth';
  const prevBar=V.isPreview?'<div class="ue-prev"><select class="ue-prevsel" aria-label="Preview type">'+TYPES.map(u=>'<option value="'+u.c+'"'+(u.c===t.c?' selected':'')+'>'+u.c+'</option>').join('')+'</select><a href="#home">Exit</a></div>':'';
 
- /* 4 Letter Spectrum Sliders (from her sketch!) */
+ /* 4 Letter Spectrum Sliders */
  const pRaw=c=>(r.find(x=>x.c===c)||{p:0}).p;
  const sum=fn=>Math.round(TYPES.filter(fn).reduce((a,u)=>a+pRaw(u.c),0)*100);
  const N=x=>['Ne','Ni'].includes(x),Ex=x=>x[1]==='e',Lg=x=>['Te','Ti'].includes(x);
@@ -2776,52 +2770,7 @@ V.result=()=>{if(!(st.done&&st.top))return V.home();
    +'<div class="ue-ax-bar"><i style="left:'+fL+'%;width:'+fW+'%"></i><u style="left:'+pos+'%"></u></div></div>';
  }).join('');
 
- /* Ranked Stack Chain + 8-function clean bars */
- const ranked=ELS.slice().sort((a,b)=>(P.S[b]+.5*P.V[b])-(P.S[a]+.5*P.V[a]));
- const chainHTML=ranked.map((e,i)=>'<b class="'+(i<2?'top':i===7?'low':'')+'">'+e+'</b>'+(i<7?'<span>›</span>':'')).join('');
- const fn8HTML=ranked.map(e=>'<button type="button" class="ue-fnb" data-sig="'+e+'" aria-selected="'+(e===sigSel)+'"><div class="ue-fnb-t"><span>'+e+'<small>'+FN_META[e].adj+'</small></span><em>'+ix(P.S[e])+'%</em></div><div class="ue-fnb-bar"><i style="width:'+ix(P.S[e])+'%"></i></div></button>').join('');
-
- /* Anomaly Cards (she specifically loved this card!) */
- const anomHTML=B.length?'<div style="margin-top:26px"><p class="ue-k" style="margin-bottom:12px">What makes your '+t.c+' unique</p><div class="ue-anoms">'+B.map(b=>{
-  const lo=Math.min(b.tm,b.me),hi=Math.max(b.tm,b.me),sg=b.delta>0?'+'+b.delta:String(b.delta);
-  return '<article class="ue-anom"><div class="ue-anom-chip"><em>'+b.e+' '+sg+'</em><span>'+esc(FN_META[b.e].title)+' · Typical '+b.tm+' vs You '+b.me+'</span></div>'
-   +'<p class="ue-anom-l">'+esc(b.line)+'</p>'
-   +'<div class="ue-gbar" aria-hidden="true"><span class="ue-gbar-f" style="left:'+lo+'%;width:'+(hi-lo)+'%"></span><span class="ue-gbar-t" style="left:'+b.tm+'%"></span><span class="ue-gbar-m" style="left:'+b.me+'%"></span></div>'
-   +'</article>';
- }).join('')+'</div></div>':'';
-
- /* 4-Block Freud/Jung Model A Diagram (Ego / Super-Ego / Super-Id / Id) */
- const byP=p=>ELS.find(e=>t.m[e]===p);
- const slot=(p)=>{const e=byP(p),m=FN_META[e];return '<div class="ue-slot'+(p===4?' is-polr':'')+'"><div class="ue-slot-t"><code>'+e+'</code><em>'+ix(P.S[e])+'%</em></div><b>'+PNAME[p]+' · '+m.adj+'</b><span>'+esc(m.line)+'</span></div>'};
- const blocksHTML='<div class="ue-blocks">'
-  +'<div class="ue-blk is-ego"><div class="ue-blk-hd"><b>Ego</b><span>Who you are</span></div><div class="ue-blk-pair">'+slot(1)+slot(2)+'</div></div>'
-  +'<div class="ue-blk is-sego"><div class="ue-blk-hd"><b>Super-Ego</b><span>Mask &amp; wound</span></div><div class="ue-blk-pair">'+slot(3)+slot(4)+'</div></div>'
-  +'<div class="ue-blk is-sid"><div class="ue-blk-hd"><b>Super-Id</b><span>What you crave</span></div><div class="ue-blk-pair">'+slot(5)+slot(6)+'</div></div>'
-  +'<div class="ue-blk is-id"><div class="ue-blk-hd"><b>Id</b><span>Unconscious power</span></div><div class="ue-blk-pair">'+slot(7)+slot(8)+'</div></div>'
-  +'</div>';
-
- /* Outer (Stereotype + Icons) -> Inner (Darker Layer) */
- const stereo=pk?pk.stereotype:'Often reduced to a surface caricature of '+t.name+'.';
- const reality=pk?pk.reality:(U.thesis||t.sum);
- const iconsHTML=pk&&pk.figures?'<div class="ue-echo"><div class="ue-echo-hd"><span class="ue-echo-k">Shared Archetype</span><em>Notable '+t.c+' minds</em></div><div class="ue-echo-grid">'+pk.figures.map(([n,r])=>'<div class="ue-echo-item"><b>'+esc(n)+'</b><span>'+esc(r)+'</span></div>').join('')+'</div></div>':'';
- const whoBody=pk?pk.who.map(p=>'<p>'+p+'</p>').join(''):('<p>'+esc(U.portrait||t.sum)+'</p>'+(U.inner?'<p>'+esc(U.inner)+'</p>':''));
- const whoHTML='<section class="ue-sec" id="s-who"><div class="ue-who">'+orn()+'<div class="ue-archv"><img src="img/g_neutral.jpg" alt="The Archivist"><div><b>The Archivist’s Reading</b><span>'+t.name+', unmasked</span></div></div>'+whoBody+'</div></section>';
- const darkCards=(pk?pk.dark:[
-  ['The Core Tension','Inner split',U.tension||''],
-  ['The Hidden Wound',t.polr+' PoLR',U.blind||''],
-  ['Under Pressure','Stress response',U.stress||'']
- ]).map(([k,h,p])=>'<article class="ue-dcard"><b>'+esc(k)+'</b><h3>'+esc(h)+'</h3><p>'+esc(p)+'</p></article>').join('');
-
- /* Point 6: 6 Crisp Life Cards + Dimensional Trait Bars */
- const lifeCards=(pk?pk.life:[
-  ['▲','Strengths',U.lead||FN_META[t.b].line],
-  ['▽','Struggles',U.blind||FN_META[t.polr].line],
-  ['◈','In Action',U.creative||FN_META[t.cr].line],
-  ['◎','Reset',U.reset||''],
-  ['✦','Core Lens',U.portrait||t.sum],
-  ['♡','Underneath',U.tension||'']
- ]).map(([ic,k,p])=>'<article class="ue-lcard"><div class="ue-lcard-hd"><i aria-hidden="true">'+ic+'</i><b>'+esc(k)+'</b></div><p>'+esc(p)+'</p></article>').join('');
-
+ /* Dimensional Summary Sheet (UP FRONT right after Hero!) */
  const pickOpt=(opts,idx)=>opts.map((w,i)=>(i===idx?'<b>'+w+'</b>':w)).join('<i>/</i>');
  const natureMap={Alpha:'Curiosity & Ease',Beta:'Intensity & Meaning',Gamma:'Drive & Foresight',Delta:'Craft & Sincerity'};
  const natTxt=pk?pk.nature:(natureMap[t.q]||'Insight & Depth');
@@ -2834,7 +2783,7 @@ V.result=()=>{if(!(st.done&&st.top))return V.home();
  const comIdx=P.S.Fe>=.3?2:P.S.Fe<=-.25?0:1;
  const motIdx=t.q==='Beta'?1:t.q==='Gamma'?0:t.q==='Delta'?2:3;
  const impIdx=t.rational?0:(P.S.Se>=.3?1:2);
- const sekIdx=N(t.b)||N(t.cr)?2:0;
+ const sekIdx=isInt?2:0;
  const sumRows=[
   ['Primary Nature','<b class="nat">'+esc(natTxt)+'</b>'],
   ['Social Type',pickOpt(['Introvert','Ambivert','Extrovert'],socIdx)],
@@ -2846,7 +2795,49 @@ V.result=()=>{if(!(st.done&&st.top))return V.home();
   ['Impulse',pickOpt(['Controlled','Adaptive','Spontaneous'],impIdx)],
   ['Seeks',pickOpt(['Familiar','Mix','Depth'],sekIdx)]
  ].map(([k,v])=>'<div class="ue-sumrow"><span>'+k+'</span><div class="ue-sumvals">'+v+'</div></div>').join('');
- const summaryHTML='<div class="ue-sumbox"><div class="ue-sumhd"><b>Summary</b><span>'+t.c+' Profile</span></div><div class="ue-sumlist">'+sumRows+'</div></div>';
+ const summaryHTML='<section class="ue-sec"><div class="ue-sumbox"><div class="ue-sumhd"><b>Summary</b><span>'+t.c+' Profile</span></div><div class="ue-sumlist">'+sumRows+'</div></div></section>';
+
+ /* Archivist's Reading */
+ const whoBody=pk?pk.who.map(p=>'<p>'+p+'</p>').join(''):('<p>'+esc(U.portrait||t.sum)+'</p>'+(U.inner?'<p>'+esc(U.inner)+'</p>':''));
+ const whoHTML='<section class="ue-sec" id="s-who"><div class="ue-who">'+orn()+'<div class="ue-archv"><img src="img/g_neutral.jpg" alt="The Archivist"><div><b>The Archivist’s Reading</b><span>'+t.name+', unmasked</span></div></div>'+whoBody+'</div></section>';
+
+ /* Cognitive Map + Compact Standout Strip */
+ const ranked=ELS.slice().sort((a,b)=>(P.S[b]+.5*P.V[b])-(P.S[a]+.5*P.V[a]));
+ const chainHTML=ranked.map((e,i)=>'<b class="'+(i<2?'top':i===7?'low':'')+'">'+e+'</b>'+(i<7?'<span>›</span>':'')).join('');
+ const fn8HTML=ranked.map(e=>'<button type="button" class="ue-fnb" data-sig="'+e+'" aria-selected="'+(e===sigSel)+'"><div class="ue-fnb-t"><span>'+e+'<small>'+FN_META[e].adj+'</small></span><em>'+ix(P.S[e])+'%</em></div><div class="ue-fnb-bar"><i style="width:'+ix(P.S[e])+'%"></i></div></button>').join('');
+
+ const standoutHTML=B.length?'<div class="ue-standout"><div class="ue-so-hd">Where you stand out from textbook '+t.c+'</div>'+B.map(b=>{
+  const lo=Math.min(b.tm,b.me),hi=Math.max(b.tm,b.me),sg=b.delta>0?'+'+b.delta:String(b.delta);
+  return '<div class="ue-so-row"><span class="ue-so-badge">'+b.e+' '+sg+'</span><div class="ue-so-txt"><b>'+esc(b.line)+'</b><span>'+esc(FN_META[b.e].title)+' · Typical '+b.tm+' vs You '+b.me+'</span>'
+   +'<div class="ue-gbar" aria-hidden="true"><span class="ue-gbar-f" style="left:'+lo+'%;width:'+(hi-lo)+'%"></span><span class="ue-gbar-t" style="left:'+b.tm+'%"></span><span class="ue-gbar-m" style="left:'+b.me+'%"></span></div></div></div>';
+ }).join('')+'</div>':'';
+
+ /* Model A 4 Blocks */
+ const byP=p=>ELS.find(e=>t.m[e]===p);
+ const slot=p=>{const e=byP(p),m=FN_META[e];return '<div class="ue-slot'+(p===4?' is-polr':'')+'"><div class="ue-slot-t"><code>'+e+'</code><em>'+ix(P.S[e])+'%</em></div><b>'+PNAME[p]+' · '+m.adj+'</b><span>'+esc(m.line)+'</span></div>'};
+ const blocksHTML='<div class="ue-blocks">'
+  +'<div class="ue-blk is-ego"><div class="ue-blk-hd"><b>Ego</b><span>Who you are</span></div><div class="ue-blk-pair">'+slot(1)+slot(2)+'</div></div>'
+  +'<div class="ue-blk is-sego"><div class="ue-blk-hd"><b>Super-Ego</b><span>Mask &amp; wound</span></div><div class="ue-blk-pair">'+slot(3)+slot(4)+'</div></div>'
+  +'<div class="ue-blk is-sid"><div class="ue-blk-hd"><b>Super-Id</b><span>What you crave</span></div><div class="ue-blk-pair">'+slot(5)+slot(6)+'</div></div>'
+  +'<div class="ue-blk is-id"><div class="ue-blk-hd"><b>Id</b><span>Unconscious power</span></div><div class="ue-blk-pair">'+slot(7)+slot(8)+'</div></div>'
+  +'</div>';
+
+ /* Beyond the Stereotype (Borderless Toggle) + Horizontal Swipe Figures */
+ const stereo=pk?pk.stereotype:'Often reduced to a surface caricature of '+t.name+'.';
+ const reality=pk?pk.reality:(U.thesis||t.sum);
+ const figRail=pk&&pk.figures?'<div class="ue-rail-hd"><p class="ue-k">Notable '+t.c+' Minds</p><span>Swipe →</span></div><div class="ue-hscroll">'+pk.figures.map(([n,rl,ds])=>'<article class="ue-figcard"><span class="ue-fig-bg" aria-hidden="true">'+esc(n[0])+'</span><span class="ue-fig-role">'+esc(rl)+'</span><b>'+esc(n)+'</b><p>'+esc(ds)+'</p></article>').join('')+'</div>':'';
+
+ /* IEI SHADOW Horizontal Swipe Deck */
+ const shCards=(pk?pk.shadow:[
+  ['01 · Tension','Core split',U.tension||''],
+  ['02 · Wound',t.polr+' PoLR',U.blind||''],
+  ['03 · Stress','Under pressure',U.stress||'']
+ ]).map(([n,h,p])=>'<article class="ue-shcard"><span class="ue-sh-num">'+esc(n)+'</span><h3>'+esc(h)+'</h3><p>'+esc(p)+'</p></article>').join('');
+
+ /* In Real Life: Interactive Pill-Tab Spotlight */
+ const curLife=lifeList[lTab];
+ const lifeTabs=lifeList.map(([ic,lb],i)=>'<button type="button" class="ue-ltab" data-ltab="'+i+'" aria-selected="'+(i===lTab)+'"><span aria-hidden="true">'+ic+'</span>'+esc(lb)+'</button>').join('');
+ const lifeSpot='<div class="ue-lspot" id="ueLifeSpot"><span class="ue-lspot-k">'+esc(curLife[1])+'</span><h3>'+esc(curLife[2])+'</h3><p>'+esc(curLife[3])+'</p></div>';
 
  /* Closest Lookalikes */
  const usedK=new Set();
@@ -2856,13 +2847,13 @@ V.result=()=>{if(!(st.done&&st.top))return V.home();
   return '<article class="ue-alt"><div class="ue-alt-top"><img src="img/av_'+u.c+'.jpg" alt="'+u.c+'"><div><b>'+u.c+'</b><span>'+u.name+'</span></div><em>'+(s&&c===run.c?'Tiebreak':pOf(c)+'%')+'</em></div>'
    +(k?'<p>Split by <b>'+esc(FN_META[k.e].title)+' ('+k.e+')</b></p>':'')+'</article>'}).join('');
 
- /* Model A Technical Archive (collapsed) */
+ /* Model A Technical Drawer (Clean: NO 50-answers log!) */
  const mrows=[1,2,3,4,5,6,7,8].map(k=>{const e=ELS.find(x=>t.m[x]===k),ev=t.V[e]>0?'valued':'unvalued',ms=rx(P.S[e]),mv=rx(P.V[e]);
   const off=Math.abs(P.S[e]-t.S[e])>.55||Math.abs(P.V[e]-t.V[e]*.6)>.55;
   return '<tr'+(off?' class="off"':'')+'><td>'+k+'</td><td>'+PNAME[k]+'</td><td class="mono">'+e+'</td><td class="tp">'+DIM[k]+'D · '+ev+'</td><td><i class="nb"><b style="width:'+ms+'%"></b></i><span class="mono">'+ms+'</span></td><td><i class="nb v"><b style="width:'+mv+'%"></b></i><span class="mono">'+mv+'</span></td></tr>'}).join('');
 
  return '<section class="vn ue">'+VNBG+prevBar+'<div class="ue-in">'
-  /* 1. HERO: AVATAR + IDENTITY + MBTI COUSIN + 4 LETTER SLIDERS */
+  /* 1. HERO */
   +'<header class="ue-hero">'
   +'<div class="ue-avwrap"><div class="ue-avcard tilt"><img src="img/av_'+t.c+'.jpg" alt="'+t.c+', '+t.name+'"><div class="ue-avtag"><span>Arcana '+t.num+' · '+t.q+'</span><b>'+esc(vr.stat)+'</b></div></div></div>'
   +'<div class="ue-id">'
@@ -2873,8 +2864,13 @@ V.result=()=>{if(!(st.done&&st.top))return V.home();
   +'<div class="ue-hact"><button class="ue-btn-g" id="goCard" type="button">Get your card</button><button class="ue-link" id="replay" type="button">Replay reveal</button></div>'
   +'</div></header>'
 
+  /* 2. SUMMARY UP FRONT (General idea -> then deeper!) */
+  +summaryHTML
+
+  /* 3. THE ARCHIVIST'S READING */
   +whoHTML
-  /* 2. PERSONAL MIND MAP: DUAL OCTAGRAM + RANKED STACK + ANOMALY CARDS */
+
+  /* 4. COGNITIVE MAP + COMPACT STANDOUT STRIP */
   +'<section class="ue-sec" id="s-map">'
   +'<p class="ue-k">Your Cognitive Map</p><h2 class="ue-h2">Your mind vs. textbook '+t.c+'</h2>'
   +'<div class="ue-mapgrid">'
@@ -2883,30 +2879,33 @@ V.result=()=>{if(!(st.done&&st.top))return V.home();
   +'<div class="ue-chain"><span class="ue-chain-k">Your personal order</span><div class="ue-chain-seq">'+chainHTML+'</div></div>'
   +'<div class="ue-fn8">'+fn8HTML+'</div>'
   +'<div class="ue-nread" id="ueNread">'+nodeReadHTML(t,P,sigSel)+'</div>'
-  +'</div></div>'+anomHTML+'</section>'
+  +'</div></div>'+standoutHTML+'</section>'
 
-  /* 3. MODEL A 4-BLOCK DIAGRAM (EGO / SUPER-EGO / SUPER-ID / ID) */
+  /* 5. MODEL A 4 BLOCKS */
   +'<section class="ue-sec">'
   +'<p class="ue-k">Socionics Model A</p><h2 class="ue-h2">The 4 blocks of your mind</h2>'
   +blocksHTML+'</section>'
 
-  /* 4. OUTER (STEREOTYPE + ICONS) -> INNER (DARKER UNFILTERED LAYER) */
+  /* 6. BEYOND THE STEREOTYPE (Borderless Toggle) + HORIZONTAL SWIPE FIGURES */
   +'<section class="ue-sec">'
-  +'<p class="ue-k">Surface &amp; Shadow</p><h2 class="ue-h2">Beyond the stereotype</h2>'
-  +'<div class="ue-dual"><article class="ue-card"><b>The Stereotype</b><p>'+esc(stereo)+'</p></article><article class="ue-card is-truth"><b>The Reality</b><p>'+esc(reality)+'</p></article></div>'
-  +iconsHTML
-  +'<div class="ue-shhd"><b>The Shadow Side</b><i></i></div>'
-  +'<div class="ue-dark3">'+darkCards+'</div>'
+  +'<p class="ue-k">Myth &amp; Reality</p><h2 class="ue-h2">Beyond the stereotype</h2>'
+  +'<div class="ue-myth-bar" role="group"><button type="button" class="ue-mtab" data-myth="truth" aria-pressed="'+(mythM==='truth')+'">The Truth</button><button type="button" class="ue-mtab" data-myth="myth" aria-pressed="'+(mythM==='myth')+'">The Stereotype</button></div>'
+  +'<div class="ue-myth-stage'+(mythM==='myth'?' is-myth':'')+'" id="ueMythStage"><p>'+esc(mythM==='myth'?stereo:reality)+'</p></div>'
+  +figRail+'</section>'
+
+  /* 7. IEI SHADOW (Cinematic Horizontal Swipe Deck) */
+  +'<section class="ue-sec">'
+  +'<div class="ue-sh-hero"><h2 class="ue-sh-title">'+t.c+' <span>Shadow</span></h2><span style="font:500 11.5px Inter,sans-serif;color:var(--mu2)">Swipe →</span></div>'
+  +'<div class="ue-hscroll">'+shCards+'</div>'
   +'</section>'
 
-  /* 5. LIFE SNAPSHOT (POINT 6) + DIMENSIONAL TRAIT BARS */
+  /* 8. IN REAL LIFE (Interactive Pill-Tab Spotlight) */
   +'<section class="ue-sec">'
-  +'<p class="ue-k">How You Move Through Life</p><h2 class="ue-h2">The '+t.c+' portrait</h2>'
-  +'<div class="ue-life6">'+lifeCards+'</div>'
-  +summaryHTML
-  +'</section>'
+  +'<p class="ue-k">In Real Life</p><h2 class="ue-h2">How '+t.c+' moves through the world</h2>'
+  +'<div class="ue-ltabs" role="tablist">'+lifeTabs+'</div>'
+  +lifeSpot+'</section>'
 
-  /* 6. LOOKALIKES + COLLECTOR CARD + COLLAPSED VAULT */
+  /* 9. COLLECTOR CARD STUDIO */
   +'<section class="ue-sec" id="mycard">'
   +'<p class="ue-k">Collector Card · 9:16 PNG</p><h2 class="ue-h2">Your Arcana Artifact</h2>'
   +'<div class="ue-studio"><div class="ue-cprev"><img id="cardImg" alt="Your UnlockedEgo Collector Card"></div>'
@@ -2914,15 +2913,14 @@ V.result=()=>{if(!(st.done&&st.top))return V.home();
   +'<div class="ue-st-acts"><button class="ue-btn-g" id="saveCard2" type="button">Save 9:16 PNG</button><button class="ue-btn-o" id="shareCard2" type="button">Share</button></div>'
   +'</div></div></section>'
 
+  /* 10. CLOSEST LOOKALIKES + CLEAN MODEL A TABLE (NO 50-ANSWER LOG!) */
   +'<section class="ue-sec">'
   +'<p class="ue-k">Other Types You Resemble</p><h2 class="ue-h2">Closest lookalikes</h2>'
   +'<div class="ue-alts">'+altRows+'</div>'
-  +'<details class="ue-vault"><summary>Full Model A Table &amp; All 50 Answers</summary><div class="ue-vin">'
+  +'<details class="ue-vault"><summary>Full Model A Table &amp; All 16 Fits</summary><div class="ue-vin">'
   +'<p>'+t.c+' · '+esc(U.full||'')+' · '+t.b+'-'+t.cr+' · '+t.q+' · aka '+AKA[t.c]+'</p>'
   +'<h4>Model A: expected vs measured</h4><div class="ue-tw"><table><thead><tr><th>#</th><th>Position</th><th>Fn</th><th class="tp">Template</th><th>Strength</th><th>Value</th></tr></thead><tbody>'+mrows+'</tbody></table></div>'
   +'<h4>All 16 types'+(s?' (pre-tiebreak)':'')+'</h4><p class="ue-all">'+r.map(x=>'<span'+(x.c===t.c?' class="me"':'')+'>'+x.c+' '+Math.round(x.p*100)+'</span>').join('')+'</p>'
-  +'<h4>Your 50 answers</h4>'+answersHTML(t)
-  +'<div style="margin-top:16px"><button class="ue-btn-o" id="copyAns" type="button">Copy JSON</button></div>'
   +'</div></details>'
   +'<nav class="ue-foot"><a class="tdoor soon" href="#enneagram"><span class="vnum">II</span><span class="tdt"><b>Enneagram test</b><small>Naranjo’s 27 subtypes · coming soon</small></span><span class="tgo">Soon</span></a><button class="tdoor" id="retake" type="button"><span class="vnum">↺</span><span class="tdt"><b>Retake Socionics</b><small>Start fresh from scene 1</small></span><span class="tgo">Go</span></button></nav>'
   +'</section></div></section>';
@@ -3017,13 +3015,11 @@ function saveCard2(){if(!st.top)return;const t=T[st.top],s=V.cardStyle||'arcana'
 function shareCard(){if(!st.top)return;const t=T[st.top],s=V.cardStyle||'arcana',txt='My UnlockedEgo reading: '+t.c+', '+t.name+'. What is your type?';
  cardCanvas(cv=>cv.toBlob(b=>{const f=new File([b],'unlockedego-'+t.c+'-'+s+'.png',{type:'image/png'});
   if(navigator.canShare&&navigator.canShare({files:[f]})){navigator.share({files:[f],text:txt}).catch(()=>{})}else shareRes()},'image/png'),s)}
-function copyTxt(txt,msg){const ok=()=>toast(msg||'Copied');if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(txt).then(ok).catch(()=>fallbackCopy(txt,msg));else fallbackCopy(txt,msg)}
-function fallbackCopy(txt,msg){const ta=document.createElement('textarea');ta.value=txt;ta.style.cssText='position:fixed;opacity:0';document.body.append(ta);ta.select();let ok=false;try{ok=document.execCommand('copy')}catch(e){}ta.remove();toast(ok?(msg||'Copied'):'Select and copy it by hand')}
 
 document.addEventListener('change',e=>{if(e.target.classList&&e.target.classList.contains('ue-prevsel')){location.hash='preview-'+e.target.value.toLowerCase()}});
 document.addEventListener('click',e=>{
  if(!st.top)return;
- const t=T[st.top];
+ const t=T[st.top],U=ucOf(t.c),pk=TYPE_PACK[t.c];
  const jumpFn=e.target.closest('[data-jump-fn]');
  if(jumpFn){
   const code=jumpFn.dataset.jumpFn,P=rank(st.ans).P;V.sigNode=code;
@@ -3044,8 +3040,25 @@ document.addEventListener('click',e=>{
   return;
  }
  const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.myth){
+  V.mythMode=b.dataset.myth;
+  document.querySelectorAll('.ue-mtab').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+  const stg=$('#ueMythStage');
+  if(stg){
+   const isM=V.mythMode==='myth';
+   stg.classList.toggle('is-myth',isM);
+   const txt=isM?(pk?pk.stereotype:'Often reduced to a surface caricature of '+t.name+'.'):(pk?pk.reality:(U.thesis||t.sum));
+   stg.innerHTML='<p>'+esc(txt)+'</p>';
+  }return;
+ }
+ if(b.dataset.ltab!=null){
+  const idx=+b.dataset.ltab;V.lifeTab=idx;
+  document.querySelectorAll('.ue-ltab').forEach(x=>x.setAttribute('aria-selected',String(x===b)));
+  const cur=lifeListOf(t,U,pk)[idx],sp=$('#ueLifeSpot');
+  if(cur&&sp)sp.innerHTML='<span class="ue-lspot-k">'+esc(cur[1])+'</span><h3>'+esc(cur[2])+'</h3><p>'+esc(cur[3])+'</p>';
+  return;
+ }
  if(b.dataset.cstyle){V.cardStyle=b.dataset.cstyle;document.querySelectorAll('.ue-cmode').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));cardPreview();return}
- if(b.id==='copyAns'){copyTxt(JSON.stringify({type:st.top,settled:st.settled||null,answers:st.ans}),'JSON copied');return}
 });
 window.addEventListener('hashchange',route);
 
