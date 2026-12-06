@@ -1125,14 +1125,6 @@ body:has(.chcard) .hdr2{opacity:0}
 .ue-fnjump{display:inline-flex;align-items:center;padding:1px 7px;margin:0 2px;border-radius:4px;border:1px solid rgba(226,207,161,.45);background:rgba(226,207,161,.1);color:var(--g);font:700 12px/1.35 'JetBrains Mono',monospace;cursor:pointer;vertical-align:baseline;transition:background .18s,border-color .18s}
 @media(hover:hover) and (pointer:fine){.ue-fnjump:hover{background:rgba(226,207,161,.22);border-color:var(--g)}}
 
-/* Clean 2x2 Gothic Monogram Crests (matches atmosphere, zero jarring real photos) */
-.ue-crests{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
-.ue-crest{display:flex;align-items:center;gap:12px;padding:12px 14px;border:1px solid rgba(226,207,161,.24);background:linear-gradient(145deg,rgba(20,13,34,.75),rgba(8,7,13,.92))}
-.ue-crest-m{flex:none;width:40px;height:40px;border-radius:50%;border:1px solid rgba(226,207,161,.55);background:radial-gradient(circle at 30% 25%,rgba(124,58,237,.35),rgba(10,7,18,.95));display:grid;place-items:center;font:500 14px/1 Cinzel,serif;letter-spacing:.08em;color:var(--g)}
-.ue-crest b{display:block;font:500 19px/1.1 'Cormorant Garamond',Georgia,serif;color:var(--iv)}
-.ue-crest span{display:block;margin-top:2px;font:400 12px/1.3 Inter,sans-serif;color:var(--mu2)}
-@media(max-width:560px){.ue-crests{grid-template-columns:1fr}}
-
 /* ============ 2. PERSONAL MIND MAP: OCTAGRAM + RANKED STACK + ANOMALY ============ */
 .ue-mapgrid{display:grid;grid-template-columns:minmax(0,390px) minmax(0,1fr);gap:24px;align-items:start}
 .ue-sigbox{padding:16px;border:1px solid rgba(226,207,161,.26);background:radial-gradient(75% 75% at 50% 50%,rgba(91,33,182,.26),transparent 70%),linear-gradient(180deg,#130d21,#08060d)}
@@ -1230,14 +1222,20 @@ body:has(.chcard) .hdr2{opacity:0}
 .ue-lcard b{font:600 10.5px Cinzel,serif;letter-spacing:.22em;text-transform:uppercase;color:var(--g)}
 .ue-lcard p{font:400 14px/1.56 Inter,sans-serif;color:#e2d9f0}
 
-.ue-dimbox{margin-top:18px;padding:20px;border:1px solid rgba(226,207,161,.26);background:rgba(12,8,22,.68);display:grid;grid-template-columns:1fr 1fr;gap:16px 26px}
-.ue-dim{display:grid;gap:6px}
-.ue-dim-h{display:flex;justify-content:space-between;align-items:baseline}
-.ue-dim-h b{font:600 10.5px Cinzel,serif;letter-spacing:.18em;text-transform:uppercase;color:var(--g)}
-.ue-dim-h span{font:500 12px Inter,sans-serif;color:var(--iv)}
-.ue-dim-ends{display:flex;justify-content:space-between;font:400 11px Inter,sans-serif;color:var(--mu2)}
-.ue-dim-track{position:relative;height:6px;border-radius:99px;background:rgba(245,236,220,.1)}
-.ue-dim-track i{position:absolute;top:0;bottom:0;left:0;border-radius:99px;background:linear-gradient(90deg,rgba(124,58,237,.75),var(--g))}
+/* Dimensional-style Typographic Trait Summary Sheet (zero fake percentages) */
+.ue-sumbox{margin-top:22px;border:1px solid rgba(226,207,161,.28);background:linear-gradient(165deg,rgba(18,12,30,.78),rgba(8,7,13,.94))}
+.ue-sumhd{padding:15px 20px;border-bottom:1px solid rgba(226,207,161,.22);display:flex;justify-content:space-between;align-items:baseline}
+.ue-sumhd b{font:500 24px/1 'Cormorant Garamond',Georgia,serif;color:var(--iv)}
+.ue-sumhd span{font:600 10px Cinzel,serif;letter-spacing:.22em;text-transform:uppercase;color:var(--g)}
+.ue-sumlist{display:grid}
+.ue-sumrow{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:12px 20px;border-top:1px solid rgba(226,207,161,.1);font:400 13.5px/1.35 Inter,sans-serif}
+.ue-sumrow:first-child{border-top:0}
+.ue-sumrow>span{color:var(--mu);font-weight:500;flex:none}
+.ue-sumvals{text-align:right;color:rgba(191,179,206,.28);font-weight:500}
+.ue-sumvals b{color:var(--iv);font-weight:600}
+.ue-sumvals b.nat{color:var(--g)}
+.ue-sumvals b.nat::before{content:"✦ ";font-size:11px;color:var(--li)}
+.ue-sumvals i{font-style:normal;margin:0 4px;color:rgba(191,179,206,.22)}
 
 /* ============ 6. LOOKALIKES + COLLECTOR CARD + COLLAPSED VAULT ============ */
 .ue-alts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
@@ -1283,7 +1281,7 @@ body:has(.chcard) .hdr2{opacity:0}
 .ue-foot{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:34px 0 80px}
 
 @media(max-width:860px){
- .ue-hero,.ue-mapgrid,.ue-blocks,.ue-dual,.ue-dark3,.ue-life6,.ue-dimbox,.ue-alts,.ue-studio,.ue-foot{grid-template-columns:1fr}
+ .ue-hero,.ue-mapgrid,.ue-blocks,.ue-dual,.ue-dark3,.ue-life6,.ue-alts,.ue-studio,.ue-foot{grid-template-columns:1fr}
  .ue-hero{padding:80px 0 34px;gap:22px}
  .ue-avcard{width:min(248px,72vw)}
  .ue-axes{grid-template-columns:1fr}
@@ -2622,7 +2620,7 @@ const TYPE_PACK={
   ],
   stereotype:'The passive, head-in-the-clouds dreamer lost in poetry and romance.',
   reality:'A quiet strategist of mood and timing. Still on the outside, hyper-aware underneath.',
-  icons:[['PD','Princess Diana','Quiet magnetism'],['VG','Vincent van Gogh','Nocturnal vision'],['KC','Kurt Cobain','Raw resonance'],['LD','Lana Del Rey','Cinematic melancholy']],
+  nature:'Meaning & Resonance',
   dark:[
    ['The Dark Secret','Rehearsing entire futures','Waiting for the perfect sign until real openings pass while you are still picturing them.'],
    ['The Hidden Wound','Te PoLR · Efficiency','Cold metrics and being called "unproductive" hit a quiet fear of failing in a machine world.'],
@@ -2783,7 +2781,7 @@ V.result=()=>{if(!(st.done&&st.top))return V.home();
  /* Outer (Stereotype + Icons) -> Inner (Darker Layer) */
  const stereo=pk?pk.stereotype:'Often reduced to a surface caricature of '+t.name+'.';
  const reality=pk?pk.reality:(U.thesis||t.sum);
- const iconsHTML=pk?'<div class="ue-crests">'+pk.icons.map(([m,n,r])=>'<div class="ue-crest"><span class="ue-crest-m">'+esc(m)+'</span><div><b>'+esc(n)+'</b><span>'+esc(r)+'</span></div></div>').join('')+'</div>':'';
+ const iconsHTML='';
  const whoPs=pk?pk.who:['<p>'+esc(U.portrait||t.sum)+'</p>'+(U.inner?'<p>'+esc(U.inner)+'</p>':'')];
  const whoHTML='<section class="ue-sec" id="s-who"><p class="ue-k">The Type</p><h2 class="ue-h2">Who is '+t.c+'?</h2><div class="ue-who">'+(pk?pk.who.map(p=>'<p>'+p+'</p>').join(''):whoPs.join(''))+'</div></section>';
  const darkCards=(pk?pk.dark:[
@@ -2802,15 +2800,31 @@ V.result=()=>{if(!(st.done&&st.top))return V.home();
   ['Underneath',U.tension||'']
  ]).map(([k,p])=>'<article class="ue-lcard"><b>'+esc(k)+'</b><p>'+esc(p)+'</p></article>').join('');
 
- const clamp=(v)=>Math.max(12,Math.min(92,Math.round(v)));
- const dims=[
-  ['Motive','Output','Meaning',clamp(50+(P.V.Ni+P.V.Fe-P.V.Te)*28)],
-  ['Influence','Direct Force','Atmosphere',clamp(50+(P.S.Fe-P.S.Se)*26)],
-  ['Impulse','Instant Action','Right Timing',clamp(50+(P.S.Ni-P.S.Se)*26)],
-  ['Social Type','Broadcast','Inner Circle',clamp(50+(P.S.Ni+P.S.Fi-P.S.Fe)*22)],
-  ['Edge','Soft','Armored',clamp(50+(P.S.Se+P.S.Ti-P.S.Si)*24)],
-  ['Primary Nature','Grounded','Visionary',clamp(50+(P.S.Ni+P.S.Ne-P.S.Si)*24)]
- ].map(([k,lo,hi,v])=>'<div class="ue-dim"><div class="ue-dim-h"><b>'+k+'</b><span>'+(v>=50?hi:lo)+' · '+(v>=50?v:100-v)+'%</span></div><div class="ue-dim-track"><i style="width:'+v+'%"></i></div><div class="ue-dim-ends"><span>'+lo+'</span><span>'+hi+'</span></div></div>').join('');
+ const pickOpt=(opts,idx)=>opts.map((w,i)=>(i===idx?'<b>'+w+'</b>':w)).join('<i>/</i>');
+ const natureMap={Alpha:'Curiosity & Ease',Beta:'Intensity & Meaning',Gamma:'Drive & Foresight',Delta:'Craft & Sincerity'};
+ const natTxt=pk?pk.nature:(natureMap[t.q]||'Insight & Depth');
+ const socIdx=Ex(t.b)?(axE<=42?1:2):(axE>=55?1:0);
+ const isLog=Lg(t.b)||Lg(t.cr);
+ const infIdx=isLog?(axT<=45?1:2):(P.S.Ti>=.3||P.S.Te>=.3?1:0);
+ const isInt=N(t.b)||N(t.cr);
+ const thkIdx=isInt?(axN<=42?1:2):(axN>=58?1:0);
+ const intIdx=P.S.Se>=.35?2:P.S.Se<=-.25?0:1;
+ const comIdx=P.S.Fe>=.3?2:P.S.Fe<=-.25?0:1;
+ const motIdx=t.q==='Beta'?1:t.q==='Gamma'?0:t.q==='Delta'?2:3;
+ const impIdx=t.rational?0:(P.S.Se>=.3?1:2);
+ const sekIdx=N(t.b)||N(t.cr)?2:0;
+ const sumRows=[
+  ['Primary Nature','<b class="nat">'+esc(natTxt)+'</b>'],
+  ['Social Type',pickOpt(['Introvert','Ambivert','Extrovert'],socIdx)],
+  ['Influenced by',pickOpt(['Feelings','Mix','Facts'],infIdx)],
+  ['Thinking Style',pickOpt(['Concrete','Mix','Abstract'],thkIdx)],
+  ['Interaction Style',pickOpt(['Receptive','Mix','Assertive'],intIdx)],
+  ['Communication',pickOpt(['Reserved','Measured','Expressive'],comIdx)],
+  ['Motive',pickOpt(['Success','Meaning','Harmony','Novelty'],motIdx)],
+  ['Impulse',pickOpt(['Controlled','Adaptive','Spontaneous'],impIdx)],
+  ['Seeks',pickOpt(['Familiar','Mix','Depth'],sekIdx)]
+ ].map(([k,v])=>'<div class="ue-sumrow"><span>'+k+'</span><div class="ue-sumvals">'+v+'</div></div>').join('');
+ const summaryHTML='<div class="ue-sumbox"><div class="ue-sumhd"><b>Summary</b><span>'+t.c+' Profile</span></div><div class="ue-sumlist">'+sumRows+'</div></div>';
 
  /* Closest Lookalikes */
  const usedK=new Set();
@@ -2866,7 +2880,7 @@ V.result=()=>{if(!(st.done&&st.top))return V.home();
   +'<section class="ue-sec">'
   +'<p class="ue-k">How You Move Through Life</p><h2 class="ue-h2">The '+t.c+' portrait</h2>'
   +'<div class="ue-life6">'+lifeCards+'</div>'
-  +'<div class="ue-dimbox">'+dims+'</div>'
+  +summaryHTML
   +'</section>'
 
   /* 6. LOOKALIKES + COLLECTOR CARD + COLLAPSED VAULT */
