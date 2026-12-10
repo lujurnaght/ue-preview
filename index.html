@@ -1308,28 +1308,206 @@ body:has(.chcard) .hdr2{opacity:0}
 @media(max-width:860px){.vnui .vhud .nfl{grid-column:1/-1;grid-row:2;justify-content:flex-start;gap:9px;margin:4px 0 0 2px}.vnui .vhud .nfl i{width:7px;height:12px}}
 .nvn .nprog{height:3px;background:rgba(239,227,207,.12);margin-top:8px;overflow:hidden}
 .nvn .nprog i{display:block;height:100%;background:linear-gradient(90deg,#c4b5fd,#e2cfa1);transition:width .5s}
-/* ---- v47 Naranjo S-Tier Result extensions (reuses .ue design system) ---- */
-.ue-fn9{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;padding:12px;border-radius:16px;border:1px solid var(--ln);background:rgba(255,255,255,.025)}
-.ue-nquotes{display:grid;gap:9px;margin-top:8px;padding-top:16px;border-top:1px solid rgba(226,207,161,.18)}
-.ue-nquotes blockquote{margin:0;padding:10px 14px;border-left:2px solid var(--g);background:rgba(226,207,161,.06);border-radius:0 10px 10px 0;font:italic 500 17px/1.38 'Cormorant Garamond',Georgia,serif;color:var(--iv)}
-.ue-ngap{display:grid;gap:10px;padding:14px 18px}
-.ue-ngrow{display:grid;grid-template-columns:46px 1fr 44px;gap:10px;align-items:center;font:600 12.5px/1 'JetBrains Mono',monospace;color:var(--mu)}
-.ue-ngrow.win{color:var(--iv)}
-.ue-ngrow i{display:block;height:6px;border-radius:99px;background:rgba(255,255,255,.08);overflow:hidden}
-.ue-ngrow i b{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#6d28d9,#c9b6f7)}
-.ue-ngrow.win i b{background:linear-gradient(90deg,#b89754,#f6eedf)}
-.ue-ngrow em{font-style:normal;text-align:right;color:var(--g)}
-.ue-ninst{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:0 18px 16px}
-.ue-nic{padding:10px 8px;border-radius:12px;border:1px solid rgba(255,255,255,.07);background:rgba(255,255,255,.025);text-align:center}
-.ue-nic.me{border-color:rgba(226,207,161,.5);background:rgba(226,207,161,.08)}
-.ue-nic b{display:block;font:700 12.5px/1.1 'JetBrains Mono',monospace;color:var(--iv)}
-.ue-nic small{display:block;margin-top:3px;font:400 11px/1.2 Inter,sans-serif;color:var(--mu)}
-.ue-nic i{display:block;height:4px;border-radius:99px;background:rgba(255,255,255,.08);margin-top:8px;overflow:hidden}
-.ue-nic i s{display:block;height:100%;border-radius:99px;text-decoration:none;background:linear-gradient(90deg,#7c3aed,#c9b6f7)}
-.ue-nic.me i s{background:linear-gradient(90deg,#b89754,#f6eedf)}
-.nr-logp{margin:20px 0 0;text-align:center}.nr-logb{background:rgba(255,255,255,.04);border:1px solid rgba(226,207,161,.24);border-radius:999px;color:#dfd6ec;font:500 12.5px Inter,sans-serif;cursor:pointer;padding:9px 18px}
-.nr-logo{position:fixed;inset:0;z-index:80;background:rgba(5,4,8,.88);display:grid;place-items:center;padding:20px}.nr-logo>div{width:min(560px,100%);display:grid;gap:12px;color:#e7dcf0;font:400 14px/1.5 Inter,sans-serif}.nr-logo textarea{width:100%;height:30vh;background:#0d0a12;color:#e7dcf0;border:1px solid rgba(239,227,207,.2);border-radius:12px;padding:10px;font:11px/1.4 ui-monospace,monospace}
-@media(max-width:600px){.ue-fn9{grid-template-columns:repeat(3,1fr);gap:5px;padding:10px}}
+/* ---- v50: ALTER EGO x UNLOCKEDEGO — Nocturnal Literary Monograph System ---- */
+:root{--obs:#050408;--ink:#0b0910;--bone:#f3ead8;--ivory:#ebe0cc;--gold:#d8be89;--gold-dim:rgba(216,190,137,.28);--ame:#9e86d4;--rose:#d88fa3;--mute:#9b91a8;--hair:rgba(243,234,216,.11);--hair2:rgba(216,190,137,.32)}
+body{background:var(--obs)!important;color:var(--bone)}
+.hdr2{padding:14px clamp(16px,4vw,36px)!important;background:linear-gradient(180deg,rgba(5,4,8,.88),transparent)}
+.hdr2 .brand{height:34px;opacity:.9;filter:drop-shadow(0 0 18px rgba(216,190,137,.16))}
+
+/* ---- 1. CORRIDOR OF WHISPERS (Entrance) ---- */
+.cor{position:relative;min-height:100vh;min-height:100svh;overflow:hidden;background:radial-gradient(62% 48% at 50% 24%,rgba(124,58,237,.16),rgba(5,4,8,.96) 68%,#040307);display:grid;place-items:center;padding:86px clamp(18px,5vw,44px) 52px}
+.cor-cols{position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(90deg,transparent 0,transparent 14%,rgba(243,234,216,.024) 14%,rgba(243,234,216,.024) calc(14% + 1px)),radial-gradient(120% 70% at 50% 50%,transparent 35%,rgba(4,3,6,.92) 92%)}
+.cor-whispers{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:1}
+.cor-w{position:absolute;pointer-events:auto;background:none;border:0;padding:8px 12px;font:italic 400 clamp(14px,3.6vw,17px)/1.3 'Cormorant Garamond',Georgia,serif;color:rgba(243,234,216,.34);letter-spacing:.03em;cursor:pointer;transition:color .4s,transform .6s,opacity .6s;animation:corFloat 11s ease-in-out infinite;text-shadow:0 0 18px rgba(0,0,0,.9)}
+.cor-w:hover{color:rgba(216,190,137,.82)}
+.cor-w.pop{opacity:0!important;transform:translateY(-18px) scale(1.06)!important;pointer-events:none;color:var(--gold)}
+@keyframes corFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+.cor-stage{position:relative;z-index:2;width:min(520px,100%);display:grid;justify-items:center;text-align:center;gap:20px}
+.cor-arch{position:relative;width:min(220px,54vw);aspect-ratio:1/1.22;padding:5px;border:1px solid var(--hair2);border-radius:999px 999px 4px 4px;background:linear-gradient(180deg,rgba(216,190,137,.16),rgba(11,9,16,.9));box-shadow:0 0 0 5px var(--obs),0 0 0 6px rgba(216,190,137,.12),0 34px 90px -24px rgba(109,40,217,.5);animation:vbr 7.5s ease-in-out infinite}
+.cor-arch img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 24%;border-radius:999px 999px 2px 2px;filter:contrast(1.04) saturate(.92)}
+.cor-arch::after{content:"";position:absolute;inset:5px;border-radius:999px 999px 2px 2px;background:linear-gradient(180deg,transparent 62%,rgba(5,4,8,.82) 100%);pointer-events:none}
+.cor-k{font:600 10px/1 Cinzel,serif;letter-spacing:.34em;text-transform:uppercase;color:var(--gold);opacity:.88}
+.cor-title{margin:2px 0 0;font:400 clamp(36px,9vw,54px)/1.02 'Cormorant Garamond',Georgia,serif;color:var(--bone);letter-spacing:.01em}
+.cor-title em{font-style:italic;color:var(--ame)}
+.cor-line{margin:0;max-width:36ch;min-height:2.8em;font:italic 400 clamp(17px,4.2vw,20px)/1.45 'Cormorant Garamond',Georgia,serif;color:#d6cce0;transition:opacity .35s}
+.cor-doors{width:100%;display:grid;gap:10px;margin-top:4px}
+.cor-blade{position:relative;display:grid;grid-template-columns:34px 1fr auto;align-items:center;gap:14px;width:100%;padding:16px 18px;border:1px solid var(--hair);border-radius:3px;background:rgba(10,8,15,.82);backdrop-filter:blur(8px);text-align:left;text-decoration:none;color:var(--bone);cursor:pointer;transition:border-color .25s,background .25s,transform .25s}
+.cor-blade::before{content:"";position:absolute;left:0;top:0;bottom:0;width:2px;background:transparent;transition:background .25s}
+.cor-blade:hover,.cor-blade:focus-visible{border-color:var(--hair2);background:rgba(18,14,27,.92);outline:none}
+.cor-blade:hover::before,.cor-blade.done::before{background:var(--gold)}
+.cor-blade.done{border-color:rgba(216,190,137,.38);background:linear-gradient(90deg,rgba(216,190,137,.08),rgba(10,8,15,.86))}
+.cor-num{font:600 13px/1 Cinzel,serif;letter-spacing:.12em;color:var(--gold);text-align:center}
+.cor-btxt b{display:block;font:500 20px/1.12 'Cormorant Garamond',Georgia,serif;color:var(--bone);letter-spacing:.01em}
+.cor-btxt small{display:block;margin-top:3px;font:400 12px/1.35 Inter,sans-serif;color:var(--mute)}
+.cor-go{font:500 11px/1 Cinzel,serif;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);opacity:.85}
+.cor-foot{margin-top:6px;display:flex;align-items:center;justify-content:center;gap:16px;font:400 12px Inter,sans-serif;color:var(--mute)}
+.cor-foot button{background:none;border:0;color:var(--mute);font:500 12px Inter,sans-serif;text-decoration:underline;text-underline-offset:4px;cursor:pointer;padding:6px 2px}
+
+/* ---- 2. COUNSELING ROOMS (ALTER EGO Stark Obsidian-Gold Precision) ---- */
+.vnui .vhud{border-bottom:1px solid var(--hair);padding-bottom:10px}
+.vnui .vch{font:600 10.5px/1.2 Cinzel,serif!important;letter-spacing:.26em!important;text-transform:uppercase;color:var(--gold)!important}
+.vnui .vsc{font:400 11.5px/1.2 Inter,sans-serif!important;color:var(--mute)!important}
+.vnui .vbtn{border-radius:3px!important;border:1px solid var(--hair)!important;background:rgba(8,6,12,.72)!important;color:var(--ivory)!important;font:500 11.5px/1 Inter,sans-serif!important;letter-spacing:.06em}
+.vnui .vbtn:hover{border-color:var(--hair2)!important;color:var(--bone)!important}
+.vnui .vstage .kfr{border:1px solid var(--hair2)!important;border-radius:999px 999px 4px 4px!important;padding:4px!important;background:linear-gradient(180deg,rgba(216,190,137,.2),rgba(8,6,12,.92))!important;box-shadow:0 0 0 4px var(--obs),0 24px 64px -18px rgba(0,0,0,.85)!important}
+.vnui .vstage .kfr img{border-radius:999px 999px 2px 2px!important;filter:contrast(1.04) saturate(.92)}
+.vnui .vdlg{border-radius:3px!important;border:1px solid var(--hair2)!important;background:linear-gradient(180deg,rgba(12,10,18,.95),rgba(6,5,9,.97))!important;box-shadow:0 24px 70px rgba(0,0,0,.78),inset 0 1px 0 rgba(243,234,216,.06)!important;padding:24px clamp(18px,3.2vw,34px) 20px!important}
+.vnui .vdlg .vname{background:var(--obs)!important;color:var(--gold)!important;border:1px solid var(--hair2)!important;border-radius:2px!important;font:600 9.5px/1 Cinzel,serif!important;letter-spacing:.28em!important;padding:5px 12px!important;top:-11px!important}
+.vnui .vdlg .vaside{font:italic 400 clamp(15.5px,3.8vw,18px)/1.35 'Cormorant Garamond',Georgia,serif!important;color:var(--gold)!important;opacity:.9!important;margin-bottom:8px!important}
+.vnui .vdlg .vtext{font:400 clamp(21px,5vw,27px)/1.32 'Cormorant Garamond',Georgia,serif!important;color:var(--bone)!important}
+.vnui .vchoices{gap:9px!important}
+.vnui .vopt{border-radius:3px!important;border:1px solid rgba(243,234,216,.16)!important;background:rgba(10,8,15,.88)!important;padding:15px 18px!important;min-height:56px!important;color:var(--bone)!important;font:400 clamp(15px,3.8vw,16.5px)/1.45 Inter,sans-serif!important;box-shadow:none!important;transition:border-color .22s,background .22s,transform .22s,opacity .25s!important}
+.vnui .vopt .vnum{font:600 12px/1 Cinzel,serif!important;color:var(--gold)!important;width:24px!important;min-width:24px!important;height:24px!important;border-radius:2px!important;border:1px solid rgba(216,190,137,.3)!important;background:rgba(216,190,137,.05)!important;display:grid;place-items:center}
+.vnui .vopt:hover,.vnui .vopt:focus-visible{border-color:var(--gold)!important;background:rgba(20,16,30,.94)!important}
+.picking .vopt.picked{border-color:var(--bone)!important;background:rgba(216,190,137,.14)!important;box-shadow:0 0 32px rgba(216,190,137,.22)!important}
+
+/* ---- 3. THE BOOK OF YOU (Unified Literary Monograph Reveal for BOTH Systems) ---- */
+.bk{position:relative;min-height:100vh;min-height:100svh;background:radial-gradient(70% 35% at 50% 0%,rgba(124,58,237,.13),transparent 62%),var(--obs);color:var(--bone);padding:74px 0 64px;overflow-x:clip}
+.bk-in{position:relative;max-width:760px;margin:0 auto;padding:0 clamp(18px,5vw,36px)}
+.bk-spine{position:sticky;top:0;z-index:25;background:rgba(5,4,8,.9);backdrop-filter:blur(14px);border-bottom:1px solid var(--hair);margin:0 calc(-1 * clamp(18px,5vw,36px)) 28px;padding:10px clamp(14px,4vw,32px) 0}
+.bk-tabs{display:flex;justify-content:space-between;gap:4px;overflow-x:auto;scrollbar-width:none}
+.bk-tabs::-webkit-scrollbar{display:none}
+.bk-tab{position:relative;flex:1 0 auto;background:none;border:0;padding:10px 8px 12px;cursor:pointer;display:grid;justify-items:center;gap:4px;color:var(--mute);transition:color .22s}
+.bk-tab em{font:600 10px/1 Cinzel,serif;font-style:normal;letter-spacing:.18em;color:inherit;opacity:.75}
+.bk-tab span{font:500 11.5px/1 Inter,sans-serif;letter-spacing:.03em;white-space:nowrap}
+.bk-tab[aria-selected=true]{color:var(--bone)}
+.bk-tab[aria-selected=true] em{color:var(--gold);opacity:1}
+.bk-tab[aria-selected=true]::after{content:"";position:absolute;left:12%;right:12%;bottom:0;height:1.5px;background:var(--gold);box-shadow:0 0 10px rgba(216,190,137,.6)}
+.bk-page{animation:bkFade .36s ease both}
+@keyframes bkFade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+/* Folio Typography & Hairline Plates */
+.bk-folio-k{font:600 10px/1 Cinzel,serif;letter-spacing:.3em;text-transform:uppercase;color:var(--gold)}
+.bk-folio-h{margin:8px 0 0;font:400 clamp(30px,7vw,44px)/1.06 'Cormorant Garamond',Georgia,serif;color:var(--bone)}
+.bk-folio-h em{font-style:italic;color:var(--ame)}
+.bk-rule{height:1px;border:0;background:linear-gradient(90deg,var(--hair2),var(--hair) 65%,transparent);margin:26px 0}
+.bk-rule-c{height:1px;border:0;background:linear-gradient(90deg,transparent,var(--hair2) 50%,transparent);margin:26px 0}
+
+/* Page I: Mirror Plate */
+.bk-mirror{display:grid;justify-items:center;text-align:center;gap:14px;padding:6px 0 10px}
+.bk-arch{position:relative;width:min(236px,58vw);aspect-ratio:1/1.18;padding:5px;border:1px solid var(--hair2);border-radius:999px 999px 4px 4px;background:linear-gradient(180deg,rgba(216,190,137,.16),rgba(11,9,16,.95));box-shadow:0 0 0 5px var(--obs),0 0 0 6px rgba(216,190,137,.11),0 30px 80px -22px rgba(109,40,217,.45)}
+.bk-arch img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 30%;border-radius:999px 999px 2px 2px}
+.bk-code{margin:4px 0 0;font:400 clamp(76px,18vw,118px)/.84 'Cormorant Garamond',Georgia,serif;color:var(--bone);letter-spacing:.03em;text-shadow:0 0 42px rgba(216,190,137,.16)}
+.bk-title{font:italic 400 clamp(26px,6vw,38px)/1.08 'Cormorant Garamond',Georgia,serif;color:var(--ame)}
+.bk-meta{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 14px;font:500 11px/1.4 Cinzel,serif;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+.bk-meta i{font-style:normal;opacity:.35}
+.bk-epi{margin:8px auto 0;max-width:44ch;font:italic 400 clamp(19px,4.5vw,23px)/1.42 'Cormorant Garamond',Georgia,serif;color:var(--ivory);text-wrap:pretty}
+
+/* Hairline Axis Sliders (Zero SaaS Pill/Box Bloat) */
+.bk-axes{width:100%;display:grid;grid-template-columns:1fr;gap:14px;padding:18px 0;border-top:1px solid var(--hair);border-bottom:1px solid var(--hair);margin-top:8px}
+.bk-ax{display:grid;gap:7px}
+.bk-ax-top{display:flex;justify-content:space-between;align-items:baseline;font:500 11.5px/1 Inter,sans-serif;color:var(--mute)}
+.bk-ax-top span.w{color:var(--bone);font-weight:600}
+.bk-ax-top em{font:600 10.5px/1 'JetBrains Mono',monospace;font-style:normal;color:var(--gold)}
+.bk-ax-line{position:relative;height:1px;background:rgba(243,234,216,.18);margin:4px 0}
+.bk-ax-line i{position:absolute;top:-.5px;height:2px;background:linear-gradient(90deg,var(--ame),var(--gold))}
+.bk-ax-line u{position:absolute;top:50%;width:7px;height:7px;transform:translate(-50%,-50%) rotate(45deg);background:var(--bone);box-shadow:0 0 10px rgba(216,190,137,.8)}
+
+/* Hairline Spec Ledger (Summary) */
+.bk-ledger{display:grid;border-top:1px solid var(--hair);border-bottom:1px solid var(--hair)}
+.bk-lrow{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:11px 2px;border-top:1px solid rgba(243,234,216,.06);font:400 13.5px/1.4 Inter,sans-serif}
+.bk-lrow:first-child{border-top:0}
+.bk-lrow>span{color:var(--mute);flex:none}
+.bk-lrow>div{text-align:right;color:rgba(155,145,168,.38)}
+.bk-lrow b{color:var(--bone);font-weight:600}
+.bk-lrow b.g{color:var(--gold)}
+.bk-lrow i{font-style:normal;margin:0 4px;opacity:.3}
+
+/* Archivist Letter (Gothic Book Inset) */
+.bk-letter{position:relative;padding:24px clamp(18px,4vw,30px);border:1px solid var(--hair2);border-radius:3px;background:linear-gradient(175deg,rgba(19,14,29,.82),rgba(7,6,11,.94));display:grid;gap:14px}
+.bk-letter-hd{display:flex;align-items:center;gap:12px;padding-bottom:14px;border-bottom:1px solid var(--hair)}
+.bk-letter-hd img{width:46px;height:46px;border-radius:50%;object-fit:cover;object-position:50% 24%;border:1px solid var(--gold);flex:none}
+.bk-letter-hd b{display:block;font:600 9.5px/1 Cinzel,serif;letter-spacing:.26em;text-transform:uppercase;color:var(--gold)}
+.bk-letter-hd span{display:block;margin-top:4px;font:italic 400 22px/1.1 'Cormorant Garamond',Georgia,serif;color:var(--bone)}
+.bk-letter p{margin:0;font:400 15.5px/1.78 Inter,sans-serif;color:#e3d9ec;text-wrap:pretty}
+.bk-quotes{margin-top:4px;padding-top:14px;border-top:1px solid var(--hair);display:grid;gap:10px}
+.bk-quotes blockquote{margin:0;padding:4px 0 4px 14px;border-left:1.5px solid var(--gold);font:italic 400 18px/1.42 'Cormorant Garamond',Georgia,serif;color:var(--bone)}
+
+/* Page II: Anatomy — Sacred Sigil + Hairline Pillars */
+.bk-sig-stage{display:grid;gap:18px;padding:16px 0}
+.bk-sig-wrap{max-width:320px;width:100%;margin:0 auto}
+.bk-nodes{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.bk-nodes.n8{grid-template-columns:repeat(4,1fr)}
+.bk-nb{background:rgba(255,255,255,.02);border:1px solid var(--hair);border-radius:2px;padding:8px 6px;text-align:center;cursor:pointer;color:var(--mute);transition:border-color .2s,color .2s,background .2s}
+.bk-nb b{display:block;font:600 11.5px/1 'JetBrains Mono',monospace;color:var(--ivory)}
+.bk-nb small{display:block;margin-top:3px;font:400 10px/1 Inter,sans-serif;color:var(--mute)}
+.bk-nb[aria-selected=true]{border-color:var(--gold);background:rgba(216,190,137,.08);color:var(--bone)}
+.bk-nb[aria-selected=true] b{color:var(--gold)}
+.bk-nread{padding:14px 16px;border-left:2px solid var(--gold);background:rgba(216,190,137,.04);display:grid;gap:6px}
+.bk-nread-h{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.bk-nread-h b{font:500 22px/1.1 'Cormorant Garamond',Georgia,serif;color:var(--bone)}
+.bk-nread-h span{font:600 10px/1 Cinzel,serif;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+.bk-nread p{margin:0;font:400 14px/1.6 Inter,sans-serif;color:#ddd3e8}
+
+.bk-pillars{display:grid;grid-template-columns:1fr;gap:0;border-top:1px solid var(--hair)}
+.bk-pil{padding:18px 2px;border-bottom:1px solid var(--hair);display:grid;gap:10px}
+.bk-pil-hd{display:flex;justify-content:space-between;align-items:baseline}
+.bk-pil-hd b{font:600 10.5px/1 Cinzel,serif;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+.bk-pil.rose .bk-pil-hd b{color:var(--rose)}
+.bk-pil.ame .bk-pil-hd b{color:var(--ame)}
+.bk-pil-hd span{font:italic 400 15px/1 'Cormorant Garamond',Georgia,serif;color:var(--mute)}
+.bk-pil-grid{display:grid;grid-template-columns:1fr;gap:12px}
+.bk-pitem b{display:block;font:600 11px/1.2 'JetBrains Mono',monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--ivory)}
+.bk-pitem p{margin:4px 0 0;font:400 14.5px/1.62 Inter,sans-serif;color:#d6cce2}
+
+/* Page III: Shadow + Myth Toggle + Exemplars */
+.bk-mtog{display:inline-flex;gap:18px;border-bottom:1px solid var(--hair);margin:14px 0 18px}
+.bk-mtab{position:relative;background:none;border:0;padding:8px 0 10px;font:600 10.5px/1 Cinzel,serif;letter-spacing:.22em;text-transform:uppercase;color:var(--mute);cursor:pointer}
+.bk-mtab[aria-pressed=true]{color:var(--bone)}
+.bk-mtab[aria-pressed=true]::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1.5px;background:var(--gold)}
+.bk-mstage{padding:4px 0 4px 18px;border-left:1.5px solid var(--gold)}
+.bk-mstage p{margin:0;font:400 clamp(21px,5vw,27px)/1.4 'Cormorant Garamond',Georgia,serif;color:var(--bone);text-wrap:pretty}
+.bk-mstage.is-myth{border-left-color:rgba(155,145,168,.35)}
+.bk-mstage.is-myth p{font-style:italic;color:var(--mute)}
+.bk-deck{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:14px calc(-1 * clamp(18px,5vw,36px)) 0;padding:2px clamp(18px,5vw,36px) 10px;scrollbar-width:none}
+.bk-deck::-webkit-scrollbar{display:none}
+.bk-sh{flex:0 0 min(80vw,310px);scroll-snap-align:start;padding:22px 20px;border:1px solid rgba(216,143,163,.24);border-radius:3px;background:linear-gradient(170deg,rgba(110,28,58,.22),rgba(8,6,11,.94));display:grid;gap:10px;align-content:start}
+.bk-sh em{font:600 10px/1 'JetBrains Mono',monospace;font-style:normal;letter-spacing:.2em;text-transform:uppercase;color:var(--rose)}
+.bk-sh h3{margin:0;font:400 26px/1.1 'Cormorant Garamond',Georgia,serif;color:var(--bone)}
+.bk-sh p{margin:0;font:400 14.5px/1.66 Inter,sans-serif;color:#e0d6ea}
+.bk-fig{position:relative;flex:0 0 min(68vw,224px);scroll-snap-align:start;padding:20px 18px;border:1px solid var(--hair);border-radius:3px;background:linear-gradient(170deg,rgba(20,15,31,.82),rgba(7,6,11,.96));display:grid;gap:8px;align-content:start;overflow:hidden}
+.bk-fig-bg{position:absolute;right:-4px;top:-12px;font:500 84px/.9 'Cormorant Garamond',Georgia,serif;color:rgba(216,190,137,.06);pointer-events:none}
+.bk-fig span{font:600 9.5px/1 Cinzel,serif;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+.bk-fig b{font:italic 400 24px/1.1 'Cormorant Garamond',Georgia,serif;color:var(--bone)}
+.bk-fig p{margin:0;font:400 13px/1.52 Inter,sans-serif;color:#c7bdd4}
+
+/* Page IV: Life Folio */
+.bk-ltabs{display:flex;gap:16px;overflow-x:auto;border-bottom:1px solid var(--hair);margin:14px 0 22px;scrollbar-width:none}
+.bk-ltabs::-webkit-scrollbar{display:none}
+.bk-ltab{position:relative;flex:none;background:none;border:0;padding:8px 0 11px;font:600 10.5px/1 Cinzel,serif;letter-spacing:.18em;text-transform:uppercase;color:var(--mute);cursor:pointer}
+.bk-ltab[aria-selected=true]{color:var(--bone)}
+.bk-ltab[aria-selected=true]::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1.5px;background:var(--gold)}
+.bk-lbody{padding:4px 0 10px;display:grid;gap:12px}
+.bk-lbody h3{margin:0;font:italic 400 clamp(26px,6vw,34px)/1.12 'Cormorant Garamond',Georgia,serif;color:var(--bone)}
+.bk-lbody p{margin:0;font:400 15.5px/1.8 Inter,sans-serif;color:#e3d9ec;text-wrap:pretty}
+
+/* Page V: Lookalikes + 9:16 Artifact + Vault */
+.bk-looks{display:grid;gap:0;border-top:1px solid var(--hair)}
+.bk-look{display:grid;grid-template-columns:52px 1fr;gap:14px;align-items:start;padding:16px 2px;border-bottom:1px solid var(--hair)}
+.bk-look img{width:52px;height:62px;object-fit:cover;object-position:50% 25%;border-radius:999px 999px 2px 2px;border:1px solid var(--hair2)}
+.bk-look-hd{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.bk-look-hd b{font:500 22px/1 'Cormorant Garamond',Georgia,serif;color:var(--bone)}
+.bk-look-hd span{font:italic 400 15px/1 'Cormorant Garamond',Georgia,serif;color:var(--ame);margin-left:8px}
+.bk-look-hd em{font:600 11px/1 'JetBrains Mono',monospace;font-style:normal;color:var(--gold)}
+.bk-look p{margin:6px 0 0;font:400 13.8px/1.56 Inter,sans-serif;color:#cbc0d8}
+
+.bk-art{display:grid;grid-template-columns:1fr;gap:20px;align-items:center;margin-top:16px}
+.bk-art-prev{width:min(248px,72vw);margin:0 auto}
+.bk-art-prev img{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:4px;border:1px solid var(--hair2);box-shadow:0 28px 70px -20px rgba(0,0,0,.9)}
+.bk-art-ctrl{display:grid;gap:12px}
+.bk-art-acts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.bk-btn-g{min-height:46px;padding:0 18px;border:1px solid var(--gold);border-radius:3px;background:rgba(216,190,137,.14);color:var(--bone);font:600 10.5px/1 Cinzel,serif;letter-spacing:.18em;text-transform:uppercase;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+.bk-btn-o{min-height:46px;padding:0 18px;border:1px solid var(--hair);border-radius:3px;background:rgba(255,255,255,.02);color:var(--ivory);font:600 10.5px/1 Cinzel,serif;letter-spacing:.18em;text-transform:uppercase;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+
+/* Page Turn Footer */
+.bk-turn{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:34px;padding-top:18px;border-top:1px solid var(--hair)}
+.bk-turn button{background:none;border:1px solid var(--hair);border-radius:3px;padding:11px 16px;color:var(--ivory);font:600 10px/1 Cinzel,serif;letter-spacing:.2em;text-transform:uppercase;cursor:pointer;transition:border-color .2s,color .2s}
+.bk-turn button.next{border-color:var(--hair2);color:var(--gold)}
+.bk-turn button:hover{border-color:var(--gold);color:var(--bone)}
+
+.nr-logp{margin:20px 0 0;text-align:center}.nr-logb{background:none;border:1px solid var(--hair);border-radius:3px;color:var(--mute);font:500 12px Inter,sans-serif;cursor:pointer;padding:9px 16px}
+.nr-logo{position:fixed;inset:0;z-index:80;background:rgba(5,4,8,.92);display:grid;place-items:center;padding:20px}.nr-logo>div{width:min(560px,100%);display:grid;gap:12px;color:#e7dcf0;font:400 14px/1.5 Inter,sans-serif}.nr-logo textarea{width:100%;height:30vh;background:#0d0a12;color:#e7dcf0;border:1px solid var(--hair2);border-radius:3px;padding:10px;font:11px/1.4 ui-monospace,monospace}
+@media(min-width:720px){.bk-axes{grid-template-columns:1fr 1fr;gap:14px 28px}.bk-pil-grid{grid-template-columns:1fr 1fr;gap:14px 24px}.bk-art{grid-template-columns:256px 1fr;gap:28px}.bk-art-prev{margin:0}}
 </style>
 </head>
 <body>
@@ -1905,13 +2083,36 @@ const NAVR=['test','types','library','velvet','sessions','about'];
 /* ---------- v9: minimal landing + two doors ---------- */
 const VNBG='<div class="vnbg" aria-hidden="true"><img src="img/testplate.jpg" alt=""><img class="smk" src="img/smk_l.png" alt="" style="left:0;top:0;width:26%"><img class="smk" src="img/smk_r.png" alt="" style="right:0;bottom:8%;width:30%;animation-delay:-6s"><i class="twk" style="left:74%;top:14%;--s:34px"><i></i></i><i class="twk" style="left:88%;top:42%;--s:20px;animation-delay:-1.5s"><i></i></i><i class="twk" style="left:58%;top:8%;--s:15px;animation-delay:-3s"><i></i></i></div>';
 const KEEPER='';
+const COR_WHISPERS=[
+ ['Every defense was once survival.','6%','14%','0s'],
+ ['Who are you when nobody is watching?','62%','11%','-3s'],
+ ['The mask fits until it suffocates.','8%','76%','-6s'],
+ ['Name the pattern, or keep repeating it.','56%','82%','-2s'],
+ ['Nothing inside you is accidental.','70%','44%','-5s'],
+ ['Step closer to the glass.','4%','46%','-8s']
+];
+const COR_REPLIES=[
+ 'You heard that too. Most people walk straight past it.',
+ 'Good. Keep pulling at the threads that sting.',
+ 'The corridor remembers every question you leave unanswered.',
+ 'Stay quiet a second. Notice which sentence made your chest tighten.',
+ 'Every book in this hall started with one honest pause.',
+ 'Sit down whenever you are ready. The mirror will wait.'
+];
 V.home=()=>{const real=st.done&&st.top,t=real?T[st.top]:null,inprog=st.order.length&&!st.done;
- return '<section class="vn ttl">'+VNBG+'<div class="tui">'+guide('neutral')+'<div class="tmain"><img class="tlogo" src="img/logo.png" alt="UnlockedEgo"><h1 class="ttag">You are not random.<br><span class="sf">You never were.</span></h1><p class="tsub">UnlockedEgo is personality typing at its most precise. Our algorithm reads past the mask, to the pattern underneath. Stereotypes have run this field for too long, and we’re here to finish them.</p><nav class="tmenu" aria-label="Readings">'
- +(real?'<a class="tdoor done" href="#result"><span class="vnum">✦</span><span class="tdt"><b>Your reading: '+t.c+'</b><small>'+t.name+' · '+t.q+' quadra</small></span><span class="tgo">Open →</span></a>':'')
- +'<button class="tdoor" id="'+(inprog?'cont':'begin')+'" type="button"><span class="vnum">I</span><span class="tdt"><b>Socionics test</b><small>'+(inprog?'Continue from scene '+(st.i+1)+' of '+Q.length:real?'Take it again':'50 scenes · 8 minutes')+'</small></span><span class="tgo">'+(inprog?'Continue':real?'Retake':'Begin')+' →</span></button>'
- +(ne.res?'<a class="tdoor done" href="#naranjo"><span class="vnum">✦</span><span class="tdt"><b>Your reading: '+ne.res.top+'</b><small>'+esc(NAR.names[ne.res.top])+' · Naranjo subtype</small></span><span class="tgo">Open →</span></a>':'')
- +'<a class="tdoor" href="#enneagram"><span class="vnum">II</span><span class="tdt"><b>Enneagram test</b><small>'+(ne.stage==='run'?'Continue from scene '+(ne.asked.length+1):ne.stage==='done'?'Take it again':'35 to 60 scenes · it adapts to you')+'</small></span><span class="tgo">'+(ne.stage==='run'?'Continue':ne.stage==='done'?'Retake':'Begin')+' →</span></a>'
- +'</nav><p class="tfoot">'+(inprog?'<button id="restart" type="button" class="tlink">Start over from scene 1</button> · ':'')+'</p></div></div></section>'};
+ const line=V.corLine||'You have been standing outside the glass long enough. Step in.';
+ return '<section class="cor"><div class="cor-cols" aria-hidden="true"></div>'
+ +'<div class="cor-whispers" aria-label="Drifting thoughts">'+COR_WHISPERS.map(([w,l,tp,dl],i)=>'<button class="cor-w" type="button" data-corw="'+i+'" style="left:'+l+';top:'+tp+';animation-delay:'+dl+'">'+esc(w)+'</button>').join('')+'</div>'
+ +'<div class="cor-stage">'
+ +'<div class="cor-arch"><img src="img/g_neutral.jpg" alt="The Archivist"></div>'
+ +'<div><span class="cor-k">The Archive</span><h1 class="cor-title">You are not <em>random.</em></h1></div>'
+ +'<p class="cor-line" id="corLine">“'+esc(line)+'”</p>'
+ +'<nav class="cor-doors" aria-label="Chambers">'
+ +(real?'<a class="cor-blade done" href="#result"><span class="cor-num">✦</span><span class="cor-btxt"><b>Your Book · '+t.c+'</b><small>'+t.name+' · '+t.q+' quadra</small></span><span class="cor-go">Open</span></a>':'')
+ +'<button class="cor-blade" id="'+(inprog?'cont':'begin')+'" type="button"><span class="cor-num">I</span><span class="cor-btxt"><b>Cognitive Mind</b><small>'+(inprog?'Resume · Scene '+(st.i+1)+' of '+Q.length:real?'Socionics · Begin a fresh sitting':'Socionics · Model A · 50 reflections')+'</small></span><span class="cor-go">'+(inprog?'Resume':real?'Retake':'Enter')+'</span></button>'
+ +(ne.res?'<a class="cor-blade done" href="#naranjo"><span class="cor-num">✦</span><span class="cor-btxt"><b>Your Book · '+ne.res.top+'</b><small>'+esc(NAR.names[ne.res.top])+' · Naranjo subtype</small></span><span class="cor-go">Open</span></a>':'')
+ +'<a class="cor-blade" href="#enneagram"><span class="cor-num">II</span><span class="cor-btxt"><b>Hidden Passion</b><small>'+(ne.stage==='run'?'Resume · Scene '+(ne.asked.length+1):ne.stage==='done'?'Naranjo · Begin a fresh sitting':'Naranjo · 27 Subtypes · adaptive')+'</small></span><span class="cor-go">'+(ne.stage==='run'?'Resume':ne.stage==='done'?'Retake':'Enter')+'</span></a>'
+ +'</nav><div class="cor-foot">'+(inprog?'<button id="restart" type="button">Reset sitting</button>':'')+'<span>Tap a whisper, or choose a chamber</span></div></div></section>'};
 V.test=()=>st.order.length&&!st.done?'<section class="vn">'+VNBG+'<div class="vnui" id="quizbox"></div></section>':V.home();
 /* ---------- v37: Naranjo Enneagram test. Bayesian adaptive engine over 27 subtypes.
    Each answer updates a posterior over the 27 subtypes. Per person and per subtype, the engine also fits
@@ -2121,9 +2322,9 @@ function nrvRun(o,c,intro){rvClear(o);const at=(ms,f)=>o._t.push(setTimeout(f,ms
  if(intro){padFade(.02,.5);if(q2){q2.textContent='';at(2000,()=>rvType(o,q2,()=>at(2600,deal)))}else at(2600,deal)}else{if(q2)q2.textContent=q2.dataset.full;at(150,deal)}}
 V.enneagram=()=>{if(ne.stage==='run')return '<section class="vn nvn">'+VNBG+'<div class="vnui" id="nbox"></div></section>';
  const done=ne.stage==='done';
- return '<section class="vn nvn">'+VNBG+'<div class="vnui typed"><div class="vhud"><div><span class="vch">Door II · Naranjo Enneagram</span><span class="vsc">35 to 60 scenes · two choices each</span></div><div></div><a class="vbtn" href="#home" style="display:inline-flex;align-items:center;text-decoration:none">← Entrance</a></div><div class="vstage">'+guide('neutral')
- +'<div class="vchoices" role="group" aria-label="Options"><button class="vopt" type="button" id="nbegin" style="--d:0ms"><span class="vnum">I</span><span>'+(done?'Take it again':'Open the door')+'</span></button>'+(done?'<a class="vopt" href="#naranjo" style="--d:90ms;text-decoration:none"><span class="vnum">II</span><span>See my reading</span></a>':'<a class="vopt" href="#home" style="--d:90ms;text-decoration:none"><span class="vnum">II</span><span>Back to the entrance</span></a>')+'</div>'
- +'<div class="vdlg">'+orn()+'<span class="vname">The Archivist</span><p class="vtext">Behind this door: what drives you, and where you spend it. Nine passions, three instincts, twenty-seven subtypes.</p><span class="vhint">Go with the answer that feels true underneath, even if the other one sounds better. Every scene is chosen from your last answers, so it stops as soon as it knows.</span></div></div></div></section>'};
+ return '<section class="vn nvn">'+VNBG+'<div class="vnui typed"><div class="vhud"><div><span class="vch">Hidden Passion · Naranjo</span><span class="vsc">Adaptive · two choices per scene</span></div><div></div><a class="vbtn" href="#home" style="display:inline-flex;align-items:center;text-decoration:none">← Corridor</a></div><div class="vstage">'+guide('neutral')
+ +'<div class="vchoices" role="group" aria-label="Options"><button class="vopt" type="button" id="nbegin" style="--d:0ms"><span class="vnum">I</span><span>'+(done?'Begin a fresh sitting':'Sit across from me')+'</span></button>'+(done?'<a class="vopt" href="#naranjo" style="--d:90ms;text-decoration:none"><span class="vnum">II</span><span>Open your Book ('+ne.res.top+')</span></a>':'<a class="vopt" href="#home" style="--d:90ms;text-decoration:none"><span class="vnum">II</span><span>Return to the corridor</span></a>')+'</div>'
+ +'<div class="vdlg">'+orn()+'<span class="vname">The Archivist</span><p class="vtext">Nine passions. Three instincts. Twenty-seven masks people mistake for themselves. Answer for the person you are at three in the morning, not the one you introduce at dinner.</p></div></div></div></section>'};
 function nSubtitle(c){return 'Type '+c[2]+' · '+NTY[+c[2]]+' · '+NIN[c.slice(0,2)]}
 function nEndorse(){const F=[],Q={};for(let t=1;t<10;t++)F[t]={k:0,n:0};['SP','SO','SX'].forEach(q=>Q[q]={k:0,n:0});
  ne.asked.forEach((i,j)=>{const it=NIT[i];if(it[1]===5)return;const la=NL[it[2]],lb=NL[it[3]],pkA=ne.ans[j]===1;
@@ -2160,177 +2361,138 @@ function narNodeReadHTML(c,EN,t){const pct=Math.round((EN.fire[t]?EN.fire[t].r:.
  return '<div class="ue-nread-h"><b>Type '+t+' · '+NTY[t]+'</b><span>'+(isMe?'Root Passion · ':'')+pct+'% pull</span></div><p>'+esc(NPASS_DESC[t])+'</p>'}
 function narLifeList(c){const Pf=NAR.prof2[c],FL=NAR.facetL[c],vc=NAR.voice[c]||[];
  return [['♡','Love','In Love',Pf.love],['◈','Work','At Work',Pf.work],['✦','Growth','Path of Growth',Pf.growth],['⚡','Under Fire','When a raw nerve is hit',FL[0]],['◎','Inner Voice','The private script','“'+vc.join('”  “')+'”']]}
-function nLogData(){return ne.asked?{v:47,asked:ne.asked.map((i,j)=>({scene:NAR.scenes[NIT[i][0]],a:NL[NIT[i][2]].t,b:NL[NIT[i][3]].t,picked:ne.ans[j]?'a':'b',ms:ne.rt[j]})),talk:ne.talk||{},res:ne.res}:{v:47,note:'No answers yet'}}
-V.naranjo=()=>{if(V.nLog){const L=nLogData();return '<section class="vn ue">'+VNBG+'<div class="ue-in" style="padding-top:96px"><p class="ue-k">Answer Log</p><h2 class="ue-h2">Validation Export</h2><textarea readonly style="width:100%;min-height:60vh;background:#0d0a12;color:#e7dcf0;border:1px solid rgba(239,227,207,.2);border-radius:14px;padding:14px;font:12px/1.5 ui-monospace,monospace">'+esc(JSON.stringify(L,null,1))+'</textarea></div></section>'}
+/* ---------- v50: THE BOOK OF YOU — Unified 5-Chapter Monograph Shell ---------- */
+const BK_PAGES=[['I','Mirror'],['II','Anatomy'],['III','Shadow'],['IV','Life'],['V','Archive']];
+function bkShell(kind,page,prevBar,bodyHTML){
+ const p=Math.max(0,Math.min(4,page|0));
+ const tabs=BK_PAGES.map(([rm,lb],i)=>'<button type="button" class="bk-tab" data-bk="'+kind+'" data-bkp="'+i+'" aria-selected="'+(i===p)+'"><em>'+rm+'</em><span>'+lb+'</span></button>').join('');
+ const prevBtn=p>0?'<button type="button" data-bk="'+kind+'" data-bkp="'+(p-1)+'">← '+BK_PAGES[p-1][0]+' · '+BK_PAGES[p-1][1]+'</button>':'<span></span>';
+ const nextBtn=p<4?'<button type="button" class="next" data-bk="'+kind+'" data-bkp="'+(p+1)+'">'+BK_PAGES[p+1][0]+' · '+BK_PAGES[p+1][1]+' →</button>':'<a class="bk-btn-o" href="#home" style="min-height:38px;padding:0 14px;font-size:10px">Corridor</a>';
+ return '<section class="bk">'+prevBar+'<div class="bk-in">'
+  +'<nav class="bk-spine" aria-label="Chapters"><div class="bk-tabs" role="tablist">'+tabs+'</div></nav>'
+  +'<article class="bk-page" id="bkPage">'+bodyHTML+'</article>'
+  +'<footer class="bk-turn">'+prevBtn+nextBtn+'</footer></div></section>';
+}
+
+function bkAxis(l1,v1,l2,v2){
+ const leftW=v1>=v2,pos=leftW?Math.max(8,100-v1):Math.min(92,v2),fL=Math.min(50,pos),fW=Math.abs(pos-50);
+ return '<div class="bk-ax"><div class="bk-ax-top"><span class="'+(leftW?'w':'')+'">'+l1+'</span><em>'+Math.max(v1,v2)+'%</em><span class="'+(!leftW?'w':'')+'">'+l2+'</span></div>'
+  +'<div class="bk-ax-line"><i style="left:'+fL+'%;width:'+fW+'%"></i><u style="left:'+pos+'%"></u></div></div>';
+}
+
+function nLogData(){return ne.asked?{v:50,asked:ne.asked.map((i,j)=>({scene:NAR.scenes[NIT[i][0]],a:NL[NIT[i][2]].t,b:NL[NIT[i][3]].t,picked:ne.ans[j]?'a':'b',ms:ne.rt[j]})),talk:ne.talk||{},res:ne.res}:{v:50,note:'No answers yet'}}
+V.naranjo=()=>{if(V.nLog){const L=nLogData();return '<section class="bk"><div class="bk-in"><p class="bk-folio-k">Answer Log</p><h2 class="bk-folio-h">Validation Record</h2><hr class="bk-rule"><textarea readonly style="width:100%;min-height:60vh;background:#0b0910;color:#e7dcf0;border:1px solid var(--hair2);border-radius:3px;padding:14px;font:12px/1.5 ui-monospace,monospace">'+esc(JSON.stringify(L,null,1))+'</textarea></div></section>'}
  const R=nActiveRes();if(!R)return V.enneagram();
  const pv=R.pv,c=R.top,k=+c[2],I=c.slice(0,2),ct=NAR.ct.includes(c),Pf=NAR.prof2[c],Rh=NAR.rich[c],EN=nEnFor(R);
  const CEN=k===8||k===9||k===1?'Body':k<=4?'Heart':'Head',CEN_SUB={Body:'Gut',Heart:'Heart',Head:'Head'}[CEN];
  const INST_L={SP:'Self-Preservation',SO:'Social',SX:'One-to-One'}[I];
+ const page=Math.max(0,Math.min(4,V.nBookPage||0));V.nBookPage=page;
  const sigSel=(V.nSigNode>=1&&V.nSigNode<=9)?V.nSigNode:k;V.nSigNode=sigSel;
  const mythM=V.nMythMode||'truth';
  const lList=narLifeList(c),lTab=Math.max(0,Math.min(lList.length-1,V.nLifeTab||0));V.nLifeTab=lTab;
  const cStyle=V.nCardStyle||'arcana';
  const prevBar=pv?'<div class="ue-prev"><select class="ue-nprevsel" aria-label="Preview subtype">'+NCL.map(u=>'<option value="'+u+'"'+(u===c?' selected':'')+'>'+u+'</option>').join('')+'</select><a href="#home">Exit</a></div>':'';
-
- /* 4 Live Naranjo Clinical Axis Sliders (posterior-weighted on live run, subtype vector in preview) */
- const axAvg=idx=>{if(!pv&&R.p){let s=0;NCL.forEach(u=>{s+=(R.p[u]||0)*((NAR.rich[u]&&NAR.rich[u].ax)?NAR.rich[u].ax[idx]:0)});return s}return Rh.ax[idx]};
- const toPct=v=>Math.max(8,Math.min(92,Math.round((v+1)*50)));
- const ax1=toPct((axAvg(0)-axAvg(1))/2),ax2=toPct((axAvg(2)-axAvg(5))/2),ax3=toPct((axAvg(6)-axAvg(3))/2),ax4=toPct((axAvg(4)-axAvg(7))/2);
- const axes=[
-  ['Restraint',100-ax1,'Direct Force',ax1],
-  ['Autonomy',100-ax2,'Total Fusion',ax2],
-  ['Inner Refuge',100-ax3,'Public Stage',ax3],
-  ['Raw Gravity',100-ax4,'Reframing',ax4]
- ].map(([l1,v1,l2,v2])=>{
-  const leftW=v1>=v2,pos=leftW?Math.max(8,100-v1):Math.min(92,v2),fL=Math.min(50,pos),fW=Math.abs(pos-50);
-  return '<div class="ue-ax"><div class="ue-ax-lbl"><span class="'+(leftW?'win':'')+'">'+l1+'</span><em>'+Math.max(v1,v2)+'%</em><span class="'+(!leftW?'win':'')+'">'+l2+'</span></div>'
-   +'<div class="ue-ax-bar"><i style="left:'+fL+'%;width:'+fW+'%"></i><u style="left:'+pos+'%"></u></div></div>'}).join('');
-
- /* Summary Sheet UP FRONT */
  const p1Pct=R.p?Math.round((R.p[c]||0)*100):0,p2Pct=(R.p&&R.second)?Math.round((R.p[R.second]||0)*100):0;
- const pickOpt=(opts,idx)=>opts.map((w,i)=>(i===idx?'<b>'+w+'</b>':w)).join('<i>/</i>');
- const sumRows=[
-  ['Primary Nature','<b class="nat">'+esc(Rh.nature)+'</b>'],
-  ['Core Passion',pickOpt(['Anger','Pride','Vanity','Envy','Avarice','Fear','Gluttony','Lust','Sloth'],k-1)],
-  ['Instinctual Arena',pickOpt(['Survival','Social','One-to-One'],{SP:0,SO:1,SX:2}[I])],
-  ['Center of Gravity',pickOpt(['Body (Gut)','Heart (Image)','Head (Fear)'],{Body:0,Heart:1,Head:2}[CEN])],
-  ['Subtype Form',pickOpt(['Classic','Countertype'],ct?1:0)],
-  ['Core Fixation','<b>'+esc(Rh.fixation)+'</b>'],
-  ['Primary Defense','<b>'+esc(Rh.defense)+'</b>'],
-  ...(!pv&&R.p?[['Reading Clarity','<b class="nat">'+c+' '+p1Pct+'%</b><i>vs</i><b>'+(R.second||'-')+' '+(p2Pct<1?'<1%':p2Pct+'%')+'</b>']]:[])
- ].map(([k2,v2])=>'<div class="ue-sumrow"><span>'+k2+'</span><div class="ue-sumvals">'+v2+'</div></div>').join('');
- const summaryHTML='<section class="ue-sec"><div class="ue-sumbox"><div class="ue-sumhd"><b>Summary</b><span>'+c+' · '+esc(NAR.names[c])+'</span></div><div class="ue-sumlist">'+sumRows+'</div></div></section>';
-
- /* Archivist's Reading + Quotes that gave you away */
- let said=[];if(!pv&&ne.asked){const s=NCL.indexOf(c),seen=new Set();ne.asked.map((i,j)=>{const it=NIT[i];if(it[1]===5)return null;const l=NL[ne.ans[j]?it[2]:it[3]];return l&&l.c?{t:l.t,v:l.mu[s]+((it[1]===2||it[1]===4)?.2:0)}:null}).filter(x=>x&&x.v>=1).sort((a,b)=>b.v-a.v).forEach(x=>{if(said.length<3&&!seen.has(x.t)){seen.add(x.t);said.push(x.t)}})}
- const whoHTML='<section class="ue-sec" id="ns-who"><div class="ue-who">'+orn()+'<div class="ue-archv"><img src="img/g_neutral.jpg" alt="The Archivist"><div><b>The Archivist’s Reading</b><span>'+esc(NAR.names[c])+', unmasked</span></div></div>'
-  +Pf.read.map(p=>'<p>'+esc(p)+'</p>').join('')
-  +(said.length?'<div class="ue-nquotes"><p class="ue-k">The answers that gave you away</p>'+said.map(t=>'<blockquote>“'+esc(t)+'”</blockquote>').join('')+'</div>':'')
-  +'</div></section>';
-
- /* Passion Map (Interactive 9-Point Sigil + Ranked Chain + Clickable 9-Passion Grid + Clarity & Instinct Strip) */
- const ranked=[1,2,3,4,5,6,7,8,9].sort((a,b)=>(EN.fire[b]?EN.fire[b].r:0)-(EN.fire[a]?EN.fire[a].r:0));
- const chainHTML=ranked.map((t,i)=>'<b class="'+(t===k?'top':i>=7?'low':'')+'">'+t+'·'+NTY[t].slice(0,3)+'</b>'+(i<8?'<span>›</span>':'')).join('');
- const fn9HTML=[1,2,3,4,5,6,7,8,9].map(t=>{const pct=Math.round((EN.fire[t]?EN.fire[t].r:.2)*100);
-  return '<button type="button" class="ue-fnb" data-nsig="'+t+'" aria-selected="'+(t===sigSel)+'"><div class="ue-fnb-t"><span>'+t+'<small>'+NTY[t].slice(0,5)+'</small></span><em>'+pct+'%</em></div><div class="ue-fnb-bar"><i style="width:'+pct+'%"></i></div></button>'}).join('');
- const top3=(!pv&&R.rank&&R.p)?R.rank.slice(0,3).map(x=>[x,Math.round((R.p[x]||0)*100)]):[];
- const standoutHTML='<div class="ue-standout"><div class="ue-so-hd">'+(top3.length?'Posterior Separation · '+R.n+' Scenes':'Instinctual Focus')+'</div>'
-  +(top3.length?'<div class="ue-ngap">'+top3.map(([x,pct],idx)=>'<div class="ue-ngrow'+(idx===0?' win':'')+'"><span>'+x+'</span><i><b style="width:'+Math.max(3,pct)+'%"></b></i><em>'+(pct<1?'<1%':pct+'%')+'</em></div>').join('')+'</div>':'')
-  +'<div class="ue-ninst">'+['SP','SO','SX'].map(q=>{const pct=Math.max(8,Math.round(EN.inst[q].r*100));return '<div class="ue-nic'+(q===I?' me':'')+'"><b>'+q+'</b><small>'+({SP:'Survival',SO:'Social',SX:'One-to-One'}[q])+'</small><i><s style="width:'+pct+'%"></s></i></div>'}).join('')+'</div></div>';
-
- /* 4 Pillars of Neurosis (matching Door I's 4-Block glass architecture) */
- const FL=NAR.facetL[c];
- const blocksHTML='<div class="ue-blocks">'
-  +'<div class="ue-blk is-ego"><div class="ue-blk-hd"><b>The Motor</b><span>Core drive</span></div><div class="ue-blk-pair"><div class="ue-slot"><div class="ue-slot-t"><code>'+c+'</code><em>'+NTY[k]+'</em></div><b>Passion in '+I+'</b><span>'+esc(Rh.pi)+'</span></div><div class="ue-slot"><div class="ue-slot-t"><code>NEED</code><em>Root</em></div><b>Neurotic Need</b><span>'+esc(Rh.need)+'</span></div></div></div>'
-  +'<div class="ue-blk is-sego"><div class="ue-blk-hd"><b>The Armor</b><span>Mask &amp; wound</span></div><div class="ue-blk-pair"><div class="ue-slot"><div class="ue-slot-t"><code>I</code><em>Reflex</em></div><b>When Cornered</b><span>'+esc(FL[0])+'</span></div><div class="ue-slot is-polr"><div class="ue-slot-t"><code>II</code><em>Hidden</em></div><b>What You Hide</b><span>'+esc(Rh.hides)+'</span></div></div></div>'
-  +'<div class="ue-blk is-sid"><div class="ue-blk-hd"><b>The Hunger</b><span>What pulls you</span></div><div class="ue-blk-pair"><div class="ue-slot"><div class="ue-slot-t"><code>III</code><em>Longing</em></div><b>Secret Hunger</b><span>'+esc(FL[2])+'</span></div><div class="ue-slot"><div class="ue-slot-t"><code>FIX</code><em>Illusion</em></div><b>Core Fixation</b><span>'+esc(Rh.fixation)+'</span></div></div></div>'
-  +'<div class="ue-blk is-id"><div class="ue-blk-hd"><b>Under Strain</b><span>Collapse &amp; tell</span></div><div class="ue-blk-pair"><div class="ue-slot"><div class="ue-slot-t"><code>IV</code><em>Stress</em></div><b>Under Overwhelm</b><span>'+esc(FL[3])+'</span></div><div class="ue-slot"><div class="ue-slot-t"><code>SEEN</code><em>Surface</em></div><b>First Impression</b><span>'+esc(Pf.seen.slice(0,2).join(' '))+'</span></div></div></div>'
-  +'</div>';
-
- /* Beyond the Stereotype (Borderless Toggle) + Notable Naranjo Exemplars (Horizontal Swipe Carousel) */
- const figRail='<div class="ue-rail-hd"><p class="ue-k">Notable '+c+' Archetypes</p><span>Swipe →</span></div><div class="ue-hscroll">'
-  +Rh.figures.map(([n,rl,ds])=>'<article class="ue-figcard"><span class="ue-fig-bg" aria-hidden="true">'+esc(n[0])+'</span><span class="ue-fig-role">'+esc(rl)+'</span><b>'+esc(n)+'</b><p>'+esc(ds)+'</p></article>').join('')+'</div>';
-
- /* <CODE> SHADOW (Cinematic Crimson Horizontal Swipe Deck) */
- const shList=[
-  ['01 · '+Pf.trap[0][0],Pf.trap[0][0],Pf.trap[0][1]],
-  ['02 · '+Pf.trap[1][0],Pf.trap[1][0],Pf.trap[1][1]],
-  ['03 · Hidden Truth','What stays locked',FL[1]],
-  ['04 · Under Overwhelm','When pressure cracks',FL[3]]
- ];
- const shCards=shList.map(([n,h,p])=>'<article class="ue-shcard"><span class="ue-sh-num">'+esc(n)+'</span><h3>'+esc(h)+'</h3><p>'+esc(p)+'</p></article>').join('');
-
- /* In Real Life (Interactive Pill-Tab Spotlight) */
- const curLife=lList[lTab];
- const lifeTabs=lList.map(([ic,lb],i)=>'<button type="button" class="ue-ltab" data-nltab="'+i+'" aria-selected="'+(i===lTab)+'"><span aria-hidden="true">'+ic+'</span>'+esc(lb)+'</button>').join('');
- const lifeSpot='<div class="ue-lspot" id="ueNarLifeSpot"><span class="ue-lspot-k">'+esc(curLife[1])+'</span><h3>'+esc(curLife[2])+'</h3><p>'+esc(curLife[3])+'</p></div>';
-
- /* Closest Lookalikes (.ue-alts) + Collapsible 27-Subtype Technical Vault */
  const sk=(a,b)=>NAR.split[[a,b].sort().join('|')];
- const look=[...new Set([...(R.rank?R.rank.slice(1,4):[]),...(NPART[c]||[])])].slice(0,3);
- const altRows=look.map(x=>{const pct=R.p?Math.round((R.p[x]||0)*100):null;
-  return '<article class="ue-alt"><div class="ue-alt-top"><img src="img/nar_'+x+'.jpg" alt="'+x+'"><div><b>'+x+'</b><span>'+esc(NAR.names[x])+'</span></div>'+(pct!=null?'<em>'+(pct<1?'<1%':pct+'%')+'</em>':'')+'</div>'
-   +'<p>'+esc(sk(c,x)||nSib(c,x))+'</p></article>'}).join('');
- const all27=(!pv&&R.rank&&R.p)?'<h4>All 27 Subtypes (Posterior)</h4><p class="ue-all">'+R.rank.map(x=>'<span'+(x===c?' class="me"':'')+'>'+x+' '+Math.round((R.p[x]||0)*100)+'%</span>').join('')+'</p>':'';
- const fireRows=[1,2,3,4,5,6,7,8,9].map(t=>{const pct=Math.round((EN.fire[t]?EN.fire[t].r:.2)*100);
-  return '<tr'+(t===k?' class="off"':'')+'><td>'+t+'</td><td>'+NTY[t]+'</td><td class="tp">'+(t===8||t===9||t===1?'Body':t<=4?'Heart':'Head')+'</td><td><i class="nb"><b style="width:'+pct+'%"></b></i><span class="mono">'+pct+'%</span></td></tr>'}).join('');
- let soc='';try{if(st.done&&st.top){const t=T[st.top];soc='<section class="ue-sec"><div class="ue-sumbox" style="padding:20px 22px"><p class="ue-k">Combined Reading</p><h3 style="margin:6px 0 8px;font:500 26px/1.1 \'Cormorant Garamond\',Georgia,serif;color:var(--iv)">'+t.c+' + '+c+'</h3><p style="font:400 14.5px/1.62 Inter,sans-serif;color:#dfd6ec">Your Socionics type is <b>'+t.c+'</b> ('+esc(t.name)+'), which describes how you process information. <b>'+c+'</b> ('+esc(NAR.names[c])+') describes the Naranjo passion driving you underneath, separated from your cognitive style.</p></div></section>'}}catch(e){}
- const badge1=pv?'Archetype Preview':(R.lab==='clear'?p1Pct+'% match · Clear':R.lab==='lean'?'Close to '+R.second:R.lab==='type'?'Type '+k+' clear':'Split reading');
+ const FL=NAR.facetL[c];
+ let body='';
 
- return '<section class="vn ue">'+VNBG+prevBar+'<div class="ue-in">'
-  /* 1. HERO */
-  +'<header class="ue-hero">'
-  +'<div class="ue-avwrap"><div class="ue-avcard tilt"><img src="img/nar_'+c+'.jpg" alt="'+c+', '+esc(NAR.names[c])+'"></div><div class="ue-avtag"><span>Type '+k+' · '+CEN_SUB+' Center</span>'+(ct?'<b>Countertype</b>':'<b>'+esc(NTY[k])+'</b>')+'</div></div>'
-  +'<div class="ue-id">'
-  +'<div class="ue-id-top"><h1 class="r9code">'+c+'</h1><span class="ue-nick">'+esc(NAR.names[c])+'</span></div>'
-  +'<div class="ue-badges">'+(ct?'<span class="ue-pill is-hi"><b>Countertype</b></span>':'')+'<span class="ue-pill"><b>'+esc(NTY[k])+'</b> · '+INST_L+'</span><span class="ue-pill"><b>'+esc(badge1)+'</b></span></div>'
-  +'<p class="ue-oneliner">'+esc(Rh.tagline)+'</p>'
-  +'<div class="ue-axes">'+axes+'</div>'
-  +'<div class="ue-hact"><button class="ue-btn-g" id="nGoCard" type="button">Get your card</button>'+(!pv?'<button class="ue-link" id="nreplay" type="button">Replay reveal</button>':'<a class="ue-link" href="#enneagram">Take the test</a>')+'</div>'
-  +'</div></header>'
-
-  /* 2. SUMMARY UP FRONT */
-  +summaryHTML
-
-  /* 3. THE ARCHIVIST'S READING */
-  +whoHTML
-
-  /* 4. YOUR PASSION MAP */
-  +'<section class="ue-sec" id="ns-map">'
-  +'<p class="ue-k">Your Passion Map</p><h2 class="ue-h2">The nine fires vs. typical '+c+'</h2>'
-  +'<div class="ue-mapgrid">'
-  +'<div class="ue-sigbox"><div id="ueNarSigSvg">'+buildNarSigilSVG(c,EN,sigSel)+'</div><div class="ue-sigleg"><span><i class="ly"></i>'+(pv?c:'You')+'</span><span><i class="lt"></i>Typical '+c+'</span></div></div>'
-  +'<div class="ue-stackbox">'
-  +'<div class="ue-chain"><span class="ue-chain-k">'+(pv?'Typical passion order':'Your personal passion order')+'</span><div class="ue-chain-seq">'+chainHTML+'</div></div>'
-  +'<div class="ue-fn9">'+fn9HTML+'</div>'
-  +'<div class="ue-nread" id="ueNarNread">'+narNodeReadHTML(c,EN,sigSel)+'</div>'
-  +'</div></div>'+standoutHTML+'</section>'
-
-  /* 5. THE 4 PILLARS OF YOUR NEUROSIS */
-  +'<section class="ue-sec">'
-  +'<p class="ue-k">Naranjo Character Structure</p><h2 class="ue-h2">The 4 pillars of '+c+'</h2>'
-  +blocksHTML+'</section>'
-
-  /* 6. BEYOND THE STEREOTYPE + NOTABLE NARANJO ARCHETYPES */
-  +'<section class="ue-sec">'
-  +'<p class="ue-k">Myth &amp; Reality</p><h2 class="ue-h2">Beyond the stereotype</h2>'
-  +'<div class="ue-myth-bar" role="group"><button type="button" class="ue-mtab" data-nmyth="truth" aria-pressed="'+(mythM==='truth')+'">The Truth</button><button type="button" class="ue-mtab" data-nmyth="myth" aria-pressed="'+(mythM==='myth')+'">The Stereotype</button></div>'
-  +'<div class="ue-myth-stage'+(mythM==='myth'?' is-myth':'')+'" id="ueNarMythStage"><p>'+esc(mythM==='myth'?Pf.myth[0]:Pf.myth[1])+'</p></div>'
-  +figRail+'</section>'
-
-  /* 7. <CODE> SHADOW (Cinematic Crimson Swipe Deck) */
-  +'<section class="ue-sec">'
-  +'<div class="ue-sh-hero"><h2 class="ue-sh-title">'+c+' <span>Shadow</span></h2><span style="font:500 11.5px Inter,sans-serif;color:var(--mu2)">Swipe →</span></div>'
-  +'<div class="ue-hscroll">'+shCards+'</div>'
-  +'</section>'
-
-  /* 8. IN REAL LIFE (Interactive Pill-Tab Spotlight) */
-  +'<section class="ue-sec">'
-  +'<p class="ue-k">In Real Life</p><h2 class="ue-h2">How '+c+' moves through the world</h2>'
-  +'<div class="ue-ltabs" role="tablist">'+lifeTabs+'</div>'
-  +lifeSpot+'</section>'
-
-  /* 9. COLLECTOR CARD STUDIO (9:16 PNG) */
-  +'<section class="ue-sec" id="ncard">'
-  +'<p class="ue-k">Collector Card · 9:16 PNG</p><h2 class="ue-h2">Your Naranjo Artifact</h2>'
-  +'<div class="ue-studio"><div class="ue-cprev"><img id="narCardImg" alt="Your UnlockedEgo Naranjo Card"></div>'
-  +'<div><div class="ue-ctog" role="group"><button type="button" class="ue-cmode" data-ncstyle="arcana" aria-pressed="'+(cStyle==='arcana')+'">Sigil Card</button><button type="button" class="ue-cmode" data-ncstyle="quote" aria-pressed="'+(cStyle==='quote')+'">Quote Card</button></div>'
-  +'<div class="ue-st-acts"><button class="ue-btn-g" id="nSaveCard" type="button">Save 9:16 PNG</button><button class="ue-btn-o" id="nShareCard" type="button">Share</button></div>'
-  +'</div></div></section>'
-
-  +soc
-  /* 10. CLOSEST LOOKALIKES + TECHNICAL VAULT */
-  +'<section class="ue-sec">'
-  +'<p class="ue-k">Other Subtypes You Resemble</p><h2 class="ue-h2">Closest lookalikes</h2>'
-  +'<div class="ue-alts">'+altRows+'</div>'
-  +'<details class="ue-vault"><summary>Full 9-Passion Breakdown'+(all27?' &amp; All 27 Subtypes':'')+'</summary><div class="ue-vin">'
-  +'<p>'+c+' · '+esc(NAR.names[c])+' · Type '+k+' ('+NTY[k]+') · '+INST_L+(ct?' · Countertype':'')+'</p>'
-  +'<h4>Nine passions measured</h4><div class="ue-tw"><table><thead><tr><th>#</th><th>Passion</th><th class="tp">Center</th><th>Pull</th></tr></thead><tbody>'+fireRows+'</tbody></table></div>'
-  +all27+'</div></details>'
-  +(!pv&&ne.res&&nTalkLine()?'<p style="margin-top:20px;font:italic 500 18px/1.45 \'Cormorant Garamond\',Georgia,serif;color:var(--li)">“'+esc(nTalkLine())+'”</p>':'')
-  +(!pv&&ne.res?'<p class="nr-logp"><button class="nr-logb" id="nlog" type="button">Copy my answers for the team</button></p>':'')
-  +'<nav class="ue-foot"><a class="tdoor" href="#test"><span class="vnum">I</span><span class="tdt"><b>Socionics test</b><small>Cognitive functions &amp; Model A</small></span><span class="tgo">Open</span></a>'+(pv&&!ne.res?'<a class="tdoor" href="#enneagram"><span class="vnum">II</span><span class="tdt"><b>Take Enneagram</b><small>Naranjo’s 27 subtypes</small></span><span class="tgo">Open</span></a>':'<button class="tdoor" id="nretake" type="button"><span class="vnum">↺</span><span class="tdt"><b>Retake Enneagram</b><small>Fresh adaptive run</small></span><span class="tgo">Go</span></button>')+'</nav>'
-  +'</section></div></section>'};
+ if(page===0){
+  /* PAGE I · MIRROR */
+  const axAvg=idx=>{if(!pv&&R.p){let s=0;NCL.forEach(u=>{s+=(R.p[u]||0)*((NAR.rich[u]&&NAR.rich[u].ax)?NAR.rich[u].ax[idx]:0)});return s}return Rh.ax[idx]};
+  const toPct=v=>Math.max(8,Math.min(92,Math.round((v+1)*50)));
+  const ax1=toPct((axAvg(0)-axAvg(1))/2),ax2=toPct((axAvg(2)-axAvg(5))/2),ax3=toPct((axAvg(6)-axAvg(3))/2),ax4=toPct((axAvg(4)-axAvg(7))/2);
+  const axes=bkAxis('Restraint',100-ax1,'Direct Force',ax1)+bkAxis('Autonomy',100-ax2,'Total Fusion',ax2)+bkAxis('Inner Refuge',100-ax3,'Public Stage',ax3)+bkAxis('Raw Gravity',100-ax4,'Reframing',ax4);
+  const pickOpt=(opts,idx)=>opts.map((w,i)=>(i===idx?'<b>'+w+'</b>':w)).join('<i>/</i>');
+  const ledger=[
+   ['Primary Nature','<b class="g">'+esc(Rh.nature)+'</b>'],
+   ['Passion',pickOpt(['Anger','Pride','Vanity','Envy','Avarice','Fear','Gluttony','Lust','Sloth'],k-1)],
+   ['Instinct',pickOpt(['Survival','Social','One-to-One'],{SP:0,SO:1,SX:2}[I])],
+   ['Center',pickOpt(['Body','Heart','Head'],{Body:0,Heart:1,Head:2}[CEN])],
+   ['Form',pickOpt(['Classic','Countertype'],ct?1:0)],
+   ['Fixation','<b>'+esc(Rh.fixation)+'</b>'],
+   ['Defense','<b>'+esc(Rh.defense)+'</b>'],
+   ...(!pv&&R.p?[['Clarity','<b class="g">'+c+' '+p1Pct+'%</b><i>vs</i><b>'+(R.second||'-')+' '+(p2Pct<1?'<1%':p2Pct+'%')+'</b>']]:[])
+  ].map(([k2,v2])=>'<div class="bk-lrow"><span>'+k2+'</span><div>'+v2+'</div></div>').join('');
+  let said=[];if(!pv&&ne.asked){const s=NCL.indexOf(c),seen=new Set();ne.asked.map((i,j)=>{const it=NIT[i];if(it[1]===5)return null;const l=NL[ne.ans[j]?it[2]:it[3]];return l&&l.c?{t:l.t,v:l.mu[s]+((it[1]===2||it[1]===4)?.2:0)}:null}).filter(x=>x&&x.v>=1).sort((a,b)=>b.v-a.v).forEach(x=>{if(said.length<3&&!seen.has(x.t)){seen.add(x.t);said.push(x.t)}})}
+  body='<div class="bk-mirror">'
+   +'<div class="bk-arch"><img src="img/nar_'+c+'.jpg" alt="'+c+', '+esc(NAR.names[c])+'"></div>'
+   +'<div class="bk-meta"><span>Type '+k+' · '+CEN_SUB+'</span><i>·</i><span>'+esc(NTY[k])+'</span><i>·</i><span>'+(ct?'Countertype':INST_L)+'</span>'+(!pv?'<i>·</i><span>'+p1Pct+'% match</span>':'')+'</div>'
+   +'<h1 class="bk-code r9code">'+c+'</h1>'
+   +'<div class="bk-title">'+esc(NAR.names[c])+'</div>'
+   +'<p class="bk-epi">“'+esc(Rh.tagline)+'”</p>'
+   +'<div class="bk-axes">'+axes+'</div></div>'
+   +'<div class="bk-ledger" style="margin-top:18px">'+ledger+'</div>'
+   +'<hr class="bk-rule-c">'
+   +'<div class="bk-letter">'+orn()+'<div class="bk-letter-hd"><img src="img/g_neutral.jpg" alt="The Archivist"><div><b>The Archivist’s Note</b><span>'+esc(NAR.names[c])+', unmasked</span></div></div>'
+   +Pf.read.map(p=>'<p>'+esc(p)+'</p>').join('')
+   +(said.length?'<div class="bk-quotes"><span class="bk-folio-k">What gave you away</span>'+said.map(t=>'<blockquote>“'+esc(t)+'”</blockquote>').join('')+'</div>':'')
+   +'</div>';
+ } else if(page===1){
+  /* PAGE II · ANATOMY */
+  const nodes=[1,2,3,4,5,6,7,8,9].map(t=>{const pct=Math.round((EN.fire[t]?EN.fire[t].r:.2)*100);
+   return '<button type="button" class="bk-nb" data-nsig="'+t+'" aria-selected="'+(t===sigSel)+'"><b>'+t+' · '+NTY[t].slice(0,4).toUpperCase()+'</b><small>'+pct+'%</small></button>'}).join('');
+  const top3=(!pv&&R.rank&&R.p)?R.rank.slice(0,3).map(x=>[x,Math.round((R.p[x]||0)*100)]):[];
+  const sepHTML=top3.length?'<div style="margin-top:22px"><span class="bk-folio-k">Posterior Separation · '+R.n+' Scenes</span><div class="bk-ledger" style="margin-top:10px">'+top3.map(([x,pct],idx)=>'<div class="bk-lrow"><span>'+(idx===0?'<b>'+x+'</b> · '+esc(NAR.names[x]):x+' · '+esc(NAR.names[x]))+'</span><div><b class="'+(idx===0?'g':'')+'">'+(pct<1?'<1%':pct+'%')+'</b></div></div>').join('')+'</div></div>':'';
+  body='<span class="bk-folio-k">Chapter II · Inner Architecture</span><h2 class="bk-folio-h">The nine fires of <em>'+c+'</em></h2>'
+   +'<div class="bk-sig-stage"><div class="bk-sig-wrap" id="ueNarSigSvg">'+buildNarSigilSVG(c,EN,sigSel)+'</div>'
+   +'<div class="bk-nodes">'+nodes+'</div>'
+   +'<div class="bk-nread" id="ueNarNread">'+narNodeReadHTML(c,EN,sigSel)+'</div></div>'
+   +sepHTML+'<hr class="bk-rule">'
+   +'<span class="bk-folio-k">Character Structure</span><h2 class="bk-folio-h" style="margin-bottom:16px">The four pillars</h2>'
+   +'<div class="bk-pillars">'
+   +'<div class="bk-pil"><div class="bk-pil-hd"><b>I · The Motor</b><span>'+esc(NTY[k])+' in '+I+'</span></div><div class="bk-pil-grid"><div class="bk-pitem"><b>Passion in Instinct</b><p>'+esc(Rh.pi)+'</p></div><div class="bk-pitem"><b>Core Neurotic Need</b><p>'+esc(Rh.need)+'</p></div></div></div>'
+   +'<div class="bk-pil rose"><div class="bk-pil-hd"><b>II · The Armor</b><span>Mask &amp; wound</span></div><div class="bk-pil-grid"><div class="bk-pitem"><b>When Cornered</b><p>'+esc(FL[0])+'</p></div><div class="bk-pitem"><b>What You Hide</b><p>'+esc(Rh.hides)+'</p></div></div></div>'
+   +'<div class="bk-pil ame"><div class="bk-pil-hd"><b>III · The Hunger</b><span>What pulls you</span></div><div class="bk-pil-grid"><div class="bk-pitem"><b>Secret Longing</b><p>'+esc(FL[2])+'</p></div><div class="bk-pitem"><b>Core Fixation</b><p>'+esc(Rh.fixation)+'</p></div></div></div>'
+   +'<div class="bk-pil"><div class="bk-pil-hd"><b>IV · Under Strain</b><span>Collapse &amp; tell</span></div><div class="bk-pil-grid"><div class="bk-pitem"><b>Under Overwhelm</b><p>'+esc(FL[3])+'</p></div><div class="bk-pitem"><b>First Impression</b><p>'+esc(Pf.seen.slice(0,2).join(' '))+'</p></div></div></div>'
+   +'</div>';
+ } else if(page===2){
+  /* PAGE III · SHADOW */
+  const shList=[['01 · Trap',Pf.trap[0][0],Pf.trap[0][1]],['02 · Trap',Pf.trap[1][0],Pf.trap[1][1]],['03 · Locked Room','What stays unseen',FL[1]],['04 · Collapse','When pressure cracks',FL[3]]];
+  body='<span class="bk-folio-k">Chapter III · Beyond the Surface</span><h2 class="bk-folio-h">'+c+' <em>Shadow</em></h2>'
+   +'<div class="bk-mtog" role="group"><button type="button" class="bk-mtab" data-nmyth="truth" aria-pressed="'+(mythM==='truth')+'">The Truth</button><button type="button" class="bk-mtab" data-nmyth="myth" aria-pressed="'+(mythM==='myth')+'">The Cliché</button></div>'
+   +'<div class="bk-mstage'+(mythM==='myth'?' is-myth':'')+'" id="ueNarMythStage"><p>'+esc(mythM==='myth'?Pf.myth[0]:Pf.myth[1])+'</p></div>'
+   +'<hr class="bk-rule">'
+   +'<div style="display:flex;justify-content:space-between;align-items:baseline"><span class="bk-folio-k">The Shadow Folio</span><span style="font:400 11.5px Inter,sans-serif;color:var(--mute)">Swipe →</span></div>'
+   +'<div class="bk-deck">'+shList.map(([n,h,p])=>'<article class="bk-sh"><em>'+esc(n)+'</em><h3>'+esc(h)+'</h3><p>'+esc(p)+'</p></article>').join('')+'</div>'
+   +'<hr class="bk-rule">'
+   +'<div style="display:flex;justify-content:space-between;align-items:baseline"><span class="bk-folio-k">Notable '+c+' Archetypes</span><span style="font:400 11.5px Inter,sans-serif;color:var(--mute)">Swipe →</span></div>'
+   +'<div class="bk-deck">'+Rh.figures.map(([n,rl,ds])=>'<article class="bk-fig"><i class="bk-fig-bg" aria-hidden="true">'+esc(n[0])+'</i><span>'+esc(rl)+'</span><b>'+esc(n)+'</b><p>'+esc(ds)+'</p></article>').join('')+'</div>';
+ } else if(page===3){
+  /* PAGE IV · LIFE */
+  const cur=lList[lTab];
+  let bridge='';try{if(st.done&&st.top){const t=T[st.top];bridge='<hr class="bk-rule"><span class="bk-folio-k">Two Books, One Mind</span><h3 style="margin:8px 0 10px;font:italic 400 28px/1.1 \'Cormorant Garamond\',Georgia,serif;color:var(--bone)">'+t.c+' + '+c+'</h3><p style="margin:0;font:400 15px/1.76 Inter,sans-serif;color:#d9cfe6">Socionics maps how your mind handles information (<b>'+t.c+'</b>, '+esc(t.name)+'). Naranjo maps the emotional passion driving you underneath (<b>'+c+'</b>, '+esc(NAR.names[c])+'), separated cleanly from cognitive style.</p>'}}catch(e){}
+  body='<span class="bk-folio-k">Chapter IV · In Motion</span><h2 class="bk-folio-h">How <em>'+c+'</em> moves through the world</h2>'
+   +'<div class="bk-ltabs" role="tablist">'+lList.map(([ic,lb],i)=>'<button type="button" class="bk-ltab" data-nltab="'+i+'" aria-selected="'+(i===lTab)+'">'+esc(lb)+'</button>').join('')+'</div>'
+   +'<div class="bk-lbody" id="ueNarLifeSpot"><span class="bk-folio-k">'+esc(cur[1])+'</span><h3>'+esc(cur[2])+'</h3><p>'+esc(cur[3])+'</p></div>'
+   +(ct?'<hr class="bk-rule"><span class="bk-folio-k">Countertype Note</span><p style="margin:10px 0 0;font:400 15px/1.75 Inter,sans-serif;color:#d6cce2">'+c+' runs against the usual textbook picture of Type '+k+'. The same root passion drives it, aimed in a direction that hides it in plain sight.</p>':'')
+   +bridge;
+ } else {
+  /* PAGE V · ARCHIVE (Lookalikes + 9:16 Artifact + Technical Vault) */
+  const look=[...new Set([...(R.rank?R.rank.slice(1,4):[]),...(NPART[c]||[])])].slice(0,4);
+  const lookHTML=look.map(x=>{const pct=R.p?Math.round((R.p[x]||0)*100):null;
+   return '<div class="bk-look"><img src="img/nar_'+x+'.jpg" alt="'+x+'"><div><div class="bk-look-hd"><div><b>'+x+'</b><span>'+esc(NAR.names[x])+'</span></div>'+(pct!=null?'<em>'+(pct<1?'<1%':pct+'%')+'</em>':'')+'</div><p>'+esc(sk(c,x)||nSib(c,x))+'</p></div></div>'}).join('');
+  const fireRows=[1,2,3,4,5,6,7,8,9].map(t=>{const pct=Math.round((EN.fire[t]?EN.fire[t].r:.2)*100);return '<tr'+(t===k?' class="off"':'')+'><td>'+t+'</td><td>'+NTY[t]+'</td><td class="tp">'+(t===8||t===9||t===1?'Body':t<=4?'Heart':'Head')+'</td><td><i class="nb"><b style="width:'+pct+'%"></b></i><span class="mono">'+pct+'%</span></td></tr>'}).join('');
+  const all27=(!pv&&R.rank&&R.p)?'<h4>All 27 Subtypes (Posterior)</h4><p class="ue-all">'+R.rank.map(x=>'<span'+(x===c?' class="me"':'')+'>'+x+' '+Math.round((R.p[x]||0)*100)+'%</span>').join('')+'</p>':'';
+  body='<span class="bk-folio-k">Chapter V · The Record</span><h2 class="bk-folio-h">Closest <em>lookalikes</em></h2>'
+   +'<div class="bk-looks" style="margin-top:14px">'+lookHTML+'</div>'
+   +'<hr class="bk-rule">'
+   +'<span class="bk-folio-k" id="ncard">9:16 Monograph Plate</span><h2 class="bk-folio-h" style="margin-bottom:6px">Your Collector Artifact</h2>'
+   +'<div class="bk-art"><div class="bk-art-prev"><img id="narCardImg" alt="Your UnlockedEgo Artifact"></div>'
+   +'<div class="bk-art-ctrl"><div class="bk-mtog" style="margin:0"><button type="button" class="bk-mtab" data-ncstyle="arcana" aria-pressed="'+(cStyle==='arcana')+'">Sigil Plate</button><button type="button" class="bk-mtab" data-ncstyle="quote" aria-pressed="'+(cStyle==='quote')+'">Quote Plate</button></div>'
+   +'<div class="bk-art-acts"><button class="bk-btn-g" id="nSaveCard" type="button">Save PNG</button><button class="bk-btn-o" id="nShareCard" type="button">Share</button></div>'
+   +(!pv?'<button class="bk-btn-o" id="nreplay" type="button">Replay Reveal</button>':'')
+   +'</div></div>'
+   +'<details class="ue-vault" style="margin-top:26px"><summary>Full 9-Passion Breakdown'+(all27?' &amp; All 27 Subtypes':'')+'</summary><div class="ue-vin">'
+   +'<div class="ue-tw"><table><thead><tr><th>#</th><th>Passion</th><th class="tp">Center</th><th>Pull</th></tr></thead><tbody>'+fireRows+'</tbody></table></div>'+all27+'</div></details>'
+   +(!pv&&ne.res&&nTalkLine()?'<p style="margin-top:18px;font:italic 400 18px/1.45 \'Cormorant Garamond\',Georgia,serif;color:var(--gold)">“'+esc(nTalkLine())+'”</p>':'')
+   +(!pv&&ne.res?'<p class="nr-logp"><button class="nr-logb" id="nlog" type="button">Copy my answers for the team</button></p>':'')
+   +'<div class="cor-doors" style="margin-top:24px"><a class="cor-blade" href="#test"><span class="cor-num">I</span><span class="cor-btxt"><b>Cognitive Mind</b><small>Socionics · Model A · 50 reflections</small></span><span class="cor-go">Enter</span></a>'
+   +(pv&&!ne.res?'<a class="cor-blade" href="#enneagram"><span class="cor-num">II</span><span class="cor-btxt"><b>Hidden Passion</b><small>Take the adaptive Naranjo sitting</small></span><span class="cor-go">Enter</span></a>':'<button class="cor-blade" id="nretake" type="button"><span class="cor-num">↺</span><span class="cor-btxt"><b>Retake Sitting</b><small>Begin a fresh Naranjo reading</small></span><span class="cor-go">Begin</span></button>')
+   +'</div>';
+ }
+ return bkShell('nar',page,prevBar,body);
+};
 
 /* ---------- v47: 1080x1920 Naranjo Collector Card Canvas Renderer ---------- */
 function drawCanvasNarSigil(x,cx,cy,R,c,EN){const k=+c[2],ord=[9,1,2,3,4,5,6,7,8];
@@ -2393,7 +2555,7 @@ function drawNaranjoCard(img,style){
  x.textAlign='right';x.fillStyle='#f6eedf';x.font='600 24px Cinzel, Georgia, serif';x.fillText('UNLOCKEDEGO.COM',994,1824);
  return cv}
 function narCardCanvas(cb,style){const R=nActiveRes();if(!R)return;const s=style||V.nCardStyle||'arcana',c=R.top;
- const go=()=>{const el=document.querySelector('.ue-avcard img');
+ const go=()=>{const el=document.querySelector('.bk-arch img,.ue-avcard img');
   if(el&&el.complete&&el.naturalWidth){try{const cv=drawNaranjoCard(el,s);cv.toDataURL();return cb(cv)}catch(e){}}
   const im=new Image();im.onload=()=>{try{const cv=drawNaranjoCard(im,s);cv.toDataURL();cb(cv)}catch(e){cb(drawNaranjoCard(null,s))}};im.onerror=()=>cb(drawNaranjoCard(null,s));im.src='img/nar_'+c+'.jpg'};
  (document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve()).then(go,go)}
@@ -2401,17 +2563,23 @@ function narCardPreview(){const el=$('#narCardImg');if(!el||!nActiveRes())return
 function saveNarCard(){const R=nActiveRes();if(!R)return;const c=R.top,s=V.nCardStyle||'arcana';narCardCanvas(cv=>cv&&cv.toBlob(b=>{const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='unlockedego-'+c+'-'+s+'.png';document.body.append(a);a.click();a.remove();toast('Card saved (9:16 PNG)')},'image/png'),s)}
 function shareNarCard(){const R=nActiveRes();if(!R)return;const c=R.top,s=V.nCardStyle||'arcana',txt='My UnlockedEgo Naranjo reading: '+c+', '+NAR.names[c]+'.';
  narCardCanvas(cv=>cv&&cv.toBlob(b=>{const f=new File([b],'unlockedego-'+c+'-'+s+'.png',{type:'image/png'});if(navigator.canShare&&navigator.canShare({files:[f]}))navigator.share({files:[f],text:txt}).catch(()=>{});else{navigator.clipboard&&navigator.clipboard.writeText(txt).then(()=>toast('Copied summary to share')).catch(()=>{})}},'image/png'),s)}
-document.addEventListener('change',e=>{if(e.target.classList&&e.target.classList.contains('ue-nprevsel')){location.hash='naranjo-'+e.target.value}});
+document.addEventListener('change',e=>{if(e.target.classList&&e.target.classList.contains('ue-nprevsel')){V.nBookPage=0;location.hash='naranjo-'+e.target.value}});
 document.addEventListener('click',e=>{
+ const cw=e.target.closest('[data-corw]');
+ if(cw){const i=+cw.dataset.corw;cw.classList.add('pop');sfx('tick');V.corLine=COR_REPLIES[i%COR_REPLIES.length];const ln=$('#corLine');if(ln){ln.style.opacity='0';setTimeout(()=>{ln.textContent='“'+V.corLine+'”';ln.style.opacity='1'},180)}return}
+ const bkBtn=e.target.closest('[data-bk]');
+ if(bkBtn){const kind=bkBtn.dataset.bk,p=+bkBtn.dataset.bkp;sfx('tick');
+  if(kind==='nar'){V.nBookPage=p;$('#view').innerHTML=V.naranjo();if(p===4)setTimeout(narCardPreview,40)}
+  else if(kind==='soc'){V.sBookPage=p;$('#view').innerHTML=V.result();if(p===4)setTimeout(cardPreview,40)}
+  window.scrollTo({top:0,behavior:reduce?'auto':'smooth'});return}
  const R=nActiveRes();if(!R)return;const c=R.top,EN=nEnFor(R),Pf=NAR.prof2[c];
  const ns=e.target.closest('[data-nsig]');
- if(ns){const t=+ns.dataset.nsig;V.nSigNode=t;const sw=$('#ueNarSigSvg'),nr=$('#ueNarNread');if(sw)sw.innerHTML=buildNarSigilSVG(c,EN,t);if(nr)nr.innerHTML=narNodeReadHTML(c,EN,t);document.querySelectorAll('[data-nsig]').forEach(x=>{if(x.classList.contains('ue-fnb'))x.setAttribute('aria-selected',String(+x.dataset.nsig===t))});return}
+ if(ns){const t=+ns.dataset.nsig;V.nSigNode=t;const sw=$('#ueNarSigSvg'),nr=$('#ueNarNread');if(sw)sw.innerHTML=buildNarSigilSVG(c,EN,t);if(nr)nr.innerHTML=narNodeReadHTML(c,EN,t);document.querySelectorAll('.bk-nb[data-nsig]').forEach(x=>x.setAttribute('aria-selected',String(+x.dataset.nsig===t)));return}
  const b=e.target.closest('button');if(!b)return;
- if(b.id==='nGoCard'){const el=$('#ncard');if(el)el.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'});return}
  if(b.id==='nSaveCard'){saveNarCard();return}
  if(b.id==='nShareCard'){shareNarCard();return}
  if(b.dataset.nmyth){V.nMythMode=b.dataset.nmyth;document.querySelectorAll('[data-nmyth]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));const stg=$('#ueNarMythStage');if(stg){const isM=V.nMythMode==='myth';stg.classList.toggle('is-myth',isM);stg.innerHTML='<p>'+esc(isM?Pf.myth[0]:Pf.myth[1])+'</p>'}return}
- if(b.dataset.nltab!=null){const idx=+b.dataset.nltab;V.nLifeTab=idx;document.querySelectorAll('[data-nltab]').forEach(x=>x.setAttribute('aria-selected',String(x===b)));const cur=narLifeList(c)[idx],sp=$('#ueNarLifeSpot');if(cur&&sp)sp.innerHTML='<span class="ue-lspot-k">'+esc(cur[1])+'</span><h3>'+esc(cur[2])+'</h3><p>'+esc(cur[3])+'</p>';return}
+ if(b.dataset.nltab!=null){const idx=+b.dataset.nltab;V.nLifeTab=idx;document.querySelectorAll('[data-nltab]').forEach(x=>x.setAttribute('aria-selected',String(x===b)));const cur=narLifeList(c)[idx],sp=$('#ueNarLifeSpot');if(cur&&sp)sp.innerHTML='<span class="bk-folio-k">'+esc(cur[1])+'</span><h3>'+esc(cur[2])+'</h3><p>'+esc(cur[3])+'</p>';return}
  if(b.dataset.ncstyle){V.nCardStyle=b.dataset.ncstyle;document.querySelectorAll('[data-ncstyle]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));narCardPreview();return}
 });
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
@@ -3721,184 +3889,110 @@ V.result=()=>{if(!(st.done&&st.top))return V.home();
  const{r,P,t,run,pct}=topTwo();
  const U=ucOf(t.c),B=breaks(t,P),vr=anomInfo(t,B),s=st.settled;
  const pk=packFor(t,P);
+ const page=Math.max(0,Math.min(4,V.sBookPage||0));V.sBookPage=page;
  const sigSel=V.sigNode&&ELS.includes(V.sigNode)?V.sigNode:t.b;V.sigNode=sigSel;
  const cStyle=V.cardStyle||'arcana';
  const lifeList=lifeListOf(t,U,pk);
  const lTab=Math.max(0,Math.min(lifeList.length-1,V.lifeTab||0));V.lifeTab=lTab;
  const mythM=V.mythMode||'truth';
  const prevBar=V.isPreview?'<div class="ue-prev"><select class="ue-prevsel" aria-label="Preview type">'+TYPES.map(u=>'<option value="'+u.c+'"'+(u.c===t.c?' selected':'')+'>'+u.c+'</option>').join('')+'</select><a href="#home">Exit</a></div>':'';
+ let body='';
 
- /* 4 Letter Spectrum Sliders */
- const pRaw=c=>(r.find(x=>x.c===c)||{p:0}).p;
- const sum=fn=>Math.round(TYPES.filter(fn).reduce((a,u)=>a+pRaw(u.c),0)*100);
- const N=x=>['Ne','Ni'].includes(x),Ex=x=>x[1]==='e',Lg=x=>['Te','Ti'].includes(x);
- const axE=sum(u=>Ex(u.b)),axN=sum(u=>N(u.b)||N(u.cr)),axT=sum(u=>Lg(u.b)||Lg(u.cr)),axJ=sum(u=>u.rational);
- const axes=[
-  ['I · Inward',100-axE,'E · Outward',axE],
-  ['N · Patterns',axN,'S · Concrete',100-axN],
-  ['F · Feeling',100-axT,'T · Logic',axT],
-  ['P · Fluid',100-axJ,'J · Structured',axJ]
- ].map(([l1,v1,l2,v2])=>{
-  const leftW=v1>=v2,pos=leftW?Math.max(8,100-v1):Math.min(92,v2);
-  const fL=Math.min(50,pos),fW=Math.abs(pos-50);
-  return '<div class="ue-ax"><div class="ue-ax-lbl"><span class="'+(leftW?'win':'')+'">'+l1+'</span><em>'+Math.max(v1,v2)+'%</em><span class="'+(!leftW?'win':'')+'">'+l2+'</span></div>'
-   +'<div class="ue-ax-bar"><i style="left:'+fL+'%;width:'+fW+'%"></i><u style="left:'+pos+'%"></u></div></div>';
- }).join('');
-
- /* Dimensional Summary Sheet (UP FRONT right after Hero!) */
- const pickOpt=(opts,idx)=>opts.map((w,i)=>(i===idx?'<b>'+w+'</b>':w)).join('<i>/</i>');
- const natureMap={Alpha:'Curiosity & Ease',Beta:'Intensity & Meaning',Gamma:'Drive & Foresight',Delta:'Craft & Sincerity'};
- const natTxt=pk?pk.nature:(natureMap[t.q]||'Insight & Depth');
- const socIdx=Ex(t.b)?(axE<=42?1:2):(axE>=55?1:0);
- const isLog=Lg(t.b)||Lg(t.cr);
- const infIdx=isLog?(axT<=45?1:2):(P.S.Ti>=.3||P.S.Te>=.3?1:0);
- const isInt=N(t.b)||N(t.cr);
- const thkIdx=isInt?(axN<=42?1:2):(axN>=58?1:0);
- const intIdx=P.S.Se>=.35?2:P.S.Se<=-.25?0:1;
- const comIdx=P.S.Fe>=.3?2:P.S.Fe<=-.25?0:1;
- const motIdx=t.q==='Beta'?1:t.q==='Gamma'?0:t.q==='Delta'?2:3;
- const impIdx=t.rational?0:(P.S.Se>=.3?1:2);
- const sekIdx=isInt?2:0;
- const sumRows=[
-  ['Primary Nature','<b class="nat">'+esc(natTxt)+'</b>'],
-  ['Social Type',pickOpt(['Introvert','Ambivert','Extrovert'],socIdx)],
-  ['Influenced by',pickOpt(['Feelings','Mix','Facts'],infIdx)],
-  ['Thinking Style',pickOpt(['Concrete','Mix','Abstract'],thkIdx)],
-  ['Interaction Style',pickOpt(['Receptive','Mix','Assertive'],intIdx)],
-  ['Communication',pickOpt(['Reserved','Measured','Expressive'],comIdx)],
-  ['Motive',pickOpt(['Success','Meaning','Harmony','Novelty'],motIdx)],
-  ['Impulse',pickOpt(['Controlled','Adaptive','Spontaneous'],impIdx)],
-  ['Seeks',pickOpt(['Familiar','Mix','Depth'],sekIdx)]
- ].map(([k,v])=>'<div class="ue-sumrow"><span>'+k+'</span><div class="ue-sumvals">'+v+'</div></div>').join('');
- const summaryHTML='<section class="ue-sec"><div class="ue-sumbox"><div class="ue-sumhd"><b>Summary</b><span>'+t.c+' Profile</span></div><div class="ue-sumlist">'+sumRows+'</div></div></section>';
-
- /* Archivist's Reading */
- const whoBody=pk?pk.who.map(p=>'<p>'+p+'</p>').join(''):('<p>'+esc(U.portrait||t.sum)+'</p>'+(U.inner?'<p>'+esc(U.inner)+'</p>':''));
- const whoHTML='<section class="ue-sec" id="s-who"><div class="ue-who">'+orn()+'<div class="ue-archv"><img src="img/g_neutral.jpg" alt="The Archivist"><div><b>The Archivist’s Reading</b><span>'+t.name+', unmasked</span></div></div>'+whoBody+'</div></section>';
-
- /* Cognitive Map + Compact Standout Strip */
- const ranked=ELS.slice().sort((a,b)=>(P.S[b]+.5*P.V[b])-(P.S[a]+.5*P.V[a]));
- const chainHTML=ranked.map((e,i)=>'<b class="'+(i<2?'top':i===7?'low':'')+'">'+e+'</b>'+(i<7?'<span>›</span>':'')).join('');
- const fn8HTML=ranked.map(e=>'<button type="button" class="ue-fnb" data-sig="'+e+'" aria-selected="'+(e===sigSel)+'"><div class="ue-fnb-t"><span>'+e+'<small>'+FN_META[e].adj+'</small></span><em>'+ix(P.S[e])+'%</em></div><div class="ue-fnb-bar"><i style="width:'+ix(P.S[e])+'%"></i></div></button>').join('');
-
- const standoutHTML=B.length?'<div class="ue-standout"><div class="ue-so-hd">Where you stand out from other '+plural(t.c)+'</div>'+B.map(b=>{
-  const lo=Math.min(b.tm,b.me),hi=Math.max(b.tm,b.me),sg=b.delta>0?'+'+b.delta:String(b.delta);
-  return '<div class="ue-so-row"><span class="ue-so-badge">'+b.e+' '+sg+'</span><div class="ue-so-txt"><b>'+esc(b.line)+'</b><span>'+esc(FN_META[b.e].title)+' · Typical '+b.tm+' vs You '+b.me+'</span>'
-   +'<div class="ue-gbar" aria-hidden="true"><span class="ue-gbar-f" style="left:'+lo+'%;width:'+(hi-lo)+'%"></span><span class="ue-gbar-t" style="left:'+b.tm+'%"></span><span class="ue-gbar-m" style="left:'+b.me+'%"></span></div></div></div>';
- }).join('')+'</div>':'';
-
- /* Model A 4 Blocks */
- const byP=p=>ELS.find(e=>t.m[e]===p);
- const slot=p=>{const e=byP(p),m=FN_META[e];return '<div class="ue-slot'+(p===4?' is-polr':'')+'"><div class="ue-slot-t"><code>'+e+'</code><em>'+ix(P.S[e])+'%</em></div><b>'+PNAME[p]+' · '+m.adj+'</b><span>'+esc(m.line)+'</span></div>'};
- const blocksHTML='<div class="ue-blocks">'
-  +'<div class="ue-blk is-ego"><div class="ue-blk-hd"><b>Ego</b><span>Who you are</span></div><div class="ue-blk-pair">'+slot(1)+slot(2)+'</div></div>'
-  +'<div class="ue-blk is-sego"><div class="ue-blk-hd"><b>Super-Ego</b><span>Mask &amp; wound</span></div><div class="ue-blk-pair">'+slot(3)+slot(4)+'</div></div>'
-  +'<div class="ue-blk is-sid"><div class="ue-blk-hd"><b>Super-Id</b><span>What you crave</span></div><div class="ue-blk-pair">'+slot(5)+slot(6)+'</div></div>'
-  +'<div class="ue-blk is-id"><div class="ue-blk-hd"><b>Id</b><span>Unconscious power</span></div><div class="ue-blk-pair">'+slot(7)+slot(8)+'</div></div>'
-  +'</div>';
-
- /* Beyond the Stereotype (Borderless Toggle) + Horizontal Swipe Figures */
- const stereo=pk?pk.stereotype:'Often reduced to a surface caricature of '+t.name+'.';
- const reality=pk?pk.reality:(U.thesis||t.sum);
- const figRail=pk&&pk.figures?'<div class="ue-rail-hd"><p class="ue-k">Notable '+t.c+' Minds</p><span>Swipe →</span></div><div class="ue-hscroll">'+pk.figures.map(([n,rl,ds])=>'<article class="ue-figcard"><span class="ue-fig-bg" aria-hidden="true">'+esc(n[0])+'</span><span class="ue-fig-role">'+esc(rl)+'</span><b>'+esc(n)+'</b><p>'+esc(ds)+'</p></article>').join('')+'</div>':'';
-
- /* IEI SHADOW Horizontal Swipe Deck */
- const shCards=(pk?pk.shadow:[
-  ['01 · Tension','Core split',U.tension||''],
-  ['02 · Wound',t.polr+' PoLR',U.blind||''],
-  ['03 · Stress','Under pressure',U.stress||'']
- ]).map(([n,h,p])=>'<article class="ue-shcard"><span class="ue-sh-num">'+esc(n)+'</span><h3>'+esc(h)+'</h3><p>'+esc(p)+'</p></article>').join('');
-
- /* In Real Life: Interactive Pill-Tab Spotlight */
- const curLife=lifeList[lTab];
- const lifeTabs=lifeList.map(([ic,lb],i)=>'<button type="button" class="ue-ltab" data-ltab="'+i+'" aria-selected="'+(i===lTab)+'"><span aria-hidden="true">'+ic+'</span>'+esc(lb)+'</button>').join('');
- const lifeSpot='<div class="ue-lspot" id="ueLifeSpot"><span class="ue-lspot-k">'+esc(curLife[1])+'</span><h3>'+esc(curLife[2])+'</h3><p>'+esc(curLife[3])+'</p></div>';
-
- /* Closest Lookalikes */
- const usedK=new Set();
- const alts=[run.c].concat(r.filter(x=>x.c!==t.c&&x.c!==run.c).map(x=>x.c)).slice(0,3);
- const pOf=c=>Math.round(((r.find(x=>x.c===c)||{p:0}).p)*100);
- const altRows=alts.map(c=>{const u=T[c],k=keyDiff(t,u,P,usedK);
-  return '<article class="ue-alt"><div class="ue-alt-top"><img src="img/av_'+u.c+'.jpg" alt="'+u.c+'"><div><b>'+u.c+'</b><span>'+u.name+'</span></div><em>'+(s&&c===run.c?'Tiebreak':pOf(c)+'%')+'</em></div>'
-   +(k?'<p>Split by <b>'+esc(FN_META[k.e].title)+' ('+k.e+')</b></p>':'')+'</article>'}).join('');
-
- /* Model A Technical Drawer (Clean: NO 50-answers log!) */
- const AN=anomalies(t,P);const mrows=[1,2,3,4,5,6,7,8].map(k=>{const e=ELS.find(x=>t.m[x]===k),ev=t.V[e]>0?'valued':'unvalued',ms=rx(P.S[e]),mv=rx(P.V[e]);
-  const off=AN.some(a=>a.e===e);
-  return '<tr'+(off?' class="off"':'')+'><td>'+k+'</td><td>'+PNAME[k]+'</td><td class="mono">'+e+'</td><td class="tp">'+DIM[k]+'D · '+ev+'</td><td><i class="nb"><b style="width:'+ms+'%"></b></i><span class="mono">'+ms+'</span></td><td><i class="nb v"><b style="width:'+mv+'%"></b></i><span class="mono">'+mv+'</span></td></tr>'}).join('');
-
- return '<section class="vn ue">'+VNBG+prevBar+'<div class="ue-in">'
-  /* 1. HERO */
-  +'<header class="ue-hero">'
-  +'<div class="ue-avwrap"><div class="ue-avcard tilt"><img src="img/av_'+t.c+'.jpg" alt="'+t.c+', '+t.name+'"></div><div class="ue-avtag"><span>Arcana '+t.num+' · '+t.q+'</span>'+(vr.on?'<b>'+esc(vr.stat)+'</b>':'')+'</div></div>'
-  +'<div class="ue-id">'
-  +'<div class="ue-id-top"><h1 class="r9code">'+t.c+'</h1><span class="ue-nick">'+t.name+'</span></div>'
-  +'<div class="ue-badges">'+(vr.on?'<span class="ue-pill is-hi">Anomaly <b>'+esc(vr.stat)+'</b></span>':'')+'<span class="ue-pill">MBTI cousin: <b>'+MBTI_MAP[t.c]+'</b></span><span class="ue-pill"><b>'+(s?esc(tieShort(t)):pct+'% match')+'</b></span></div>'
-  +((!pk||pk.tagline)?'<p class="ue-oneliner">'+esc(pk?pk.tagline:(U.thesis||t.sum))+'</p>':'')
-  +'<div class="ue-axes">'+axes+'</div>'
-  +'<div class="ue-hact"><button class="ue-btn-g" id="goCard" type="button">Get your card</button><button class="ue-link" id="replay" type="button">Replay reveal</button></div>'
-  +'</div></header>'
-
-  /* 2. SUMMARY UP FRONT (General idea -> then deeper!) */
-  +summaryHTML
-
-  /* 3. THE ARCHIVIST'S READING */
-  +whoHTML
-
-  /* 4. COGNITIVE MAP + COMPACT STANDOUT STRIP */
-  +'<section class="ue-sec" id="s-map">'
-  +'<p class="ue-k">Your Cognitive Map</p><h2 class="ue-h2">Your mind vs. typical '+t.c+'</h2>'
-  +'<div class="ue-mapgrid">'
-  +'<div class="ue-sigbox"><div id="ueSigSvg">'+buildSigilSVG(t,P,sigSel)+'</div><div class="ue-sigleg"><span><i class="ly"></i>You</span><span><i class="lt"></i>Typical '+t.c+'</span></div></div>'
-  +'<div class="ue-stackbox">'
-  +'<div class="ue-chain"><span class="ue-chain-k">Your personal order</span><div class="ue-chain-seq">'+chainHTML+'</div></div>'
-  +'<div class="ue-fn8">'+fn8HTML+'</div>'
-  +'<div class="ue-nread" id="ueNread">'+nodeReadHTML(t,P,sigSel)+'</div>'
-  +'</div></div>'+standoutHTML+'</section>'
-
-  /* 5. MODEL A 4 BLOCKS */
-  +'<section class="ue-sec">'
-  +'<p class="ue-k">Socionics Model A</p><h2 class="ue-h2">The 4 blocks of your mind</h2>'
-  +blocksHTML+'</section>'
-
-  /* 6. BEYOND THE STEREOTYPE (Borderless Toggle) + HORIZONTAL SWIPE FIGURES */
-  +'<section class="ue-sec">'
-  +'<p class="ue-k">Myth &amp; Reality</p><h2 class="ue-h2">Beyond the stereotype</h2>'
-  +'<div class="ue-myth-bar" role="group"><button type="button" class="ue-mtab" data-myth="truth" aria-pressed="'+(mythM==='truth')+'">The Truth</button><button type="button" class="ue-mtab" data-myth="myth" aria-pressed="'+(mythM==='myth')+'">The Stereotype</button></div>'
-  +'<div class="ue-myth-stage'+(mythM==='myth'?' is-myth':'')+'" id="ueMythStage"><p>'+esc(mythM==='myth'?stereo:reality)+'</p></div>'
-  +figRail+'</section>'
-
-  /* 7. IEI SHADOW (Cinematic Horizontal Swipe Deck) */
-  +'<section class="ue-sec">'
-  +'<div class="ue-sh-hero"><h2 class="ue-sh-title">'+t.c+' <span>Shadow</span></h2><span style="font:500 11.5px Inter,sans-serif;color:var(--mu2)">Swipe →</span></div>'
-  +'<div class="ue-hscroll">'+shCards+'</div>'
-  +'</section>'
-
-  /* 8. IN REAL LIFE (Interactive Pill-Tab Spotlight) */
-  +'<section class="ue-sec">'
-  +'<p class="ue-k">In Real Life</p><h2 class="ue-h2">How '+t.c+' moves through the world</h2>'
-  +'<div class="ue-ltabs" role="tablist">'+lifeTabs+'</div>'
-  +lifeSpot+'</section>'
-
-  /* 9. COLLECTOR CARD STUDIO */
-  +'<section class="ue-sec" id="mycard">'
-  +'<p class="ue-k">Collector Card · 9:16 PNG</p><h2 class="ue-h2">Your Arcana Artifact</h2>'
-  +'<div class="ue-studio"><div class="ue-cprev"><img id="cardImg" alt="Your UnlockedEgo Collector Card"></div>'
-  +'<div><div class="ue-ctog" role="group"><button type="button" class="ue-cmode" data-cstyle="arcana" aria-pressed="'+(cStyle==='arcana')+'">Sigil Card</button><button type="button" class="ue-cmode" data-cstyle="quote" aria-pressed="'+(cStyle==='quote')+'">Quote Card</button></div>'
-  +'<div class="ue-st-acts"><button class="ue-btn-g" id="saveCard2" type="button">Save 9:16 PNG</button><button class="ue-btn-o" id="shareCard2" type="button">Share</button></div>'
-  +'</div></div></section>'
-
-  /* 10. CLOSEST LOOKALIKES + CLEAN MODEL A TABLE (NO 50-ANSWER LOG!) */
-  +'<section class="ue-sec">'
-  +'<p class="ue-k">Other Types You Resemble</p><h2 class="ue-h2">Closest lookalikes</h2>'
-  +'<div class="ue-alts">'+altRows+'</div>'
-  +'<details class="ue-vault"><summary>Full Model A Table &amp; All 16 Fits</summary><div class="ue-vin">'
-  +'<p>'+t.c+' · '+esc(U.full||'')+' · '+t.b+'-'+t.cr+' · '+t.q+' · aka '+AKA[t.c]+'</p>'
-  +'<h4>Model A: expected vs measured</h4><div class="ue-tw"><table><thead><tr><th>#</th><th>Position</th><th>Fn</th><th class="tp">Template</th><th>Strength</th><th>Value</th></tr></thead><tbody>'+mrows+'</tbody></table></div>'
-  +'<h4>All 16 types'+(s?' (pre-tiebreak)':'')+'</h4><p class="ue-all">'+r.map(x=>'<span'+(x.c===t.c?' class="me"':'')+'>'+x.c+' '+Math.round(x.p*100)+'</span>').join('')+'</p>'
-  +'</div></details>'
-  +'<nav class="ue-foot"><a class="tdoor" href="#enneagram"><span class="vnum">II</span><span class="tdt"><b>Enneagram test</b><small>Naranjo’s 27 subtypes</small></span><span class="tgo">Open</span></a><button class="tdoor" id="retake" type="button"><span class="vnum">↺</span><span class="tdt"><b>Retake Socionics</b><small>Start fresh from scene 1</small></span><span class="tgo">Go</span></button></nav>'
-  +'</section></div></section>';
+ if(page===0){
+  /* PAGE I · MIRROR */
+  const pRaw=c=>(r.find(x=>x.c===c)||{p:0}).p;
+  const sum=fn=>Math.round(TYPES.filter(fn).reduce((a,u)=>a+pRaw(u.c),0)*100);
+  const N=x=>['Ne','Ni'].includes(x),Ex=x=>x[1]==='e',Lg=x=>['Te','Ti'].includes(x);
+  const axE=sum(u=>Ex(u.b)),axN=sum(u=>N(u.b)||N(u.cr)),axT=sum(u=>Lg(u.b)||Lg(u.cr)),axJ=sum(u=>u.rational);
+  const axes=bkAxis('I · Inward',100-axE,'E · Outward',axE)+bkAxis('N · Patterns',axN,'S · Concrete',100-axN)+bkAxis('F · Feeling',100-axT,'T · Logic',axT)+bkAxis('P · Fluid',100-axJ,'J · Structured',axJ);
+  const pickOpt=(opts,idx)=>opts.map((w,i)=>(i===idx?'<b>'+w+'</b>':w)).join('<i>/</i>');
+  const natureMap={Alpha:'Curiosity & Ease',Beta:'Intensity & Meaning',Gamma:'Drive & Foresight',Delta:'Craft & Sincerity'};
+  const natTxt=pk?pk.nature:(natureMap[t.q]||'Insight & Depth');
+  const socIdx=Ex(t.b)?(axE<=42?1:2):(axE>=55?1:0),isLog=Lg(t.b)||Lg(t.cr),infIdx=isLog?(axT<=45?1:2):(P.S.Ti>=.3||P.S.Te>=.3?1:0),isInt=N(t.b)||N(t.cr),thkIdx=isInt?(axN<=42?1:2):(axN>=58?1:0);
+  const intIdx=P.S.Se>=.35?2:P.S.Se<=-.25?0:1,comIdx=P.S.Fe>=.3?2:P.S.Fe<=-.25?0:1,motIdx=t.q==='Beta'?1:t.q==='Gamma'?0:t.q==='Delta'?2:3,impIdx=t.rational?0:(P.S.Se>=.3?1:2),sekIdx=isInt?2:0;
+  const ledger=[
+   ['Primary Nature','<b class="g">'+esc(natTxt)+'</b>'],
+   ['Social Type',pickOpt(['Introvert','Ambivert','Extrovert'],socIdx)],
+   ['Influenced by',pickOpt(['Feelings','Mix','Facts'],infIdx)],
+   ['Thinking',pickOpt(['Concrete','Mix','Abstract'],thkIdx)],
+   ['Interaction',pickOpt(['Receptive','Mix','Assertive'],intIdx)],
+   ['Communication',pickOpt(['Reserved','Measured','Expressive'],comIdx)],
+   ['Motive',pickOpt(['Success','Meaning','Harmony','Novelty'],motIdx)],
+   ['Impulse',pickOpt(['Controlled','Adaptive','Spontaneous'],impIdx)],
+   ['Seeks',pickOpt(['Familiar','Mix','Depth'],sekIdx)]
+  ].map(([k2,v2])=>'<div class="bk-lrow"><span>'+k2+'</span><div>'+v2+'</div></div>').join('');
+  const whoBody=pk?pk.who.map(p=>'<p>'+p+'</p>').join(''):('<p>'+esc(U.portrait||t.sum)+'</p>'+(U.inner?'<p>'+esc(U.inner)+'</p>':''));
+  const tagLine=(pk&&pk.tagline)?pk.tagline:(U.thesis||t.sum);
+  body='<div class="bk-mirror">'
+   +'<div class="bk-arch"><img src="img/av_'+t.c+'.jpg" alt="'+t.c+', '+t.name+'"></div>'
+   +'<div class="bk-meta"><span>Arcana '+t.num+' · '+t.q+'</span><i>·</i><span>MBTI '+MBTI_MAP[t.c]+'</span><i>·</i><span>'+(s?esc(tieShort(t)):pct+'% match')+'</span>'+(vr.on?'<i>·</i><span>'+esc(vr.stat)+'</span>':'')+'</div>'
+   +'<h1 class="bk-code r9code">'+t.c+'</h1>'
+   +'<div class="bk-title">'+t.name+'</div>'
+   +'<p class="bk-epi">“'+esc(tagLine)+'”</p>'
+   +'<div class="bk-axes">'+axes+'</div></div>'
+   +'<div class="bk-ledger" style="margin-top:18px">'+ledger+'</div>'
+   +'<hr class="bk-rule-c">'
+   +'<div class="bk-letter">'+orn()+'<div class="bk-letter-hd"><img src="img/g_neutral.jpg" alt="The Archivist"><div><b>The Archivist’s Note</b><span>'+t.name+', unmasked</span></div></div>'+whoBody+'</div>';
+ } else if(page===1){
+  /* PAGE II · ANATOMY */
+  const ranked=ELS.slice().sort((a,b)=>(P.S[b]+.5*P.V[b])-(P.S[a]+.5*P.V[a]));
+  const nodes=ranked.map(e=>'<button type="button" class="bk-nb" data-sig="'+e+'" aria-selected="'+(e===sigSel)+'"><b>'+e+'</b><small>'+ix(P.S[e])+'%</small></button>').join('');
+  const byP=p=>ELS.find(e=>t.m[e]===p);
+  const slot=p=>{const e=byP(p),m=FN_META[e];return '<div class="bk-pitem"><b>'+e+' · '+PNAME[p]+' ('+ix(P.S[e])+'%)</b><p>'+esc(m.line)+'</p></div>'};
+  const standHTML=B.length?'<div style="margin-top:22px"><span class="bk-folio-k">Where you stand out from typical '+plural(t.c)+'</span><div class="bk-ledger" style="margin-top:10px">'+B.map(b=>{const sg=b.delta>0?'+'+b.delta:String(b.delta);return '<div class="bk-lrow"><span><b class="g">'+b.e+' '+sg+'</b> · '+esc(b.line)+'</span><div><b>'+b.me+'</b><i>/</i>'+b.tm+'</div></div>'}).join('')+'</div></div>':'';
+  body='<span class="bk-folio-k">Chapter II · Cognitive Architecture</span><h2 class="bk-folio-h">Your mind vs. typical <em>'+t.c+'</em></h2>'
+   +'<div class="bk-sig-stage"><div class="bk-sig-wrap" id="ueSigSvg">'+buildSigilSVG(t,P,sigSel)+'</div>'
+   +'<div class="bk-nodes n8">'+nodes+'</div>'
+   +'<div class="bk-nread" id="ueNread">'+nodeReadHTML(t,P,sigSel)+'</div></div>'
+   +standHTML+'<hr class="bk-rule">'
+   +'<span class="bk-folio-k">Model A</span><h2 class="bk-folio-h" style="margin-bottom:16px">The four blocks</h2>'
+   +'<div class="bk-pillars">'
+   +'<div class="bk-pil"><div class="bk-pil-hd"><b>I · Ego</b><span>Who you are</span></div><div class="bk-pil-grid">'+slot(1)+slot(2)+'</div></div>'
+   +'<div class="bk-pil rose"><div class="bk-pil-hd"><b>II · Super-Ego</b><span>Mask &amp; wound</span></div><div class="bk-pil-grid">'+slot(3)+slot(4)+'</div></div>'
+   +'<div class="bk-pil ame"><div class="bk-pil-hd"><b>III · Super-Id</b><span>What you crave</span></div><div class="bk-pil-grid">'+slot(5)+slot(6)+'</div></div>'
+   +'<div class="bk-pil"><div class="bk-pil-hd"><b>IV · Id</b><span>Unconscious power</span></div><div class="bk-pil-grid">'+slot(7)+slot(8)+'</div></div>'
+   +'</div>';
+ } else if(page===2){
+  /* PAGE III · SHADOW */
+  const stereo=pk?pk.stereotype:'Often reduced to a surface caricature of '+t.name+'.';
+  const reality=pk?pk.reality:(U.thesis||t.sum);
+  const shCards=(pk?pk.shadow:[['01 · Tension','Core split',U.tension||''],['02 · Wound',t.polr+' PoLR',U.blind||''],['03 · Stress','Under pressure',U.stress||'']]).map(([n,h,p])=>'<article class="bk-sh"><em>'+esc(n)+'</em><h3>'+esc(h)+'</h3><p>'+esc(p)+'</p></article>').join('');
+  const figRail=pk&&pk.figures?'<hr class="bk-rule"><div style="display:flex;justify-content:space-between;align-items:baseline"><span class="bk-folio-k">Notable '+t.c+' Minds</span><span style="font:400 11.5px Inter,sans-serif;color:var(--mute)">Swipe →</span></div><div class="bk-deck">'+pk.figures.map(([n,rl,ds])=>'<article class="bk-fig"><i class="bk-fig-bg" aria-hidden="true">'+esc(n[0])+'</i><span>'+esc(rl)+'</span><b>'+esc(n)+'</b><p>'+esc(ds)+'</p></article>').join('')+'</div>':'';
+  body='<span class="bk-folio-k">Chapter III · Beyond the Surface</span><h2 class="bk-folio-h">'+t.c+' <em>Shadow</em></h2>'
+   +'<div class="bk-mtog" role="group"><button type="button" class="bk-mtab" data-myth="truth" aria-pressed="'+(mythM==='truth')+'">The Truth</button><button type="button" class="bk-mtab" data-myth="myth" aria-pressed="'+(mythM==='myth')+'">The Cliché</button></div>'
+   +'<div class="bk-mstage'+(mythM==='myth'?' is-myth':'')+'" id="ueMythStage"><p>'+esc(mythM==='myth'?stereo:reality)+'</p></div>'
+   +'<hr class="bk-rule">'
+   +'<div style="display:flex;justify-content:space-between;align-items:baseline"><span class="bk-folio-k">The Shadow Folio</span><span style="font:400 11.5px Inter,sans-serif;color:var(--mute)">Swipe →</span></div>'
+   +'<div class="bk-deck">'+shCards+'</div>'+figRail;
+ } else if(page===3){
+  /* PAGE IV · LIFE */
+  const curLife=lifeList[lTab];
+  let bridge='';try{if(ne.res&&ne.res.top){bridge='<hr class="bk-rule"><span class="bk-folio-k">Two Books, One Mind</span><h3 style="margin:8px 0 10px;font:italic 400 28px/1.1 \'Cormorant Garamond\',Georgia,serif;color:var(--bone)">'+t.c+' + '+ne.res.top+'</h3><p style="margin:0;font:400 15px/1.76 Inter,sans-serif;color:#d9cfe6">Your cognitive pattern is <b>'+t.c+'</b> ('+t.name+'), paired with Naranjo subtype <b>'+ne.res.top+'</b> ('+esc(NAR.names[ne.res.top])+').</p>'}}catch(e){}
+  body='<span class="bk-folio-k">Chapter IV · In Motion</span><h2 class="bk-folio-h">How <em>'+t.c+'</em> moves through the world</h2>'
+   +'<div class="bk-ltabs" role="tablist">'+lifeList.map(([ic,lb],i)=>'<button type="button" class="bk-ltab" data-ltab="'+i+'" aria-selected="'+(i===lTab)+'">'+esc(lb)+'</button>').join('')+'</div>'
+   +'<div class="bk-lbody" id="ueLifeSpot"><span class="bk-folio-k">'+esc(curLife[1])+'</span><h3>'+esc(curLife[2])+'</h3><p>'+esc(curLife[3])+'</p></div>'+bridge;
+ } else {
+  /* PAGE V · ARCHIVE */
+  const usedK=new Set(),alts=[run.c].concat(r.filter(x=>x.c!==t.c&&x.c!==run.c).map(x=>x.c)).slice(0,3),pOf=c=>Math.round(((r.find(x=>x.c===c)||{p:0}).p)*100);
+  const altRows=alts.map(c=>{const u=T[c],k=keyDiff(t,u,P,usedK);return '<div class="bk-look"><img src="img/av_'+u.c+'.jpg" alt="'+u.c+'"><div><div class="bk-look-hd"><div><b>'+u.c+'</b><span>'+u.name+'</span></div><em>'+(s&&c===run.c?'Tiebreak':pOf(c)+'%')+'</em></div>'+(k?'<p>Split by <b>'+esc(FN_META[k.e].title)+' ('+k.e+')</b></p>':'')+'</div></div>'}).join('');
+  const AN=anomalies(t,P);const mrows=[1,2,3,4,5,6,7,8].map(k=>{const e=ELS.find(x=>t.m[x]===k),ev=t.V[e]>0?'valued':'unvalued',ms=rx(P.S[e]),mv=rx(P.V[e]);const off=AN.some(a=>a.e===e);
+   return '<tr'+(off?' class="off"':'')+'><td>'+k+'</td><td>'+PNAME[k]+'</td><td class="mono">'+e+'</td><td class="tp">'+DIM[k]+'D · '+ev+'</td><td><i class="nb"><b style="width:'+ms+'%"></b></i><span class="mono">'+ms+'</span></td><td><i class="nb v"><b style="width:'+mv+'%"></b></i><span class="mono">'+mv+'</span></td></tr>'}).join('');
+  body='<span class="bk-folio-k">Chapter V · The Record</span><h2 class="bk-folio-h">Closest <em>lookalikes</em></h2>'
+   +'<div class="bk-looks" style="margin-top:14px">'+altRows+'</div>'
+   +'<hr class="bk-rule">'
+   +'<span class="bk-folio-k" id="mycard">9:16 Monograph Plate</span><h2 class="bk-folio-h" style="margin-bottom:6px">Your Collector Artifact</h2>'
+   +'<div class="bk-art"><div class="bk-art-prev"><img id="cardImg" alt="Your UnlockedEgo Collector Artifact"></div>'
+   +'<div class="bk-art-ctrl"><div class="bk-mtog" style="margin:0"><button type="button" class="bk-mtab" data-cstyle="arcana" aria-pressed="'+(cStyle==='arcana')+'">Sigil Plate</button><button type="button" class="bk-mtab" data-cstyle="quote" aria-pressed="'+(cStyle==='quote')+'">Quote Plate</button></div>'
+   +'<div class="bk-art-acts"><button class="bk-btn-g" id="saveCard2" type="button">Save PNG</button><button class="bk-btn-o" id="shareCard2" type="button">Share</button></div>'
+   +'<button class="bk-btn-o" id="replay" type="button">Replay Reveal</button></div></div>'
+   +'<details class="ue-vault" style="margin-top:26px"><summary>Full Model A Table &amp; All 16 Fits</summary><div class="ue-vin">'
+   +'<p>'+t.c+' · '+esc(U.full||'')+' · '+t.b+'-'+t.cr+' · '+t.q+' · aka '+AKA[t.c]+'</p>'
+   +'<h4>Model A: expected vs measured</h4><div class="ue-tw"><table><thead><tr><th>#</th><th>Position</th><th>Fn</th><th class="tp">Template</th><th>Strength</th><th>Value</th></tr></thead><tbody>'+mrows+'</tbody></table></div>'
+   +'<h4>All 16 types'+(s?' (pre-tiebreak)':'')+'</h4><p class="ue-all">'+r.map(x=>'<span'+(x.c===t.c?' class="me"':'')+'>'+x.c+' '+Math.round(x.p*100)+'</span>').join('')+'</p></div></details>'
+   +'<div class="cor-doors" style="margin-top:24px"><a class="cor-blade" href="#enneagram"><span class="cor-num">II</span><span class="cor-btxt"><b>Hidden Passion</b><small>Naranjo · 27 Subtypes · adaptive</small></span><span class="cor-go">Enter</span></a>'
+   +'<button class="cor-blade" id="retake" type="button"><span class="cor-num">↺</span><span class="cor-btxt"><b>Retake Sitting</b><small>Begin a fresh Socionics reading</small></span><span class="cor-go">Begin</span></button></div>';
+ }
+ return bkShell('soc',page,prevBar,body);
 };
 
 /* ---------- 1080x1920 Collector Card Canvas Renderer ---------- */
@@ -3975,7 +4069,7 @@ function drawCollectorCard(img,style){
 function cardCanvas(cb,style){
  const s=style||V.cardStyle||'arcana';
  const go=()=>{
-  const el=document.querySelector('.ue-avcard img');
+  const el=document.querySelector('.bk-arch img,.ue-avcard img');
   if(el&&el.complete&&el.naturalWidth){try{const cv=drawCollectorCard(el,s);cv.toDataURL();return cb(cv)}catch(e){}}
   const src=(AV_DATA&&AV_DATA[st.top])||('img/av_'+st.top+'.jpg');
   const im=new Image();im.onload=()=>{try{const cv=drawCollectorCard(im,s);cv.toDataURL();cb(cv)}catch(e){cb(drawCollectorCard(null,s))}};im.onerror=()=>cb(drawCollectorCard(null,s));im.src=src;
@@ -3991,18 +4085,14 @@ function shareCard(){if(!st.top)return;const t=T[st.top],s=V.cardStyle||'arcana'
  cardCanvas(cv=>cv.toBlob(b=>{const f=new File([b],'unlockedego-'+t.c+'-'+s+'.png',{type:'image/png'});
   if(navigator.canShare&&navigator.canShare({files:[f]})){navigator.share({files:[f],text:txt}).catch(()=>{})}else shareRes()},'image/png'),s)}
 
-document.addEventListener('change',e=>{if(e.target.classList&&e.target.classList.contains('ue-prevsel')){location.hash='preview-'+e.target.value.toLowerCase()}});
+document.addEventListener('change',e=>{if(e.target.classList&&e.target.classList.contains('ue-prevsel')){V.sBookPage=0;location.hash='preview-'+e.target.value.toLowerCase()}});
 document.addEventListener('click',e=>{
  if(!st.top)return;
  const t=T[st.top],U=ucOf(t.c),pk=packFor(t);
  const jumpFn=e.target.closest('[data-jump-fn]');
  if(jumpFn){
-  const code=jumpFn.dataset.jumpFn,P=rank(st.ans).P;V.sigNode=code;
-  const svgW=$('#ueSigSvg'),nr=$('#ueNread');
-  if(svgW)svgW.innerHTML=buildSigilSVG(t,P,code);
-  if(nr)nr.innerHTML=nodeReadHTML(t,P,code);
-  document.querySelectorAll('.ue-fnb').forEach(x=>x.setAttribute('aria-selected',String(x.dataset.sig===code)));
-  const mp=$('#s-map');if(mp)mp.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'});
+  const code=jumpFn.dataset.jumpFn;V.sigNode=code;V.sBookPage=1;
+  $('#view').innerHTML=V.result();sfx('tick');window.scrollTo({top:0,behavior:reduce?'auto':'smooth'});
   return;
  }
  const sigEl=e.target.closest('[data-sig]');
@@ -4011,13 +4101,13 @@ document.addEventListener('click',e=>{
   const svgW=$('#ueSigSvg'),nr=$('#ueNread');
   if(svgW)svgW.innerHTML=buildSigilSVG(t,P,code);
   if(nr)nr.innerHTML=nodeReadHTML(t,P,code);
-  document.querySelectorAll('.ue-fnb').forEach(x=>x.setAttribute('aria-selected',String(x.dataset.sig===code)));
+  document.querySelectorAll('.bk-nb[data-sig],.ue-fnb[data-sig]').forEach(x=>x.setAttribute('aria-selected',String(x.dataset.sig===code)));
   return;
  }
  const b=e.target.closest('button');if(!b)return;
  if(b.dataset.myth){
   V.mythMode=b.dataset.myth;
-  document.querySelectorAll('.ue-mtab').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+  document.querySelectorAll('[data-myth]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
   const stg=$('#ueMythStage');
   if(stg){
    const isM=V.mythMode==='myth';
@@ -4028,12 +4118,12 @@ document.addEventListener('click',e=>{
  }
  if(b.dataset.ltab!=null){
   const idx=+b.dataset.ltab;V.lifeTab=idx;
-  document.querySelectorAll('.ue-ltab').forEach(x=>x.setAttribute('aria-selected',String(x===b)));
+  document.querySelectorAll('[data-ltab]').forEach(x=>x.setAttribute('aria-selected',String(x===b)));
   const cur=lifeListOf(t,U,pk)[idx],sp=$('#ueLifeSpot');
-  if(cur&&sp)sp.innerHTML='<span class="ue-lspot-k">'+esc(cur[1])+'</span><h3>'+esc(cur[2])+'</h3><p>'+esc(cur[3])+'</p>';
+  if(cur&&sp)sp.innerHTML='<span class="bk-folio-k">'+esc(cur[1])+'</span><h3>'+esc(cur[2])+'</h3><p>'+esc(cur[3])+'</p>';
   return;
  }
- if(b.dataset.cstyle){V.cardStyle=b.dataset.cstyle;document.querySelectorAll('.ue-cmode').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));cardPreview();return}
+ if(b.dataset.cstyle){V.cardStyle=b.dataset.cstyle;document.querySelectorAll('[data-cstyle]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));cardPreview();return}
 });
 window.addEventListener('hashchange',route);
 
