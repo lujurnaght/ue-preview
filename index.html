@@ -2293,19 +2293,23 @@ function nNext(P){const n=ne.asked.length,A=new Set(ne.asked),U=new Set(ne.asked
   const la=NL[it[2]],lb=NL[it[3]];
   /* Stage 1 (turns 0..9): broad Naranjo motive & clinical-axis triangulation only, capped at <=4 axis scenes */
   if(n<10){if(it[1]!==0)continue;if(!la.p&&!lb.p&&axEarly>=4)continue}
-  /* v53 Sibling Snowball Guard: never spam same-type sibling splits before leading type is established & max 2 total */
+  /* v54 Sibling Guard: block early sibling snowball, unlock up to 3 tiebreakers once root type is locked (>=68%) */
   const isSib=!!(la.c&&lb.c&&+la.c[2]===+lb.c[2]);
+  const top2Sib=+ord[1][2][2]===lp&&tp[lp]>=.68;
+  const isTop2Pair=la.c&&lb.c&&((la.c===lc&&lb.c===ord[1][2])||(lb.c===lc&&la.c===ord[1][2]));
   if(isSib){
-   if(n<16||tp[lp]<.50||sibCount>=2||(SP[spKey(la.c,lb.c)]||0)>=1)continue;
-   if(topCrossPi>=.10&&crossDueled===0)continue;
+   const maxPair=(top2Sib&&isTop2Pair)?3:1,maxTot=top2Sib?4:2;
+   if(n<16||tp[lp]<.50||sibCount>=maxTot||(SP[spKey(la.c,lb.c)]||0)>=maxPair)continue;
+   if(!top2Sib&&topCrossPi>=.10&&crossDueled===0)continue;
   }
   const x=nX(i);let PA=0;const pa=new Array(27);
   const w=NIT[i][5];for(let s=0;s<27;s++){let z=P.ga*NE.ah*w*nD(i,s);for(let k=0;k<7;k++)z+=P.th[s][k]*x[k];pa[s]=nsig(z);PA+=pa[s]*qpi[s]}
   if(PA<1e-6||PA>1-1e-6)continue;
   const qa=qpi.map((v,s)=>v*pa[s]/PA),qb=qpi.map((v,s)=>v*(1-pa[s])/(1-PA));
   let ig=H0-(PA*nH(qa)+(1-PA)*nH(qb));
-  /* v53 Stage 2: prioritize direct cross-type contender duels (both subtype splits & main passion pairs) */
-  if(n>=10&&topCross&&topCrossPi>=.05){
+  /* v54 Stage 2: prioritize top-2 sibling tiebreakers once type is locked, or direct cross-type contender duels */
+  if(top2Sib&&isTop2Pair&&(SP[spKey(lc,ord[1][2])]||0)<3)ig*=2.15;
+  else if(n>=10&&topCross&&topCrossPi>=.05){
    if(la.c&&lb.c&&((la.c===lc&&lb.c===topCross)||(lb.c===lc&&la.c===topCross))&&crossDueled<2)ig*=2.15;
    else if((it[1]===0||it[1]===1)&&((la.p===lp&&lb.p===topCrossP)||(lb.p===lp&&la.p===topCrossP)))ig*=2.0;
   }
@@ -2325,9 +2329,9 @@ function nTalkLine(){const t=ne.talk||{};if(t[1]!=null)return NTALK[1][t[1]];if(
 function nStart(){ne={stage:'run',ci:0,lastCh:-1,aside:'Every person who sits in that chair leaves a record behind. Let’s write yours.',asked:[],ans:[],rt:[],feat:[],nd:0,prior:nPriorMean(),flip:Math.random()<.5,res:null,cur:-1,t0:0};ne.post=nPost();ne.cur=nNext(ne.post)}
 function nFinish(){const P=ne.post,ord=NCL.map((c,s)=>[P.pi[s],c]).sort((a,b)=>b[0]-a[0]);
  const p1=ord[0][0],p2=ord[1][0],rts=ne.rt.slice().sort((a,b)=>a-b),med=rts[rts.length>>1]||0;
- let lab=(p1>=.85||(p1>=.74&&p1/Math.max(p2,.001)>=5))?'clear':(p1+p2>=.78&&p2>=.12)?'lean':'unclear';
+ let lab=(p1>=.85||(p1>=.74&&p1/Math.max(p2,.001)>=5))?'clear':(p1+p2>=.70&&p2>=.12)?'lean':'unclear';
  if(P.ga<.5||med<1300)lab='unclear';
- let second=ord[1][1];{const tp=nTypes(P.pi),tk=+ord[0][1][2];if(lab==='unclear'&&P.ga>=.5&&med>=1300&&tp[tk]>=.88){lab='type';second=ord.find(x=>x[1]!==ord[0][1]&&+x[1][2]===tk)[1]}}
+ let second=ord[1][1];{const tp=nTypes(P.pi),tk=+ord[0][1][2];if(lab==='unclear'&&P.ga>=.5&&med>=1300&&tp[tk]>=.74){lab='type';second=ord.find(x=>x[1]!==ord[0][1]&&+x[1][2]===tk)[1]}}
  ne.res={en:nEndorse(),top:ord[0][1],second,rank:ord.map(x=>x[1]),p:Object.fromEntries(ord.map(([p,c])=>[c,p])),lab,mask:false,n:ne.asked.length,ga:P.ga};ne.stage='done';padFade(0,.8);nReveal(ne.res.top)}
 function nAdvance(pole){const rt=Date.now()-ne.t0,pa=nPredA(ne.cur,ne.post);ne.aside=nVoice(pole,rt,pole===0?pa:1-pa);ne.rt.push(rt);{const P=ne.post,l=NCL[P.pi.indexOf(Math.max(...P.pi))];ne.feat.push(nHasP(ne.cur,+l[2]))}ne.asked.push(ne.cur);ne.ans.push(pole===0?1:0);ne.post=nPost();
  const n=ne.asked.length,pm=Math.max(...ne.post.pi);
