@@ -1390,6 +1390,44 @@ main#view{position:relative;z-index:3}
 .vnui .vopt:hover,.vnui .vopt:focus-visible{border-color:var(--gold)!important;background:rgba(24,18,38,.96)!important;transform:translateX(3px);outline:none}
 .picking .vopt.picked{border-color:var(--bone)!important;background:linear-gradient(90deg,rgba(216,190,137,.22),rgba(169,146,226,.14))!important;box-shadow:0 0 38px rgba(216,190,137,.3)!important}
 
+/* ---- v60: ALTER EGO LIVING ARCHIVIST, VISUAL ACTS, ANALYZING RITUAL & ESTALK ---- */
+.chcard{animation-duration:1.9s!important}
+.chcard.long{animation-duration:2.2s!important}
+.vnui .vstage .keeper{cursor:pointer;-webkit-tap-highlight-color:transparent}
+.es-fuki{position:absolute;left:50%;bottom:8px;transform:translateX(-50%) translateY(6px);z-index:8;width:min(330px,86vw);padding:10px 15px;border-radius:6px;border:1px solid rgba(216,190,137,.48);background:rgba(8,6,14,.94);backdrop-filter:blur(12px);color:var(--ivory);font:italic 400 15px/1.35 'Cormorant Garamond',Georgia,serif;text-align:center;box-shadow:0 12px 32px rgba(0,0,0,.7),0 0 24px rgba(216,190,137,.16);opacity:0;pointer-events:none;transition:opacity .28s ease,transform .28s ease}
+.es-fuki.show{opacity:1;transform:translateX(-50%) translateY(0)}
+/* Act II Split-Mirror Glass Cards (inspired by Alter Ego choice split — breaks visual monotony!) */
+.vn[data-act="1"] .vnui .vchoices{display:grid!important;grid-template-columns:1fr 1fr!important;gap:9px!important;align-items:stretch}
+.vn[data-act="1"] .vnui .vopt{flex-direction:column!important;align-items:flex-start!important;justify-content:space-between!important;padding:14px 12px!important;min-height:112px!important;background:linear-gradient(165deg,rgba(16,11,26,.94),rgba(7,5,12,.97))!important;border-top:1.5px solid rgba(216,190,137,.38)!important;font-size:13.5px!important;line-height:1.38!important}
+.vn[data-act="1"] .vnui .vopt:nth-child(2){background:linear-gradient(195deg,rgba(11,10,20,.96),rgba(18,12,28,.94))!important}
+.vn[data-act="1"] .vnui .vopt:hover,.vn[data-act="1"] .vnui .vopt:focus-visible{transform:translateY(-2px)!important}
+/* Act III-V Atmospheric Mood Progression */
+.vn[data-act="2"] .vnbg::after{background:radial-gradient(54% 42% at 50% 32%,rgba(168,70,110,.18),rgba(5,4,8,.52) 60%,rgba(4,3,7,.95) 95%),linear-gradient(180deg,rgba(4,3,7,.6),transparent 22%,rgba(5,4,8,.6) 68%,rgba(4,3,7,.96) 94%)!important}
+.vn[data-act="3"] .vnbg::after{background:radial-gradient(48% 38% at 50% 30%,rgba(216,190,137,.16),rgba(5,4,8,.62) 56%,rgba(3,2,6,.97) 92%),linear-gradient(180deg,rgba(3,2,6,.68),transparent 22%,rgba(4,3,7,.68) 68%,rgba(3,2,6,.98) 94%)!important}
+.vn[data-act="4"] .vnbg::after{background:radial-gradient(52% 40% at 50% 32%,rgba(216,190,137,.22),rgba(10,7,18,.56) 58%,rgba(3,2,6,.96) 94%)!important}
+.vn[data-act="2"] .vnui .vstage .kfr,.vn[data-act="3"] .vnui .vstage .kfr{transform:scale(1.035)}
+/* AnalyzingEs Ritual Overlay (from Alter Ego Result/Analyzing -> AnalyzeComplete -> ShowResultButton) */
+.ae-anl{position:fixed;inset:0;z-index:65;display:grid;place-items:center;padding:24px 18px;background:radial-gradient(60% 45% at 50% 34%,#18102b,#050408 74%);animation:aeFadeIn .45s ease both}
+@keyframes aeFadeIn{from{opacity:0}to{opacity:1}}
+.ae-anl-in{width:min(400px,100%);display:grid;justify-items:center;gap:16px;text-align:center}
+.ae-anl-arch{width:136px;aspect-ratio:3/4;border-radius:999px 999px 8px 8px;padding:4px;border:1.5px solid rgba(216,190,137,.6);background:linear-gradient(180deg,rgba(216,190,137,.24),rgba(7,5,12,.94));box-shadow:0 0 56px -6px rgba(216,190,137,.42);overflow:hidden;animation:aePulse 2.8s ease-in-out infinite}
+@keyframes aePulse{0%,100%{box-shadow:0 0 42px -8px rgba(216,190,137,.34)}50%{box-shadow:0 0 68px -2px rgba(216,190,137,.62)}}
+.ae-anl-arch img{width:100%;height:100%;object-fit:cover;object-position:50% 18%;border-radius:999px 999px 5px 5px}
+.ae-anl-k{font:600 10.5px/1 Cinzel,serif;letter-spacing:.34em;text-transform:uppercase;color:var(--gold)}
+.ae-anl-list{width:100%;display:grid;gap:10px;min-height:132px;align-content:start}
+.ae-anl-line{padding:10px 14px;border-radius:5px;border:1px solid rgba(216,190,137,.18);background:rgba(12,9,20,.72);color:var(--ivory);font:italic 400 16.5px/1.38 'Cormorant Garamond',Georgia,serif;opacity:0;transform:translateY(8px);transition:opacity .55s ease,transform .55s ease}
+.ae-anl-line.on{opacity:1;transform:translateY(0)}
+.ae-anl-bar{width:140px;height:1.5px;background:rgba(243,234,216,.14);overflow:hidden;border-radius:2px}
+.ae-anl-bar i{display:block;height:100%;width:0%;background:linear-gradient(90deg,var(--ame),var(--gold));transition:width .7s ease}
+.ae-anl-go{margin-top:4px;padding:13px 28px;border-radius:4px;border:1px solid rgba(216,190,137,.7);background:linear-gradient(180deg,#f3ead8,#dfd0b0);color:#0b0910;font:600 11.5px/1 Cinzel,serif;letter-spacing:.22em;text-transform:uppercase;cursor:pointer;opacity:0;transform:translateY(8px);pointer-events:none;transition:opacity .45s ease,transform .45s ease,box-shadow .25s}
+.ae-anl-go.ready{opacity:1;transform:translateY(0);pointer-events:auto;box-shadow:0 0 34px rgba(216,190,137,.35)}
+.ae-anl-skip{background:none;border:0;color:var(--mute);font:400 11.5px Inter,sans-serif;cursor:pointer;padding:6px 10px;opacity:.7}
+/* Corridor EsTalk Button & Sanctuary */
+.cor-talk-btn{display:inline-flex;align-items:center;gap:8px;margin-top:6px;padding:8px 16px;border-radius:999px;border:1px solid rgba(216,190,137,.36);background:rgba(12,9,20,.76);backdrop-filter:blur(10px);color:var(--gold);font:500 11px/1 Cinzel,serif;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;transition:border-color .22s,background .22s,transform .2s}
+.cor-talk-btn:hover{border-color:var(--gold);background:rgba(24,17,38,.92);transform:translateY(-1px)}
+.estalk .vchoices{gap:9px!important}
+.estalk .vopt{min-height:50px!important;padding:13px 16px!important}
+
 /* ---- 3. CONTINUOUS AWWWARDS MONOGRAPH REVEAL (Unified for Naranjo & Socionics) ---- */
 .mg{position:relative;min-height:100vh;color:var(--bone);padding:56px 0 80px;overflow-x:clip;background:var(--obs)}
 .mg-bg{position:fixed;inset:0;z-index:0;background:url(img/env_grimoire.jpg) center top/cover no-repeat;opacity:.5;pointer-events:none}
@@ -1761,12 +1799,66 @@ function sBack(){
  st.asked.pop();st.ans.pop();st.flips.pop();st.rts.pop();
  st.cur=h.cur;st.flip=h.flip;st.post=h.post;st.ci=h.ci;st.lastCh=h.lastCh;st.inter=null;st.aside='';st.mood=null;st.t0=Date.now();
  saveSt();qRender()}
+function sDeductions(top,sec){
+ const t=T[top],P=rank().P;
+ const topS=ELS.slice().sort((a,b)=>P.S[b]-P.S[a]);
+ const lowS=ELS.slice().sort((a,b)=>P.S[a]-P.S[b]);
+ const topV=ELS.slice().sort((a,b)=>P.V[b]-P.V[a]);
+ const nm={Ti:'clean underlying rules',Te:'what holds up in real life',Fi:'private moral distance',Fe:'the live temperature of a room',Si:'physical ease and pacing',Se:'direct leverage and nerve',Ni:'timing and where things bend',Ne:'hidden doors and possibilities'};
+ return [
+  'What moves in you without strain: '+nm[topS[0]]+' and '+nm[topS[1]]+'.',
+  'What quietly drains you when forced: '+nm[lowS[0]]+'.',
+  'What actually pulls your respect: '+nm[topV[0]]+', narrowing the glass to '+top+' and '+sec+'.'
+ ];
+}
+function nDeductions(top,sec){
+ const k=+top[2],inst=top.slice(0,2);
+ const iTxt={SP:'survival, ground, and self-containment',SO:'belonging, rank, and how you stand among people',SX:'intensity, pull, and total immersion'}[inst]||'where your hunger runs';
+ const cTxt=([8,9,1].includes(k))?'the gut and instinctive control':([2,3,4].includes(k))?'the heart and how you are seen':'the mind and anticipating what breaks';
+ return [
+  'Looking past the surface mask into what stays awake at three in the morning.',
+  'Your center keeps pulling back toward '+cTxt+', spent through '+iTxt+'.',
+  'Holding the final two masks against the mirror: '+top+' and '+sec+'.'
+ ];
+}
+function aeAnalyze(kind,lines,onOpen){
+ if(typeof document==='undefined'||!document.body||window.__skipAnalyze){onOpen();return}
+ document.querySelectorAll('.ae-anl').forEach(x=>x.remove());
+ const o=document.createElement('div');o.className='ae-anl';
+ o.innerHTML='<div class="ae-anl-in">'
+  +'<div class="ae-anl-arch"><img id="aeAnlImg" src="img/g_serious.jpg" alt="The Archivist"></div>'
+  +'<span class="ae-anl-k" id="aeAnlK">Reading your answers</span>'
+  +'<div class="ae-anl-bar"><i id="aeAnlBar"></i></div>'
+  +'<div class="ae-anl-list">'+lines.map(l=>'<div class="ae-anl-line">'+esc(l)+'</div>').join('')+'</div>'
+  +'<button class="ae-anl-go" id="aeAnlGo" type="button">Look into the mirror →</button>'
+  +'<button class="ae-anl-skip" id="aeAnlSkip" type="button">Skip to mirror</button>'
+  +'</div>';
+ document.body.append(o);
+ const els=[...o.querySelectorAll('.ae-anl-line')],bar=o.querySelector('#aeAnlBar'),kEl=o.querySelector('#aeAnlK'),img=o.querySelector('#aeAnlImg'),goBtn=o.querySelector('#aeAnlGo'),skBtn=o.querySelector('#aeAnlSkip');
+ const timers=[];
+ const done=()=>{timers.forEach(clearTimeout);o.remove();onOpen()};
+ goBtn.onclick=done;skBtn.onclick=done;
+ if(reduce){els.forEach(e=>e.classList.add('on'));bar.style.width='100%';kEl.textContent='Analysis complete';img.src='img/g_reveal.jpg';goBtn.classList.add('ready');skBtn.style.display='none';return}
+ lines.forEach((_,i)=>{
+  timers.push(setTimeout(()=>{
+   if(els[i])els[i].classList.add('on');
+   bar.style.width=Math.round(((i+1)/(lines.length+0.4))*100)+'%';
+   sfx('tick');
+   if(i===1)img.src='img/g_warm.jpg';
+  },420+i*950));
+ });
+ timers.push(setTimeout(()=>{
+  bar.style.width='100%';kEl.textContent='Analysis complete';img.src='img/g_reveal.jpg';
+  sfx('gong');goBtn.classList.add('ready');skBtn.style.display='none';
+ },420+lines.length*950+350));
+}
 function sFinish(){
  const P=st.post||sPost(st.asked,st.ans);
  const ord=SCL.map((c,s)=>[P.pi[s],c]).sort((a,b)=>b[0]-a[0]);
  const top=ord[0][1],sec=ord[1][1];
  st.lab=sLabel(P);st.res={top,sec,p1:ord[0][0],p2:ord[1][0],ga:P.ga,n:st.asked.length,lab:st.lab,code:sLogCode()};
- st.done=true;st.top=top;st.settled=null;st.fresh=true;V.me={};V.tapped=0;V.cmp=false;saveSt();reveal(top)}
+ st.done=true;st.top=top;st.settled=null;st.fresh=true;V.me={};V.tapped=0;V.cmp=false;saveSt();
+ aeAnalyze('soc',sDeductions(top,sec),()=>reveal(top))}
 function choose(shownIdx){
  if(st.done||st.cur<0)return;
  const pole=st.flip?(1-shownIdx):shownIdx;
@@ -2226,7 +2318,7 @@ function reactLine(e){const L=REACT[e];if(!L)return '';V.rc=V.rc||{};V.rc[e]=((V
 function vnPick(b){const box=$('#quizbox');if(!box||V.picking||b.classList.contains('picked'))return;V.picking=true;const i=+b.dataset.i;
  b.classList.add('picked');box.classList.add('picking');sfx('pick');const r=b.getBoundingClientRect(),kf=$('.vnui .kfr'),kr=kf?kf.getBoundingClientRect():null;WORLD.burst(r.left+r.width/2,r.top+r.height/2,{n:22,spd:2.4,tx:kr?kr.left+kr.width/2:null,ty:kr?kr.top+kr.height/2:null,ring:95,gold:true});if(kf){kf.classList.add('glow','lean');setTimeout(()=>kf.classList.remove('lean'),260);setTimeout(()=>kf.classList.remove('glow'),650)}
  setTimeout(()=>box.classList.add('dim'),reduce?0:240);setTimeout(()=>{V.picking=false;box.classList.remove('picking');choose(i);requestAnimationFrame(()=>box.classList.remove('dim'))},reduce?40:340)}
-function vnFx(ci,bonus){const sec=$('#quizbox')&&$('#quizbox').closest('.vn');if(!sec)return;sec.dataset.ch=ci;const bg=sec.querySelector('.vnbg');if(!bg)return;
+function vnFx(ci,bonus){const sec=$('#quizbox')&&$('#quizbox').closest('.vn');if(!sec)return;sec.dataset.ch=ci;sec.dataset.act=String(Math.min(4,ci||0));const bg=sec.querySelector('.vnbg');if(!bg)return;
  let g=sec.querySelector('.vgh');if(!g){g=document.createElement('div');g.className='vgh';g.setAttribute('aria-hidden','true');const tn=document.createElement('i');tn.className='vtint';bg.querySelector('img').after(tn);bg.after(g)}
  let top=[];if(ci>=2&&!bonus){try{top=rank().r.slice(0,3).map(x=>x.c)}catch(e){}}const key=top.join();if(g.dataset.k!==key){g.dataset.k=key;g.innerHTML=top.map((c,i)=>'<img class="g'+i+'" src="img/av_'+c+'.jpg" alt="">').join('')}
  padVoice(ci)}
@@ -2349,18 +2441,75 @@ const COR_REPLIES=[
  ['neutral','Every mind leaves a pattern behind. Step into a chamber whenever you are ready.'],
  ['curious','Most people spend years defending a version of themselves they never chose.'],
  ['warm','Two doors sit ahead. One maps how you read reality. The other names the hunger driving you underneath.'],
- ['serious','Answer for who you are at three in the morning, not who you introduce at dinner.']
+ ['serious','Answer for who you are at three in the morning, not who you introduce at dinner.'],
+ ['curious','Still tapping the glass? You could just sit down and talk to me properly.'],
+ ['warm','Everyone walks in here pretending they only came out of curiosity. Nobody ever stays for curiosity alone.']
 ];
+const ES_CHAMBER_TAPS=[
+ ['curious','Staring at me will not make the choice easier.'],
+ ['warm','You always check the person asking before you trust the question, do you not?'],
+ ['serious','Careful. Keep tapping the glass and I might start asking harder ones.'],
+ ['warm','Still here? Good. I prefer company that does not flinch.'],
+ ['curious','I am listening to the pauses just as closely as the answers.'],
+ ['neutral','Go on. Your hand already knows which one is yours.']
+];
+const ESTALK_TOPICS=[
+ {id:'who',title:'Who are you, really?',mood:'curious',
+  steps:[
+   {q:'I keep the books people are too proud to open on their own. Names, patterns, the sentences you repeat at two in the morning when the room goes quiet.',o:[['Sounds lonely in here.','It would be, if people did not keep walking in carrying entire storms behind their ribs.'],['Sounds like you enjoy having the upper hand.','Sharp. Maybe a little. Mostly I just hate watching people lie to themselves badly.']]},
+   {q:'Tell me something honestly. When someone actually reads you accurately, does it feel like relief or like being caught?',o:[['Relief. Being misread all the time gets exhausting.','Then stay a while. I have no interest in flattening you into a stereotype.'],['Caught. I prefer deciding what people get to see.','Fair. Keep your armor on if you want. The cracks still catch the light.']]},
+   {q:'Either way, you are here now. Come back whenever you want a room that does not pretend.',o:[['I will.','Good. I will leave the lamp lit.']]}
+  ]},
+ {id:'tired',title:'Do you ever get tired of reading people?',mood:'warm',
+  steps:[
+   {q:'Only when they answer the way they think a clever person is supposed to answer. That gets boring in five minutes.',o:[['And when someone answers honestly?','Then the air in the whole room changes. You can hear it before they finish speaking.'],['Hard to blame them. Nobody wants to hand over their blind spot.','No. Which is why I respect the ones who sit down anyway.']]},
+   {q:'Sometimes I wonder if people come here to understand themselves, or to finally feel less strange for being built the way they are.',o:[['Both, probably.','Probably. Knowing the shape of your own shadow makes it harder to be ruled by it.'],['I just want accuracy. No comfort speeches.','Good. I am terrible at comfort speeches anyway.']]},
+   {q:'Whenever you want the mirror again, the chair across from me is yours.',o:[['Back to the corridor.','I will be right here.']]}
+  ]},
+ {id:'masks',title:'Why do people hide behind masks?',mood:'serious',
+  steps:[
+   {q:'Because the first time you showed the real thing, someone either punished it or did not know what to hold. So you built a cleaner surface and forgot you were wearing it.',o:[['You make it sound like everyone is broken.','Not broken. Adapted. A shield that saved you at twelve just gets heavy at twenty-five.'],['Some masks are useful. You cannot show everything to everyone.','True. The trap is never wearing the mask. The trap is forgetting which voice is yours when the door locks.']]},
+   {q:'If you could drop one habit tomorrow without losing your edge, would you even want to?',o:[['Yes, in a heartbeat.','Hold onto that answer. That is where real change actually starts.'],['No. My edge is what keeps me standing.','Honest. Just make sure you are holding the weapon, and not the other way around.']]},
+   {q:'Enough heavy air for one sitting. Step back out whenever you are ready.',o:[['Thanks for the talk.','Anytime.']]}
+  ]}
+];
+function esPersonalRead(){
+ const sc=st.done&&st.top?T[st.top]:null,nr=ne.res?ne.res.top:null;
+ if(!sc&&!nr)return {id:'read',title:'Read me straight',mood:'curious',steps:[{q:'You have not sat across from me yet, and you already want my verdict? Bold.',o:[['Fair point. Take me to the chambers.','Go sit in either room first. Then come back and see how well I remember you.']]}]};
+ const sLine=sc?(sc.c+' ('+sc.name+'): you move through '+sc.b+' first and recoil fastest when pressed on '+sc.polr+'.'):'';
+ const nLine=nr?(nr+' ('+NAR.names[nr]+'): underneath the cognition, that is the hunger steering the wheel when your guard drops.'):'';
+ const combo=(sc&&nr)?'Put '+sc.c+' and '+nr+' in the same person, and you get someone almost impossible to fool for long, and just as hard to slow down when you lock onto something real.':'Sit in the second chamber too, and I will read both layers together.';
+ return {id:'read',title:'Read me straight',mood:'warm',steps:[
+  {q:(sLine?sLine+' ':'')+nLine,o:[['Uncomfortably accurate.','You gave me the pieces. I just refused to smooth out the sharp corners.'],['Still missing a few layers.','Good. Nobody should fit completely inside a book. The interesting part starts where the outline ends.']]},
+  {q:combo,o:[['Not bad, Archivist.','Keep coming back. You are one of the more interesting records in here.']]}
+ ]};
+}
+V.talk=()=>{
+ const tk=V.tk;
+ if(!tk){
+  const topics=[...ESTALK_TOPICS,esPersonalRead()];
+  const greet=(st.done&&st.top)?'You came back, '+st.top+'. No tests this time. Sit down and talk to me.':'No scoring here. No mirror watching. Just talk to me for a minute.';
+  return '<section class="vn estalk">'+VNBG+'<div class="vnui typed"><div class="vhud"><div class="vhl"><span class="vch">The Archive · Off the Record</span><span class="vsc">Conversation with The Archivist</span></div><a class="vbtn" href="#home" style="display:inline-flex;align-items:center;text-decoration:none">← Corridor</a><div class="vthread"><i style="width:100%"></i></div></div>'
+   +'<div class="vstage">'+guide('warm')
+   +'<div class="vchoices" role="group" aria-label="Topics">'+topics.map((tp,i)=>'<button class="vopt estop" type="button" data-tid="'+tp.id+'" style="--d:'+(i*70)+'ms"><span class="vnum">'+['I','II','III','IV'][i]+'</span><span>'+esc(tp.title)+'</span></button>').join('')+'</div>'
+   +'<div class="vdlg">'+orn()+'<span class="vname">The Archivist</span><p class="vtext">'+esc(greet)+'</p></div></div></div></section>';
+ }
+ const step=tk.topic.steps[tk.i];
+ return '<section class="vn estalk">'+VNBG+'<div class="vnui typed"><div class="vhud"><div class="vhl"><span class="vch">Off the Record</span><span class="vsc">'+esc(tk.topic.title)+'</span></div><button class="vbtn" id="esBackTopics" type="button">← Topics</button><div class="vthread"><i style="width:'+Math.round(((tk.i+1)/tk.topic.steps.length)*100)+'%"></i></div></div>'
+  +'<div class="vstage">'+guide(tk.mood||tk.topic.mood||'warm')
+  +'<div class="vchoices" role="group" aria-label="Your reply">'+step.o.map((o,i)=>'<button class="vopt esrep" type="button" data-i="'+i+'" style="--d:'+(i*70)+'ms"><span class="vnum">'+['I','II'][i]+'</span><span>'+esc(o[0])+'</span></button>').join('')+'</div>'
+  +'<div class="vdlg">'+orn()+'<span class="vname">The Archivist</span>'+(tk.aside?'<p class="vaside">'+esc(tk.aside)+'</p>':'')+'<p class="vtext">'+esc(step.q)+'</p></div></div></div></section>';
+};
 V.corMood='neutral';
 V.home=()=>{const real=st.done&&st.top,t=real?T[st.top]:null,inprog=st.order.length&&!st.done;
- const line=V.corLine||COR_REPLIES[0][1];
+ const line=V.corLine||(real?'Welcome back, '+t.c+'. The mirror still remembers your outline.':ne.res?'Welcome back, '+ne.res.top+'. The fire is still warm.':COR_REPLIES[0][1]);
  const mood=V.corMood||'neutral';
  const donePills=(real?'<a class="cor-done-pill" href="#result">✦ Open '+t.c+' Book</a>':'')+(ne.res?'<a class="cor-done-pill" href="#naranjo">✦ Open '+ne.res.top+' Book</a>':'');
  return '<section class="cor" id="corHall"><div class="cor-bg" aria-hidden="true"></div><div class="cor-vign" aria-hidden="true"></div>'
  +'<div class="cor-center">'
  +'<button class="cor-crest" id="corCrest" type="button" aria-label="The Archivist"><div class="cor-arch"><img id="corImg" src="img/g_'+mood+'.jpg" alt="The Archivist"></div></button>'
  +'<div><span class="cor-k">The Archive</span><h1 class="cor-title">You are not <em>random.</em></h1></div>'
- +'<div class="cor-dlg"><p class="cor-line" id="corLine">“'+esc(line)+'”</p></div>'
+ +'<div class="cor-dlg"><p class="cor-line" id="corLine">“'+esc(line)+'”</p><a class="cor-talk-btn" href="#talk">✦ Talk with The Archivist</a></div>'
  +'</div>'
  +'<div class="cor-dock">'+(donePills?'<div class="cor-done-row">'+donePills+'</div>':'')
  +'<nav class="cor-portals" aria-label="Chambers">'
@@ -2484,7 +2633,8 @@ function nFinish(){const P=ne.post,ord=NCL.map((c,s)=>[P.pi[s],c]).sort((a,b)=>b
  let lab=(p1>=.85||(p1>=.74&&p1/Math.max(p2,.001)>=5))?'clear':(p1+p2>=.70&&p2>=.12)?'lean':'unclear';
  if(P.ga<.5||med<1300)lab='unclear';
  let second=ord[1][1];{const tp=nTypes(P.pi),tk=+ord[0][1][2];if(lab==='unclear'&&P.ga>=.5&&med>=1300&&tp[tk]>=.74){lab='type';second=ord.find(x=>x[1]!==ord[0][1]&&+x[1][2]===tk)[1]}}
- ne.res={en:nEndorse(),top:ord[0][1],second,rank:ord.map(x=>x[1]),p:Object.fromEntries(ord.map(([p,c])=>[c,p])),lab,mask:false,n:ne.asked.length,ga:P.ga};ne.stage='done';padFade(0,.8);nReveal(ne.res.top)}
+ ne.res={en:nEndorse(),top:ord[0][1],second,rank:ord.map(x=>x[1]),p:Object.fromEntries(ord.map(([p,c])=>[c,p])),lab,mask:false,n:ne.asked.length,ga:P.ga};ne.stage='done';padFade(0,.8);
+ aeAnalyze('nar',nDeductions(ne.res.top,second),()=>nReveal(ne.res.top))}
 function nAdvance(pole){const rt=Date.now()-ne.t0,pa=nPredA(ne.cur,ne.post);ne.aside=nVoice(pole,rt,pole===0?pa:1-pa);ne.rt.push(rt);{const P=ne.post,l=NCL[P.pi.indexOf(Math.max(...P.pi))];ne.feat.push(nHasP(ne.cur,+l[2]))}ne.asked.push(ne.cur);ne.ans.push(pole===0?1:0);ne.post=nPost();
  const n=ne.asked.length,pm=Math.max(...ne.post.pi);
  if(n>=NE.max||(n>=NE.min&&pm>=NE.stop)){nFinish();return}
@@ -2564,7 +2714,7 @@ function nRender(full){const box=$('#nbox');if(!box)return;const html=nQuizHTML(
   const cc=tmp.querySelector('.chcard');if(cc)box.prepend(cc);box.querySelector('.vhud').replaceWith(tmp.querySelector('.vhud'));
   const ok=old.querySelector('.keeper'),nk=tmp.querySelector('.keeper');if(!ok||ok.dataset.d!==nk.dataset.d)(ok?ok.replaceWith(nk):old.prepend(nk));
   old.querySelector('.vchoices').replaceWith(tmp.querySelector('.vchoices'));old.querySelector('.vdlg').replaceWith(tmp.querySelector('.vdlg'))}
- const cc=box.querySelector('.chcard');box.classList.toggle('chon',!!cc);if(cc){sfx('gong');try{padVoice(ne.ci)}catch(e){}nRender.t=setTimeout(nChEnd,reduce?1500:cc.classList.contains('long')?4200:3400)}
+ const cc=box.querySelector('.chcard');box.classList.toggle('chon',!!cc);const nsec=box.closest('.vn');if(nsec)nsec.dataset.act=String(Math.min(4,ne.ci||0));if(cc){sfx('gong');try{padVoice(ne.ci)}catch(e){}nRender.t=setTimeout(nChEnd,reduce?900:cc.classList.contains('long')?2250:1950)}
  nType()}
 /* reveal */
 function nrvCard(c){const d=document.createElement('div');d.className='dk';d.dataset.c=c;d.innerHTML='<div class="dki"><div class="dkf"><img src="img/nar_'+c+'.jpg" alt=""><span><em class="m">✦ unlockedego ✦</em></span></div><div class="dkb">'+orn()+'<img src="img/logo.png" alt=""></div></div>';return d}
@@ -2864,6 +3014,37 @@ document.addEventListener('click',e=>{
   if(ln){ln.style.opacity='0';setTimeout(()=>{ln.textContent='“'+reply+'”';ln.style.opacity='1'},160)}
   return;
  }
+ /* v60: Tappable Living Archivist inside Socionics & Naranjo Counseling Rooms (Alter Ego EsTapCount) */
+ const kpr=e.target.closest('.vnui .keeper');
+ if(kpr&&!e.target.closest('.estalk')){
+  V.esTap=((V.esTap||0)+1);
+  const [m,txt]=ES_CHAMBER_TAPS[(V.esTap-1)%ES_CHAMBER_TAPS.length];
+  const kfr=kpr.querySelector('.kfr'),im=kpr.querySelector('img');
+  if(im)im.src='img/g_'+m+'.jpg';
+  if(kfr){kfr.classList.add('glow','lean');setTimeout(()=>kfr.classList.remove('lean'),260);setTimeout(()=>kfr.classList.remove('glow'),700)}
+  let fk=kpr.querySelector('.es-fuki');
+  if(!fk){fk=document.createElement('div');fk.className='es-fuki';kpr.append(fk)}
+  fk.textContent='“'+txt+'”';fk.classList.add('show');
+  clearTimeout(kpr._ft);kpr._ft=setTimeout(()=>fk.classList.remove('show'),2900);
+  sfx('pick');
+  const r=kpr.getBoundingClientRect();WORLD.burst(r.left+r.width/2,r.top+r.height*.45,{n:12,spd:1.6,ring:66,gold:true});
+  return;
+ }
+ /* v60: EsTalk Sanctuary interactions */
+ const esb=e.target.closest('button');
+ if(esb&&esb.classList.contains('estop')){
+  const tid=esb.dataset.tid;const all=[...ESTALK_TOPICS,esPersonalRead()];
+  const tp=all.find(x=>x.id===tid);if(!tp)return;
+  V.tk={topic:tp,i:0,aside:'',mood:tp.mood};sfx('pick');route();return;
+ }
+ if(esb&&esb.classList.contains('esrep')&&V.tk){
+  const step=V.tk.topic.steps[V.tk.i];const rep=step.o[+esb.dataset.i];if(!rep)return;
+  sfx('pick');
+  if(V.tk.i+1<V.tk.topic.steps.length){V.tk.i++;V.tk.aside=rep[1];V.tk.mood=V.tk.i%2?'warm':'curious';route()}
+  else{V.corLine=rep[1];V.corMood='warm';V.tk=null;location.hash='home'}
+  return;
+ }
+ if(esb&&esb.id==='esBackTopics'){V.tk=null;sfx('pick');route();return}
  const mj=e.target.closest('[data-mgjump]');
  if(mj){const el=document.getElementById(mj.dataset.mgjump);if(el){sfx('tick');el.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'});document.querySelectorAll('.mg-jump').forEach(x=>x.classList.toggle('on',x.dataset.mgjump===mj.dataset.mgjump))}return}
  const fr=e.target.closest('[data-frost]');
@@ -2982,7 +3163,7 @@ function qRender(){const box=$('#quizbox');if(!box)return;const html=quizHTML();
   box.querySelector('.vhud').replaceWith(tmp.querySelector('.vhud'));
   const ok=old.querySelector('.keeper'),nk=tmp.querySelector('.keeper');if(ok.dataset.d!==nk.dataset.d)ok.replaceWith(nk);
   old.querySelector('.vchoices').replaceWith(tmp.querySelector('.vchoices'));old.querySelector('.vdlg').replaceWith(tmp.querySelector('.vdlg'))}
- const cc=box.querySelector('.chcard');box.classList.toggle('chon',!!cc);if(cc){sfx('gong');chEnd.t=setTimeout(chEnd,reduce?1800:cc.classList.contains('long')?4850:3650)}
+ const cc=box.querySelector('.chcard');box.classList.toggle('chon',!!cc);if(cc){sfx('gong');chEnd.t=setTimeout(chEnd,reduce?900:cc.classList.contains('long')?2250:1950)}
  vnFx(V.ci,!!st.bonus);box.classList.remove('typed');vnType()}
 document.addEventListener('animationend',e=>{if(e.target.classList&&e.target.classList.contains('chcard'))chEnd()});
 document.addEventListener('click',e=>{if(e.target.closest('.chcard'))chEnd()});
