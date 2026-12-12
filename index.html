@@ -2730,7 +2730,7 @@ V.naranjo=()=>{if(V.nLog){const L=nLogData();return '<section class="mg"><div cl
   +'<div class="ue-tw"><table><thead><tr><th>#</th><th>Passion</th><th class="tp">Center</th><th>Pull</th></tr></thead><tbody>'+fireRows+'</tbody></table></div>'+all27+'</div></details>'
   +(!pv&&ne.res&&nTalkLine()?'<p style="margin-top:18px;font:italic 400 18.5px/1.45 \'Cormorant Garamond\',Georgia,serif;color:var(--gold)">“'+esc(nTalkLine())+'”</p>':'')
   +(!pv&&ne.res?'<p class="nr-logp"><button class="nr-logb" id="nlog" type="button">Copy my answers for the team</button></p>':'')
-  +'<nav class="cor-portals" style="margin-top:28px"><a class="cor-card" href="#test"><div class="cor-c-top"><span class="cor-c-num">I</span><span class="cor-c-tag">Model A</span></div><div class="cor-c-mid"><b>Cognitive Mind</b><small>Socionics · 50 reflections</small></div><div class="cor-c-go"><span>Enter</span><span>→</span></div></a>'
+  +'<nav class="cor-portals" style="margin-top:28px"><a class="cor-card" href="#test"><div class="cor-c-top"><span class="cor-c-num">I</span><span class="cor-c-tag">Model A</span></div><div class="cor-c-mid"><b>Cognitive Mind</b><small>Socionics · Adaptive sitting</small></div><div class="cor-c-go"><span>Enter</span><span>→</span></div></a>'
   +(pv&&!ne.res?'<a class="cor-card c-gold" href="#enneagram"><div class="cor-c-top"><span class="cor-c-num">II</span><span class="cor-c-tag">27 Subtypes</span></div><div class="cor-c-mid"><b>Take Sitting</b><small>Adaptive Naranjo sitting</small></div><div class="cor-c-go"><span>Enter</span><span>→</span></div></a>':'<button class="cor-card c-gold" id="nretake" type="button"><div class="cor-c-top"><span class="cor-c-num">↺</span><span class="cor-c-tag">Reset</span></div><div class="cor-c-mid"><b>Retake Sitting</b><small>Fresh Naranjo sitting</small></div><div class="cor-c-go"><span>Begin</span><span>→</span></div></button>')
   +'</nav></section>';
 
@@ -4316,9 +4316,8 @@ V.result=()=>{if(!(st.done&&st.top))return V.home();
   +'<details class="ue-vault" style="margin-top:26px"><summary>Full Model A Table &amp; All 16 Fits</summary><div class="ue-vin">'
   +'<p>'+t.c+' · '+esc(U.full||'')+' · '+t.b+'-'+t.cr+' · '+t.q+' · aka '+AKA[t.c]+'</p>'
   +'<h4>Model A: expected vs measured</h4><div class="ue-tw"><table><thead><tr><th>#</th><th>Position</th><th>Fn</th><th class="tp">Template</th><th>Strength</th><th>Value</th></tr></thead><tbody>'+mrows+'</tbody></table></div>'
-  +'<h4>All 16 types</h4><p class="ue-all">'+r.map(x=>'<span'+(x.c===t.c?' class="me"':'')+'>'+x.c+' '+Math.round(x.p*100)+'</span>').join('')+'</p>'
-  +(sLogCode()?'<div class="r9code" style="margin-top:16px"><div><small>Sitting record</small><code id="sCodeTxt">'+esc(sLogCode())+'</code></div><button type="button" id="copySCode">Copy</button></div>':'')
-  +'</div></details>'
+  +'<h4>All 16 types</h4><p class="ue-all">'+r.map(x=>'<span'+(x.c===t.c?' class="me"':'')+'>'+x.c+' '+Math.round(x.p*100)+'</span>').join('')+'</p></div></details>'
+  +(!V.isPreview&&sLogCode()?'<p class="nr-logp"><button class="nr-logb" id="slog" type="button">Copy my answers for the team</button></p>':'')
   +'<nav class="cor-portals" style="margin-top:28px"><a class="cor-card c-gold" href="#enneagram"><div class="cor-c-top"><span class="cor-c-num">II</span><span class="cor-c-tag">27 Subtypes</span></div><div class="cor-c-mid"><b>Hidden Passion</b><small>Naranjo · Adaptive sitting</small></div><div class="cor-c-go"><span>Enter</span><span>→</span></div></a>'
   +'<button class="cor-card" id="retake" type="button"><div class="cor-c-top"><span class="cor-c-num">↺</span><span class="cor-c-tag">Reset</span></div><div class="cor-c-mid"><b>Retake Sitting</b><small>Fresh Socionics reading</small></div><div class="cor-c-go"><span>Begin</span><span>→</span></div></button></nav></section>';
 
@@ -4473,7 +4472,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)r
  if(b.id==='cont'){padStart();V.lastCh=null;location.hash==='#test'?route():location.hash='test';return}
  if(b.classList.contains('sint')&&st.inter){const box=$('#quizbox');if(!box||box.dataset.busy||!box.classList.contains('typed'))return;box.dataset.busy=1;const I=st.inter;b.classList.add('picked');sfx('pick');setTimeout(()=>{delete box.dataset.busy;st.aside=I.o[+b.dataset.i][1];st.inter=null;st.t0=Date.now();qRender()},reduce?60:420);return}
  if(b.classList.contains('opt')){if(b.classList.contains('vopt')){vnPick(b);return}return choose(+b.dataset.i)}
- if(b.id==='copySCode'){const c=sLogCode();if(c)navigator.clipboard.writeText(c).then(()=>toast('Reading code copied')).catch(()=>toast(c));return}
+ if(b.id==='slog'||b.id==='copySCode'){const t=sLogCode();if(!t)return;const show=()=>{const o=document.createElement('div');o.className='nr-logo';o.innerHTML='<div><p>Copy this code and send it to the team. It holds every answer.</p><textarea readonly></textarea><button class="btn b-cream" type="button">Done</button></div>';o.querySelector('textarea').value=t;o.querySelector('button').onclick=()=>o.remove();document.body.append(o);const ta=o.querySelector('textarea');ta.focus();ta.select()};try{navigator.clipboard.writeText(t).then(()=>{b.textContent='Copied. Paste it in a message to the team.'},show)}catch(e){show()}return}
  if(b.id==='snd'){SND.on=!SND.on;if(SND.on){padStart();padVoice(V.ci||0);sfx('pick')}else padStop();b.setAttribute('aria-pressed',String(SND.on));b.textContent=SND.on?'Sound on':'Sound off';return}
  if(b.id==='replay'){if(st.top)reveal(st.top);return}
  if(b.id==='saveCard'){saveImg();return}
